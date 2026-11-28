@@ -1,0 +1,2343 @@
+[
+  {
+    "id": "gly",
+    "code3": "Gly",
+    "code1": "G",
+    "image": "./images/amino-acids/glicina.webp",
+    "formula": "C2H5NO2",
+    "color": "#64748B",
+    "molarMass": "75,07",
+    "codons": [
+      "GGU",
+      "GGC",
+      "GGA",
+      "GGG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Glicina",
+      "en-US": "Glycine",
+      "es-ES": "Glicina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático, Apolar (Hidrofóbico)",
+      "en-US": "Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral mínima — apenas -H — que praticamente não contribui para interações hidrofóbicas)",
+      "en-US": "Nonpolar (minimal side chain — just -H — making no real contribution to hydrophobic interactions)",
+      "es-ES": "Apolar (cadena lateral mínima — solo -H — que casi no contribuye a interacciones hidrofóbicas)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (sintetizado pelo organismo; pode ser requerido em maior quantidade no crescimento ou em estados de doença)",
+      "en-US": "Conditionally essential (synthesized by the body; may be required to some degree during growth or illness)",
+      "es-ES": "Condicionalmente esencial (sintetizado por el organismo; puede requerirse en mayor grado durante el crecimiento o enfermedad)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Menor aminoácido",
+        "en-US": "Smallest amino acid",
+        "es-ES": "Aminoácido más pequeño"
+      },
+      {
+        "pt-BR": "Sem carbono quiral",
+        "en-US": "No chiral carbon",
+        "es-ES": "Sin carbono quiral"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Único aminoácido sem carbono quiral (Grupo R = -H); altamente flexível, frequente em voltas β e a cada 3º resíduo do colágeno.",
+      "en-US": "Only amino acid without a chiral carbon (R = -H); highly flexible, common in β turns and at every 3rd residue of collagen.",
+      "es-ES": "Único aminoácido sin carbono quiral (R = -H); muy flexible, frecuente en giros β y cada 3.er residuo del colágeno."
+    },
+    "sideChain": {
+      "pt-BR": "Apenas um átomo de hidrogênio (-H), tornando o carbono α simétrico (aquiral) e permitindo ângulos no gráfico de Ramachandran proibidos aos demais 19 resíduos.",
+      "en-US": "Just a single hydrogen atom (-H), making the α-carbon symmetric (achiral) and permitting Ramachandran angles sterically forbidden to the other 19 residues.",
+      "es-ES": "Solo un átomo de hidrógeno (-H), lo que vuelve al carbono α simétrico (aquiral) y permite ángulos de Ramachandran prohibidos a los otros 19 residuos."
+    },
+    "physicochemical": {
+      "pKa1": "2,34",
+      "pKa2": "9,60",
+      "pKr": null,
+      "pI": "5,97"
+    },
+    "biologicalRole": {
+      "pt-BR": "Compõe cerca de 35% do colágeno (repetição Gly–X–Y), ocorre em voltas β e na fibroína da seda, e atua como precursor de porfirinas (grupo heme), creatina, glutationa (GSH) e purinas.",
+      "en-US": "Makes up ~35% of collagen (Gly–X–Y repeat), occurs in β turns and silk fibroin, and serves as a precursor of porphyrins (heme), creatine, glutathione (GSH), and purines.",
+      "es-ES": "Constituye ~35% del colágeno (repetición Gly–X–Y), abunda en giros β y fibroína de seda, y es precursor de porfirinas (hemo), creatina, glutatión (GSH) y purinas."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C2H5NO2 (Mr ≈ 75; 75,07 g/mol), tem dois hidrogênios no carbono α — sendo o único aminoácido aquiral. Em animais, condensa-se com succinil-CoA na síntese de porfirinas (heme), forma creatina e glutationa, e encaixa-se no eixo estreito da tripla hélice do colágeno.",
+      "en-US": "With formula C2H5NO2 (Mr ≈ 75; 75.07 g/mol), it carries two hydrogens on the α-carbon — the only achiral amino acid. In animals, it condenses with succinyl-CoA for porphyrin/heme synthesis, forms creatine and glutathione, and fits the tight center of the collagen triple helix.",
+      "es-ES": "Con fórmula C2H5NO2 (Mr ≈ 75; 75,07 g/mol), posee dos hidrógenos en el carbono α — el único aminoácido aquiral. En animales origina porfirinas (hemo), creatina y glutatión, y encaja en el eje central del colágeno."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Gly</strong> vem das três primeiras letras de <em>Glycine</em> (do grego <em>glykos</em>, \"doce\"). No código de 1 letra de Margaret Dayhoff, ela ficou com <strong>G</strong> (grupo AGLPT) por ser mais abundante em proteínas do que Glutamato (E) e Glutamina (Q).",
+          "en-US": "<strong>Gly</strong> comes from the first three letters of <em>Glycine</em> (Greek <em>glykos</em>, \"sweet\"). In Margaret Dayhoff's 1-letter system, it received <strong>G</strong> (AGLPT rule) because it is more abundant in proteins than Glutamate (E) and Glutamine (Q).",
+          "es-ES": "<strong>Gly</strong> proviene de <em>Glycine</em> (del griego <em>glykos</em>, \"dulce\"). En el sistema de 1 letra de Margaret Dayhoff conserva la <strong>G</strong> (regla AGLPT) por ser más abundante en proteínas que Glutamato (E) y Glutamina (Q)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Agrupada nos <strong>apolares alifáticos</strong> (pK<sub>1</sub> = 2,34; pK<sub>2</sub> = 9,60; pI = 5,97), sua cadeia lateral de apenas um -H praticamente não gera efeito hidrofóbico. Por ser tão flexível, ocorre raramente em α-hélices e com frequência em voltas β.",
+          "en-US": "Grouped with <strong>nonpolar aliphatic</strong> amino acids (pK<sub>1</sub> = 2.34; pK<sub>2</sub> = 9.60; pI = 5.97), its single -H side chain contributes virtually nothing to the hydrophobic effect. Its high conformational flexibility makes it rare in α helices and common in β turns.",
+          "es-ES": "Agrupada en los <strong>apolares alifáticos</strong> (pK<sub>1</sub> = 2,34; pK<sub>2</sub> = 9,60; pI = 5,97), su cadena lateral de un solo -H casi no aporta efecto hidrofóbico. Su alta flexibilidad la hace rara en hélices α y frecuente en giros β."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>2</sub>H<sub>5</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 75; 75,07 g/mol), tem dois hidrogênios no carbono α — sendo o único aminoácido <strong>aquiral</strong>. Em animais, condensa-se com succinil-CoA na síntese de porfirinas (heme), forma creatina e glutationa, e encaixa-se no eixo estreito da tripla hélice do colágeno.",
+          "en-US": "With formula <strong>C<sub>2</sub>H<sub>5</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 75; 75.07 g/mol), it carries two hydrogens on the α-carbon — the only <strong>achiral</strong> amino acid. In animals, it condenses with succinyl-CoA for porphyrin/heme synthesis, forms creatine and glutathione, and fits the tight center of the collagen triple helix.",
+          "es-ES": "Con fórmula <strong>C<sub>2</sub>H<sub>5</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 75; 75,07 g/mol), posee dos hidrógenos en el carbono α — el único aminoácido <strong>aquiral</strong>. En animales origina porfirinas (hemo), creatina y glutatión, y encaja en el eje central del colágeno."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a piruvato)",
+      "en-US": "Glucogenic (degraded to pyruvate)",
+      "es-ES": "Glucogénico (degradado a piruvato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do 3-fosfoglicerato (via serina)",
+      "en-US": "3-Phosphoglycerate family (via serine)",
+      "es-ES": "Familia del 3-fosfoglicerato (vía serina)"
+    }
+  },
+  {
+    "id": "ala",
+    "code3": "Ala",
+    "code1": "A",
+    "image": "./images/amino-acids/alanina.webp",
+    "formula": "C3H7NO2",
+    "color": "#64748B",
+    "molarMass": "89,09",
+    "codons": [
+      "GCU",
+      "GCC",
+      "GCA",
+      "GCG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Alanina",
+      "en-US": "Alanine",
+      "es-ES": "Alanina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático, Apolar (Hidrofóbico)",
+      "en-US": "Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral metil hidrofóbica que estabiliza o interior de proteínas e α-hélices)",
+      "en-US": "Nonpolar (hydrophobic methyl side chain that stabilizes protein interiors and α helices)",
+      "es-ES": "Apolar (cadena lateral metilo hidrofóbica que estabiliza el interior proteico y las hélices α)"
+    },
+    "essentiality": {
+      "pt-BR": "Não essencial (sintetizado facilmente pelo organismo por transaminação do piruvato)",
+      "en-US": "Nonessential (readily synthesized by the body via transamination of pyruvate)",
+      "es-ES": "No esencial (sintetizado fácilmente por el organismo por transaminación del piruvato)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Pequena",
+        "en-US": "Small",
+        "es-ES": "Pequeña"
+      },
+      {
+        "pt-BR": "Hidrofóbica",
+        "en-US": "Hydrophobic",
+        "es-ES": "Hidrofóbica"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Cadeia lateral é um simples grupo metil (-CH₃); maior propensão intrínseca a formar α-hélices e transporta amônia do músculo ao fígado.",
+      "en-US": "Side chain is a simple methyl group (-CH₃); highest intrinsic propensity to form α helices and carries ammonia from muscle to liver.",
+      "es-ES": "Cadena lateral de un simple grupo metilo (-CH₃); mayor propensión a formar hélices α y transporta amoníaco del músculo al hígado."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo metil (-CH₃) pequeno e hidrofóbico, apresentando a maior tendência intrínseca para formar α-hélices em sistemas-modelo sem impedimento estérico.",
+      "en-US": "Small, hydrophobic methyl group (-CH₃) displaying the greatest intrinsic propensity to form α helices in model systems without steric hindrance.",
+      "es-ES": "Grupo metilo (-CH₃) pequeño e hidrofóbico con la mayor tendencia intrínseca a formar hélices α sin impedimento estérico."
+    },
+    "physicochemical": {
+      "pKa1": "2,34",
+      "pKa2": "9,69",
+      "pKr": null,
+      "pI": "6,01"
+    },
+    "biologicalRole": {
+      "pt-BR": "Protagoniza o ciclo glicose-alanina, transportando grupos amino e esqueletos de piruvato do músculo esquelético em contração para o fígado (gliconeogênese e ciclo da ureia); sua forma D integra o peptidoglicano bacteriano.",
+      "en-US": "Central to the glucose-alanine cycle, transporting amino groups and pyruvate skeletons from contracting skeletal muscle to the liver for gluconeogenesis and urea synthesis; its D isomer occurs in bacterial peptidoglycan.",
+      "es-ES": "Protagoniza el ciclo glucosa-alanina transportando grupos amino y piruvato del músculo esquelético al hígado; su forma D integra el peptidoglicano bacteriano."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C3H7NO2 (Mr ≈ 89; 89,09 g/mol), é o menor aminoácido quiral. Interconverte-se facilmente com o piruvato por transaminação no ciclo glicose-alanina entre músculo e fígado.",
+      "en-US": "With formula C3H7NO2 (Mr ≈ 89; 89.09 g/mol), it is the smallest chiral amino acid. It interconverts readily with pyruvate via transamination in the glucose-alanine cycle linking muscle and liver.",
+      "es-ES": "Con fórmula C3H7NO2 (Mr ≈ 89; 89,09 g/mol), es el menor aminoácido quiral. Se interconvierte con piruvato por transaminación en el ciclo glucosa-alanina entre músculo e hígado."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Ala</strong> deriva das três primeiras letras de <em>Alanine</em>. No código de 1 letra de Dayhoff, recebeu <strong>A</strong> (regra AGLPT) por ser mais frequente em proteínas do que Arginina (R), Aspartato (D) e Asparagina (N).",
+          "en-US": "<strong>Ala</strong> comes from the first three letters of <em>Alanine</em>. Under Dayhoff's 1-letter convention, it kept <strong>A</strong> (AGLPT rule) because it is more common in proteins than Arginine (R), Aspartate (D), and Asparagine (N).",
+          "es-ES": "<strong>Ala</strong> deriva de <em>Alanine</em>. Según la convención de Dayhoff conserva la <strong>A</strong> (regla AGLPT) por ser más frecuente en proteínas que Arginina (R), Aspartato (D) y Asparagina (N)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "É um aminoácido <strong>apolar alifático</strong> (pK<sub>1</sub> = 2,34; pK<sub>2</sub> = 9,69; pI = 6,01). Sua cadeia lateral metil (-CH<sub>3</sub>) é hidrofóbica, não se ioniza em pH 7,0 e apresenta a maior propensão intrínseca a estabilizar α-hélices.",
+          "en-US": "It is a <strong>nonpolar aliphatic</strong> amino acid (pK<sub>1</sub> = 2.34; pK<sub>2</sub> = 9.69; pI = 6.01). Its hydrophobic methyl (-CH<sub>3</sub>) side chain does not ionize at pH 7.0 and exhibits the highest intrinsic propensity to form α helices.",
+          "es-ES": "Es un aminoácido <strong>apolar alifático</strong> (pK<sub>1</sub> = 2,34; pK<sub>2</sub> = 9,69; pI = 6,01). Su metilo (-CH<sub>3</sub>) hidrofóbico no se ioniza a pH 7,0 y muestra la mayor propensión a estabilizar hélices α."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 89; 89,09 g/mol), é o menor aminoácido quiral. Interconverte-se facilmente com o piruvato por transaminação no <strong>ciclo glicose-alanina</strong> entre músculo e fígado.",
+          "en-US": "With formula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 89; 89.09 g/mol), it is the smallest chiral amino acid. It interconverts readily with pyruvate via transamination in the <strong>glucose-alanine cycle</strong> linking muscle and liver.",
+          "es-ES": "Con fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 89; 89,09 g/mol), es el menor aminoácido quiral. Se interconvierte con piruvato por transaminación en el <strong>ciclo glucosa-alanina</strong> entre músculo e hígado."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (convertido diretamente a piruvato)",
+      "en-US": "Glucogenic (converted directly to pyruvate)",
+      "es-ES": "Glucogénico (convertido directamente en piruvato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do piruvato",
+      "en-US": "Pyruvate family",
+      "es-ES": "Familia del piruvato"
+    }
+  },
+  {
+    "id": "val",
+    "code3": "Val",
+    "code1": "V",
+    "image": "./images/amino-acids/valina.webp",
+    "formula": "C5H11NO2",
+    "color": "#64748B",
+    "molarMass": "117,15",
+    "codons": [
+      "GUU",
+      "GUC",
+      "GUA",
+      "GUG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Valina",
+      "en-US": "Valine",
+      "es-ES": "Valina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático Ramificado, Apolar (Hidrofóbico)",
+      "en-US": "Branched Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático Ramificado, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral isopropil hidrofóbica que se agrupa no núcleo das proteínas pelo efeito hidrofóbico)",
+      "en-US": "Nonpolar (hydrophobic isopropyl side chain that clusters inside protein cores via the hydrophobic effect)",
+      "es-ES": "Apolar (cadena lateral isopropilo hidrofóbica que se agrupa en el núcleo proteico por efecto hidrofóbico)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Cadeia ramificada",
+        "en-US": "Branched-chain",
+        "es-ES": "Cadena ramificada"
+      },
+      {
+        "pt-BR": "BCAA",
+        "en-US": "BCAA",
+        "es-ES": "BCAA"
+      }
+    ],
+    "tip": {
+      "pt-BR": "BCAA essencial com cadeia lateral isopropil em formato de V; sua substituição no lugar de Glu6 na hemoglobina β causa anemia falciforme.",
+      "en-US": "Essential BCAA with a V-shaped isopropyl side chain; substituting it for Glu6 in β-hemoglobin causes sickle cell anemia.",
+      "es-ES": "BCAA esencial con cadena isopropilo en forma de V; su sustitución por Glu6 en la hemoglobina β causa anemia falciforme."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo isopropil (-CH(CH₃)₂) ramificado no carbono β, que se agrupa com outras cadeias alifáticas no interior proteico pelo efeito hidrofóbico.",
+      "en-US": "Isopropyl group (-CH(CH₃)₂) branched at the β-carbon, clustering with other aliphatic side chains in protein cores through the hydrophobic effect.",
+      "es-ES": "Grupo isopropilo (-CH(CH₃)₂) ramificado en el carbono β que se agrupa en el núcleo proteico mediante el efecto hidrofóbico."
+    },
+    "physicochemical": {
+      "pKa1": "2,32",
+      "pKa2": "9,62",
+      "pKr": null,
+      "pI": "5,97"
+    },
+    "biologicalRole": {
+      "pt-BR": "Aminoácido essencial de cadeia ramificada (BCAA) degradado em tecidos extra-hepáticos (como músculo) até succinil-CoA; defeito em sua descarboxilação causa a doença da urina em xarope de bordo. Na hemoglobina S, a troca Glu6→Val origina a anemia falciforme.",
+      "en-US": "Essential branched-chain amino acid (BCAA) oxidized in extrahepatic tissues (such as muscle) to succinyl-CoA; defective breakdown causes maple syrup urine disease. In hemoglobin S, the Glu6→Val substitution causes sickle cell anemia.",
+      "es-ES": "Aminoácido esencial de cadena ramificada (BCAA) degradado en tejidos extrahepáticos a succinil-CoA; su defecto catabólico causa la enfermedad de la orina con olor a jarabe de arce. En la hemoglobina S, el cambio Glu6→Val causa anemia falciforme."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C5H11NO2 (Mr ≈ 117; 117,15 g/mol) e grupo isopropil (-CH(CH3)2), é essencial e glicogênica (gera succinil-CoA). A troca Glu6→Val na hemoglobina β cria uma região hidrofóbica na superfície causadora da anemia falciforme.",
+      "en-US": "With formula C5H11NO2 (Mr ≈ 117; 117.15 g/mol) and an isopropyl group (-CH(CH3)2), it is essential and glucogenic (yielding succinyl-CoA). The Glu6→Val substitution in β-hemoglobin creates a sticky hydrophobic patch causing sickle cell anemia.",
+      "es-ES": "Con fórmula C5H11NO2 (Mr ≈ 117; 117,15 g/mol) y grupo isopropilo (-CH(CH3)2), es esencial y glucogénica (succinil-CoA). El cambio Glu6→Val en la hemoglobina β crea un parche hidrofóbico causante de la anemia falciforme."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Val</strong> e <strong>V</strong> derivam diretamente de <em>Valine</em> (Valina). No sistema de Margaret Dayhoff, integra os seis aminoácidos de inicial única (<strong>CHIMSV</strong>), e a letra <strong>V</strong> ainda lembra sua cadeia lateral em V.",
+          "en-US": "<strong>Val</strong> and <strong>V</strong> derive directly from <em>Valine</em>. In Margaret Dayhoff's system, it belongs to the six amino acids with a unique first letter (<strong>CHIMSV</strong>), and <strong>V</strong> also echoes its V-shaped side chain.",
+          "es-ES": "<strong>Val</strong> y <strong>V</strong> derivan directamente de <em>Valine</em> (Valina). En el sistema de Margaret Dayhoff pertenece a los seis aminoácidos de inicial única (<strong>CHIMSV</strong>) y la <strong>V</strong> recuerda su cadena en V."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,32; pK<sub>2</sub> = 9,62; pI = 5,97). Sua cadeia isopropil hidrofóbica se associa a outros resíduos apolares no interior das proteínas, estabilizando o enovelamento.",
+          "en-US": "Classified as <strong>nonpolar branched aliphatic (BCAA)</strong> (pK<sub>1</sub> = 2.32; pK<sub>2</sub> = 9.62; pI = 5.97). Its hydrophobic isopropyl side chain clusters with other nonpolar residues inside proteins, stabilizing folding.",
+          "es-ES": "Clasificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,32; pK<sub>2</sub> = 9,62; pI = 5,97). Su cadena isopropilo hidrofóbica se agrupa en el interior proteico estabilizando el plegamiento."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 117; 117,15 g/mol) e grupo isopropil (-CH(CH<sub>3</sub>)<sub>2</sub>), é essencial e glicogênica (gera succinil-CoA). A troca Glu6→Val na hemoglobina β cria uma região hidrofóbica na superfície causadora da <strong>anemia falciforme</strong>.",
+          "en-US": "With formula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 117; 117.15 g/mol) and an isopropyl group (-CH(CH<sub>3</sub>)<sub>2</sub>), it is essential and glucogenic (yielding succinyl-CoA). The Glu6→Val substitution in β-hemoglobin creates a sticky hydrophobic patch causing <strong>sickle cell anemia</strong>.",
+          "es-ES": "Con fórmula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 117; 117,15 g/mol) y grupo isopropilo (-CH(CH<sub>3</sub>)<sub>2</sub>), es esencial y glucogénica (succinil-CoA). El cambio Glu6→Val en la hemoglobina β crea un parche hidrofóbico causante de la <strong>anemia falciforme</strong>."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a succinil-CoA)",
+      "en-US": "Glucogenic (degraded to succinyl-CoA)",
+      "es-ES": "Glucogénico (degradado a succinil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do piruvato",
+      "en-US": "Pyruvate family",
+      "es-ES": "Familia del piruvato"
+    }
+  },
+  {
+    "id": "leu",
+    "code3": "Leu",
+    "code1": "L",
+    "image": "./images/amino-acids/leucina.webp",
+    "formula": "C6H13NO2",
+    "color": "#64748B",
+    "molarMass": "131,17",
+    "codons": [
+      "UUA",
+      "UUG",
+      "CUU",
+      "CUC",
+      "CUA",
+      "CUG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Leucina",
+      "en-US": "Leucine",
+      "es-ES": "Leucina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático Ramificado, Apolar (Hidrofóbico)",
+      "en-US": "Branched Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático Ramificado, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral isobutil fortemente hidrofóbica que estabiliza o núcleo das proteínas)",
+      "en-US": "Nonpolar (strongly hydrophobic isobutyl side chain that stabilizes protein hydrophobic cores)",
+      "es-ES": "Apolar (cadena lateral isobutilo fuertemente hidrofóbica que estabiliza el núcleo proteico)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Cadeia ramificada",
+        "en-US": "Branched-chain",
+        "es-ES": "Cadena ramificada"
+      },
+      {
+        "pt-BR": "BCAA",
+        "en-US": "BCAA",
+        "es-ES": "BCAA"
+      }
+    ],
+    "tip": {
+      "pt-BR": "BCAA essencial muito abundante em proteínas, codificado por 6 códons e um dos únicos dois aminoácidos exclusivamente cetogênicos.",
+      "en-US": "Abundant essential BCAA encoded by 6 codons and one of only two exclusively ketogenic amino acids.",
+      "es-ES": "BCAA esencial muy abundante en proteínas, codificado por 6 codones y uno de los únicos dos aminoácidos exclusivamente cetogénicos."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo isobutil (-CH₂-CH(CH₃)₂) com carbonos equivalentes δ1 e δ2, isômero estrutural da isoleucina e altamente hidrofóbico.",
+      "en-US": "Isobutyl group (-CH₂-CH(CH₃)₂) with equivalent δ1 and δ2 carbons, structural isomer of isoleucine and strongly hydrophobic.",
+      "es-ES": "Grupo isobutilo (-CH₂-CH(CH₃)₂) con carbonos equivalentes δ1 y δ2, isómero estructural de la isoleucina y muy hidrofóbico."
+    },
+    "physicochemical": {
+      "pKa1": "2,36",
+      "pKa2": "9,60",
+      "pKr": null,
+      "pI": "5,98"
+    },
+    "biologicalRole": {
+      "pt-BR": "Um dos aminoácidos mais abundantes em proteínas e exclusivamente cetogênico (não contribui para a gliconeogênese), gerando corpos cetônicos no jejum; degradado em tecidos extra-hepáticos e ativador da via mTORC1.",
+      "en-US": "One of the most abundant residues in proteins and exclusively ketogenic (cannot contribute to gluconeogenesis), substantially supporting ketosis during starvation; oxidized in extrahepatic tissues and activates mTORC1.",
+      "es-ES": "Uno de los residuos más abundantes en proteínas y exclusivamente cetogénico (no contribuye a la gluconeogénesis), aportando cuerpos cetónicos en el ayuno; degradado en tejidos extrahepáticos y activador de mTORC1."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C6H13NO2 (Mr ≈ 131; 131,17 g/mol — isômero da isoleucina, mas com apenas 1 carbono quiral) e 6 códons no mRNA, é exclusivamente cetogênica (junto com a lisina), contribuindo fortemente para a formação de corpos cetônicos no jejum.",
+      "en-US": "With formula C6H13NO2 (Mr ≈ 131; 131.17 g/mol — isomer of isoleucine, with only 1 chiral carbon) and 6 mRNA codons, it is exclusively ketogenic (along with lysine), contributing substantially to ketone body formation during starvation.",
+      "es-ES": "Con fórmula C6H13NO2 (Mr ≈ 131; 131,17 g/mol — isómero de la isoleucina con solo 1 carbono quiral) y 6 codones, es exclusivamente cetogénica (junto con la lisina), contribuyendo a la cetosis en el ayuno."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Leu</strong> vem das três primeiras letras de <em>Leucine</em>. Na convenção de 1 letra de Dayhoff (grupo <strong>AGLPT</strong>), ficou com <strong>L</strong> por ser mais comum em proteínas do que a Lisina (que recebeu a letra vizinha <strong>K</strong>).",
+          "en-US": "<strong>Leu</strong> comes from the first three letters of <em>Leucine</em>. Under Dayhoff's 1-letter convention (<strong>AGLPT</strong> rule), it kept <strong>L</strong> because it is more abundant in proteins than Lysine (which was assigned the adjacent letter <strong>K</strong>).",
+          "es-ES": "<strong>Leu</strong> proviene de <em>Leucine</em>. En la convención de Dayhoff (regla <strong>AGLPT</strong>) conservó la <strong>L</strong> por ser más común en proteínas que la Lisina (a la que se asignó la letra vecina <strong>K</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,36; pK<sub>2</sub> = 9,60; pI = 5,98). Sua cadeia isobutil hidrofóbica agrupa-se no interior das proteínas e estabiliza interfaces hidrofóbicas como os <em>zíperes de leucina</em>.",
+          "en-US": "Classified as <strong>nonpolar branched aliphatic (BCAA)</strong> (pK<sub>1</sub> = 2.36; pK<sub>2</sub> = 9.60; pI = 5.98). Its hydrophobic isobutyl chain packs into protein interiors and stabilizes hydrophobic interfaces such as <em>leucine zippers</em>.",
+          "es-ES": "Clasificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,36; pK<sub>2</sub> = 9,60; pI = 5,98). Su cadena isobutilo hidrofóbica se agrupa en el interior proteico y estabiliza <em>cremalleras de leucina</em>."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131,17 g/mol — isômero da isoleucina, mas com apenas 1 carbono quiral) e 6 códons no mRNA, é <strong>exclusivamente cetogênica</strong> (junto com a lisina), contribuindo fortemente para a formação de corpos cetônicos no jejum.",
+          "en-US": "With formula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131.17 g/mol — isomer of isoleucine, with only 1 chiral carbon) and 6 mRNA codons, it is <strong>exclusively ketogenic</strong> (along with lysine), contributing substantially to ketone body formation during starvation.",
+          "es-ES": "Con fórmula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131,17 g/mol — isómero de la isoleucina con solo 1 carbono quiral) y 6 codones, es <strong>exclusivamente cetogénica</strong> (junto con la lisina), contribuyendo a la cetosis en el ayuno."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Exclusivamente cetogênico (degradado a acetil-CoA e acetoacetato)",
+      "en-US": "Exclusively ketogenic (degraded to acetyl-CoA and acetoacetate)",
+      "es-ES": "Exclusivamente cetogénico (degradado a acetil-CoA y acetoacetato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do piruvato",
+      "en-US": "Pyruvate family",
+      "es-ES": "Familia del piruvato"
+    }
+  },
+  {
+    "id": "ile",
+    "code3": "Ile",
+    "code1": "I",
+    "image": "./images/amino-acids/isoleucina.webp",
+    "formula": "C6H13NO2",
+    "color": "#64748B",
+    "molarMass": "131,17",
+    "codons": [
+      "AUU",
+      "AUC",
+      "AUA"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Isoleucina",
+      "en-US": "Isoleucine",
+      "es-ES": "Isoleucina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático Ramificado, Apolar (Hidrofóbico)",
+      "en-US": "Branched Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático Ramificado, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral sec-butil altamente hidrofóbica, típica do núcleo proteico)",
+      "en-US": "Nonpolar (highly hydrophobic sec-butyl side chain typical of protein interiors)",
+      "es-ES": "Apolar (cadena lateral sec-butilo altamente hidrofóbica típica del núcleo proteico)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Cadeia ramificada",
+        "en-US": "Branched-chain",
+        "es-ES": "Cadena ramificada"
+      },
+      {
+        "pt-BR": "Isômero",
+        "en-US": "Isomer",
+        "es-ES": "Isómero"
+      }
+    ],
+    "tip": {
+      "pt-BR": "BCAA essencial isômero da leucina (C₆H₁₃NO₂), com dois carbonos quirais e único aminoácido codificado por exatamente 3 códons.",
+      "en-US": "Essential BCAA isomer of leucine (C₆H₁₃NO₂), with two chiral carbons and the only amino acid encoded by exactly 3 codons.",
+      "es-ES": "BCAA esencial isómero de la leucina (C₆H₁₃NO₂), con dos carbonos quirales y único aminoácido codificado por exactamente 3 codones."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo sec-butil (-CH(CH₃)-CH₂-CH₃) ramificado no carbono β, conferindo um segundo centro quiral à molécula.",
+      "en-US": "Sec-butyl group (-CH(CH₃)-CH₂-CH₃) branched at the β-carbon, conferring a second chiral center on the molecule.",
+      "es-ES": "Grupo sec-butilo (-CH(CH₃)-CH₂-CH₃) ramificado en el carbono β, lo que confiere un segundo centro quiral."
+    },
+    "physicochemical": {
+      "pKa1": "2,36",
+      "pKa2": "9,68",
+      "pKr": null,
+      "pI": "6,02"
+    },
+    "biologicalRole": {
+      "pt-BR": "Estabiliza núcleos hidrofóbicos e hélices transmembrana; é degradada em tecidos extra-hepáticos (músculo, rim, cérebro) gerando tanto acetil-CoA quanto succinil-CoA (tanto cetogênica quanto glicogênica).",
+      "en-US": "Stabilizes hydrophobic cores and transmembrane helices; oxidized in extrahepatic tissues (muscle, kidney, brain) to both acetyl-CoA and succinyl-CoA (both ketogenic and glucogenic).",
+      "es-ES": "Estabiliza núcleos hidrofóbicos y hélices transmembrana; se degrada en tejidos extrahepáticos produciendo tanto acetil-CoA como succinil-CoA (cetogénica y glucogénica)."
+    },
+    "justification": {
+      "pt-BR": "Compartilha a fórmula C6H13NO2 (Mr ≈ 131; 131,17 g/mol) com a leucina, mas sua cadeia sec-butil torna o carbono β assimétrico (dois centros quirais, como a treonina). É o único aminoácido com exatamente 3 códons (AUU, AUC, AUA) e é glicogênica e cetogênica.",
+      "en-US": "Shares formula C6H13NO2 (Mr ≈ 131; 131.17 g/mol) with leucine, but its sec-butyl chain creates an asymmetric β-carbon (two chiral centers, like threonine). It is the only amino acid with exactly 3 codons (AUU, AUC, AUA) and is both glucogenic and ketogenic.",
+      "es-ES": "Comparte la fórmula C6H13NO2 (Mr ≈ 131; 131,17 g/mol) con la leucina, pero su cadena sec-butilo aporta dos centros quirales (como la treonina). Es el único aminoácido con exactamente 3 codones (AUU, AUC, AUA) y es glucogénica y cetogénica."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Ile</strong> e <strong>I</strong> vêm de <em>Isoleucine</em> (Isoleucina). No código de Dayhoff, pertence aos seis aminoácidos com inicial única (<strong>CHIMSV</strong>), e a sigla <strong>Ile</strong> evita confusão com o prefixo químico <em>iso-</em>.",
+          "en-US": "<strong>Ile</strong> and <strong>I</strong> come from <em>Isoleucine</em>. In Dayhoff's system, it belongs to the six amino acids with a unique first letter (<strong>CHIMSV</strong>), and <strong>Ile</strong> avoids ambiguity with the chemical prefix <em>iso-</em>.",
+          "es-ES": "<strong>Ile</strong> e <strong>I</strong> provienen de <em>Isoleucine</em> (Isoleucina). En el código de Dayhoff pertenece a los seis aminoácidos de inicial única (<strong>CHIMSV</strong>) y <strong>Ile</strong> evita confusión con el prefijo <em>iso-</em>."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,36; pK<sub>2</sub> = 9,68; pI = 6,02). Sua cadeia hidrofóbica <em>sec</em>-butil agrupa-se no interior das proteínas e estabiliza o enovelamento pelo efeito hidrofóbico.",
+          "en-US": "Classified as <strong>nonpolar branched aliphatic (BCAA)</strong> (pK<sub>1</sub> = 2.36; pK<sub>2</sub> = 9.68; pI = 6.02). Its hydrophobic <em>sec</em>-butyl side chain clusters inside proteins, stabilizing folding via the hydrophobic effect.",
+          "es-ES": "Clasificada como <strong>apolar alifática ramificada (BCAA)</strong> (pK<sub>1</sub> = 2,36; pK<sub>2</sub> = 9,68; pI = 6,02). Su cadena <em>sec</em>-butilo hidrofóbica estabiliza el plegamiento por efecto hidrofóbico."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Compartilha a fórmula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131,17 g/mol) com a leucina, mas sua cadeia <em>sec</em>-butil torna o carbono β assimétrico (<strong>dois centros quirais</strong>, como a treonina). É o único aminoácido com exatamente 3 códons (AUU, AUC, AUA) e é glicogênica e cetogênica.",
+          "en-US": "Shares formula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131.17 g/mol) with leucine, but its <em>sec</em>-butyl chain creates an asymmetric β-carbon (<strong>two chiral centers</strong>, like threonine). It is the only amino acid with exactly 3 codons (AUU, AUC, AUA) and is both glucogenic and ketogenic.",
+          "es-ES": "Comparte la fórmula <strong>C<sub>6</sub>H<sub>13</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 131; 131,17 g/mol) con la leucina, pero su cadena <em>sec</em>-butilo aporta <strong>dos centros quirales</strong> (como la treonina). Es el único aminoácido con exactamente 3 codones (AUU, AUC, AUA) y es glucogénica y cetogénica."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico e cetogênico (gera succinil-CoA e acetil-CoA)",
+      "en-US": "Glucogenic and ketogenic (yields succinyl-CoA and acetyl-CoA)",
+      "es-ES": "Glucogénico y cetogénico (origina succinil-CoA y acetil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato / piruvato (via treonina em bactérias)",
+      "en-US": "Oxaloacetate / pyruvate family (via threonine in bacteria)",
+      "es-ES": "Familia del oxalacetato / piruvato (vía treonina en bacterias)"
+    }
+  },
+  {
+    "id": "met",
+    "code3": "Met",
+    "code1": "M",
+    "image": "./images/amino-acids/metionina.webp",
+    "formula": "C5H11NO2S",
+    "color": "#64748B",
+    "molarMass": "149,21",
+    "codons": [
+      "AUG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Metionina",
+      "en-US": "Methionine",
+      "es-ES": "Metionina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Alifático Sulfurizado, Apolar (Hidrofóbico)",
+      "en-US": "Sulfur-Containing Aliphatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Alifático Azufrado, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (contém um grupo tioéter levemente apolar, incapaz de formar pontes dissulfeto)",
+      "en-US": "Nonpolar (contains a slightly nonpolar thioether group, unable to form disulfide bonds)",
+      "es-ES": "Apolar (contiene un grupo tioéter ligeramente apolar, incapaz de formar puentes disulfuro)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Contém enxofre",
+        "en-US": "Contains sulfur",
+        "es-ES": "Contiene azufre"
+      },
+      {
+        "pt-BR": "Inicia tradução",
+        "en-US": "Starts translation",
+        "es-ES": "Inicia la traducción"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Um dos dois aminoácidos sulfurados (tioéter apolar); codificado pelo códon único de iniciação AUG e precursor do cofator SAM (doador de grupos metil).",
+      "en-US": "One of the two sulfur-containing amino acids (nonpolar thioether); encoded by the unique start codon AUG and precursor to cofactor SAM (methyl donor).",
+      "es-ES": "Uno de los dos aminoácidos azufrados (tioéter apolar); codificado por el codón único de inicio AUG y precursor del cofactor SAM (donante de metilo)."
+    },
+    "sideChain": {
+      "pt-BR": "Cadeia linear contendo um grupo tioéter (-CH₂-CH₂-S-CH₃) levemente apolar, sem hidrogênio ionizável no enxofre.",
+      "en-US": "Linear chain containing a slightly nonpolar thioether group (-CH₂-CH₂-S-CH₃), lacking an ionizable sulfur hydrogen.",
+      "es-ES": "Cadena lineal con un grupo tioéter (-CH₂-CH₂-S-CH₃) ligeramente apolar, sin hidrógeno ionizable en el azufre."
+    },
+    "physicochemical": {
+      "pKa1": "2,28",
+      "pKa2": "9,21",
+      "pKr": null,
+      "pI": "5,74"
+    },
+    "biologicalRole": {
+      "pt-BR": "Sinaliza o início da tradução no códon AUG (além de posições internas), origina a S-adenosilmetionina (SAM) — cofator de transferência de grupos metil (como na síntese de creatina) — e fornece grupos propilamino para poliaminas (espermina e espermidina).",
+      "en-US": "Signals translation initiation at the AUG codon (as well as internal residues), yields S-adenosylmethionine (SAM) — a methyl-group transfer cofactor (e.g., creatine synthesis) — and supplies propylamino groups for polyamines (spermine and spermidine).",
+      "es-ES": "Señaliza el inicio de la traducción en el codón AUG, origina S-adenosilmetionina (SAM) para transferencias de grupos metilo (como en la creatina) y aporta grupos propilamino para poliaminas (espermina y espermidina)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C5H11NO2S (Mr ≈ 149; 149,21 g/mol), tem um único códon — o códon de iniciação AUG (junto com Trp, os únicos com 1 códon) — e forma a S-adenosilmetionina (SAM), cofator essencial em transferências de grupos metil.",
+      "en-US": "With formula C5H11NO2S (Mr ≈ 149; 149.21 g/mol), it has a single codon — the initiation codon AUG (with Trp, the only single-codon amino acids) — and forms S-adenosylmethionine (SAM), a key cofactor for methyl-group transfers.",
+      "es-ES": "Con fórmula C5H11NO2S (Mr ≈ 149; 149,21 g/mol), posee un único codón — el codón de inicio AUG (junto con Trp, los únicos de 1 codón) — y origina S-adenosilmetionina (SAM) para transferencias de grupos metilo."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Met</strong> e <strong>M</strong> derivam diretamente de <em>Methionine</em> (Metionina), integrante do grupo de seis aminoácidos com primeira letra única no código de Margaret Dayhoff (<strong>CHIMSV</strong>).",
+          "en-US": "<strong>Met</strong> and <strong>M</strong> derive directly from <em>Methionine</em>, one of the six amino acids with a unique starting letter in Margaret Dayhoff's code (<strong>CHIMSV</strong>).",
+          "es-ES": "<strong>Met</strong> y <strong>M</strong> derivan directamente de <em>Methionine</em> (Metionina), uno de los seis aminoácidos con inicial única en el código de Margaret Dayhoff (<strong>CHIMSV</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "É um dos dois aminoácidos com enxofre, mas classificado nos <strong>apolares alifáticos</strong> (pK<sub>1</sub> = 2,28; pK<sub>2</sub> = 9,21; pI = 5,74): seu enxofre forma um grupo <strong>tioéter (-S-CH<sub>3</sub>)</strong> não ionizável, diferente do tiol (-SH) reativo da cisteína.",
+          "en-US": "It is one of the two sulfur-containing amino acids, yet belongs to the <strong>nonpolar aliphatic</strong> class (pK<sub>1</sub> = 2.28; pK<sub>2</sub> = 9.21; pI = 5.74): its sulfur is in a non-ionizable <strong>thioether (-S-CH<sub>3</sub>)</strong> group, unlike cysteine's reactive thiol (-SH).",
+          "es-ES": "Es uno de los dos aminoácidos azufrados, pero pertenece a los <strong>apolares alifáticos</strong> (pK<sub>1</sub> = 2,28; pK<sub>2</sub> = 9,21; pI = 5,74): su azufre forma un grupo <strong>tioéter (-S-CH<sub>3</sub>)</strong> no ionizable, distinto del tiol (-SH) de la cisteína."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 149; 149,21 g/mol), tem um único códon — o códon de iniciação <strong>AUG</strong> (junto com Trp, os únicos com 1 códon) — e forma a <strong>S-adenosilmetionina (SAM)</strong>, cofator essencial em transferências de grupos metil.",
+          "en-US": "With formula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 149; 149.21 g/mol), it has a single codon — the initiation codon <strong>AUG</strong> (with Trp, the only single-codon amino acids) — and forms <strong>S-adenosylmethionine (SAM)</strong>, a key cofactor for methyl-group transfers.",
+          "es-ES": "Con fórmula <strong>C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 149; 149,21 g/mol), posee un único codón — el codón de inicio <strong>AUG</strong> (junto con Trp, los únicos de 1 codón) — y origina <strong>S-adenosilmetionina (SAM)</strong> para transferencias de grupos metilo."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a succinil-CoA)",
+      "en-US": "Glucogenic (degraded to succinyl-CoA)",
+      "es-ES": "Glucogénico (degradado a succinil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato (via aspartato em bactérias)",
+      "en-US": "Oxaloacetate family (via aspartate in bacteria)",
+      "es-ES": "Familia del oxalacetato (vía aspartato en bacterias)"
+    }
+  },
+  {
+    "id": "pro",
+    "code3": "Pro",
+    "code1": "P",
+    "image": "./images/amino-acids/prolina.webp",
+    "formula": "C5H9NO2",
+    "color": "#64748B",
+    "molarMass": "115,13",
+    "codons": [
+      "CCU",
+      "CCC",
+      "CCA",
+      "CCG"
+    ],
+    "groupKey": "nonpolar",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Prolina",
+      "en-US": "Proline",
+      "es-ES": "Prolina"
+    },
+    "group": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Cíclico (Iminoácido), Apolar (Hidrofóbico)",
+      "en-US": "Cyclic (Imino Acid), Nonpolar (Hydrophobic)",
+      "es-ES": "Cíclico (Iminoácido), Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (cadeia lateral alifática cíclica rígida ligada ao nitrogênio α-amino)",
+      "en-US": "Nonpolar (rigid cyclic aliphatic side chain covalently bonded to the α-amino nitrogen)",
+      "es-ES": "Apolar (cadena lateral alifática cíclica rígida unida al nitrógeno α-amino)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (sintetizado a partir do glutamato; maior demanda no crescimento ou em estados de doença)",
+      "en-US": "Conditionally essential (synthesized from glutamate; higher demand during growth or illness)",
+      "es-ES": "Condicionalmente esencial (sintetizado a partir del glutamato; mayor demanda en crecimiento o enfermedad)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Forma anel",
+        "en-US": "Forms ring",
+        "es-ES": "Forma un anillo"
+      },
+      {
+        "pt-BR": "Quebra hélices alfa",
+        "en-US": "Breaks alpha helices",
+        "es-ES": "Rompe hélices alfa"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Único aminoácido cíclico (amina secundária / grupo imino): impede rotação N–Cα, quebra α-hélices, favorece voltas β e é hidroxilado no colágeno via vitamina C.",
+      "en-US": "Only cyclic amino acid (secondary amino / imino group): prevents N–Cα rotation, breaks α helices, favors β turns, and is hydroxylated in collagen via vitamin C.",
+      "es-ES": "Único aminoácido cíclico (grupo amino secundario / imino): impide la rotación N–Cα, rompe hélices α, favorece giros β y se hidroxila en el colágeno con vitamina C."
+    },
+    "sideChain": {
+      "pt-BR": "Cadeia alifática fechada em anel pirrolidínico sobre o nitrogênio α-amino (grupo imino), impedindo a rotação da ligação N–Cα e eliminando o hidrogênio amídico em ligações peptídicas.",
+      "en-US": "Aliphatic chain closed into a rigid pyrrolidine ring with the α-amino nitrogen (imino group), preventing N–Cα rotation and removing the amide hydrogen in peptide bonds.",
+      "es-ES": "Cadena alifática cerrada en un anillo pirrolidínico con el nitrógeno α-amino (grupo imino), que impide la rotación N–Cα y elimina el hidrógeno amídico."
+    },
+    "physicochemical": {
+      "pKa1": "1,99",
+      "pKa2": "10,96",
+      "pKr": null,
+      "pI": "6,48"
+    },
+    "biologicalRole": {
+      "pt-BR": "Introduz dobras desestabilizadoras em α-hélices, mas é frequente em voltas β (cerca de 6% das suas ligações peptídicas adotam configuração cis); no colágeno, sua hidroxilação dependente de vitamina C gera 4-hidroxiprolina (cuja falta leva ao escorbuto).",
+      "en-US": "Introduces destabilizing kinks in α helices yet is common in β turns (~6% of its peptide bonds adopt the cis configuration); in collagen, vitamin C-dependent hydroxylation produces 4-hydroxyproline (deficiency causes scurvy).",
+      "es-ES": "Introduce giros que desestabilizan hélices α, pero abunda en giros β (~6% de sus enlaces peptídicos son cis); en el colágeno, su hidroxilación dependiente de vitamina C forma 4-hidroxiprolina (su déficit causa escorbuto)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C5H9NO2 (Mr ≈ 115; 115,13 g/mol), tem cerca de 6% das suas ligações peptídicas em configuração cis (contra menos de 0,05% nos demais). No colágeno, origina o aminoácido incomum 4-hidroxiprolina em reação dependente de vitamina C.",
+      "en-US": "With formula C5H9NO2 (Mr ≈ 115; 115.13 g/mol), ~6% of its peptide bonds adopt the cis configuration (vs. less than 0.05% for other residues). In collagen, it forms the uncommon residue 4-hydroxyproline via a vitamin C-dependent reaction.",
+      "es-ES": "Con fórmula C5H9NO2 (Mr ≈ 115; 115,13 g/mol), ~6% de sus enlaces peptídicos adoptan configuración cis (frente a menos del 0,05% en los demás). En el colágeno origina 4-hidroxiprolina en una reacción dependiente de vitamina C."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Pro</strong> vem das três primeiras letras de <em>Proline</em>. Na convenção de 1 letra de Margaret Dayhoff (grupo <strong>AGLPT</strong>), manteve <strong>P</strong> por ser mais comum em proteínas do que <em>Phenylalanine</em> (que usa <strong>F</strong> por fonética).",
+          "en-US": "<strong>Pro</strong> comes from the first three letters of <em>Proline</em>. In Margaret Dayhoff's 1-letter convention (<strong>AGLPT</strong> rule), it kept <strong>P</strong> because it is more abundant in proteins than <em>Phenylalanine</em> (which uses phonetic <strong>F</strong>).",
+          "es-ES": "<strong>Pro</strong> proviene de <em>Proline</em>. En la convención de Dayhoff (regla <strong>AGLPT</strong>) conservó la <strong>P</strong> por ser más común en proteínas que <em>Phenylalanine</em> (que usa la fonética <strong>F</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>apolares alifáticos</strong> (pK<sub>1</sub> = 1,99; pK<sub>2</sub> = 10,96; pI = 6,48), é o único aminoácido com grupo amino secundário (imino) em anel rígido. Sem rotação N–Cα nem H amídico para pontes de H, <strong>quebra α-hélices</strong> e favorece voltas β.",
+          "en-US": "Classified as <strong>nonpolar aliphatic</strong> (pK<sub>1</sub> = 1.99; pK<sub>2</sub> = 10.96; pI = 6.48), it is the only amino acid with a rigid secondary amino (imino) ring. Lacking N–Cα rotation and an amide H for H-bonding, it <strong>disrupts α helices</strong> and promotes β turns.",
+          "es-ES": "Clasificada como <strong>apolar alifática</strong> (pK<sub>1</sub> = 1,99; pK<sub>2</sub> = 10,96; pI = 6,48), es el único aminoácido con grupo amino secundario (imino) en anillo rígido: sin rotación N–Cα ni H amídico, <strong>rompe hélices α</strong> y favorece giros β."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 115; 115,13 g/mol), tem cerca de 6% das suas ligações peptídicas em configuração <em>cis</em> (contra menos de 0,05% nos demais). No colágeno, origina o aminoácido incomum <strong>4-hidroxiprolina</strong> em reação dependente de vitamina C.",
+          "en-US": "With formula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 115; 115.13 g/mol), ~6% of its peptide bonds adopt the <em>cis</em> configuration (vs. less than 0.05% for other residues). In collagen, it forms the uncommon residue <strong>4-hydroxyproline</strong> via a vitamin C-dependent reaction.",
+          "es-ES": "Con fórmula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 115; 115,13 g/mol), ~6% de sus enlaces peptídicos adoptan configuración <em>cis</em> (frente a menos del 0,05% en los demás). En el colágeno origina <strong>4-hidroxiprolina</strong> en una reacción dependiente de vitamina C."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a α-cetoglutarato via glutamato)",
+      "en-US": "Glucogenic (degraded to α-ketoglutarate via glutamate)",
+      "es-ES": "Glucogénico (degradado a α-cetoglutarato vía glutamato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do α-cetoglutarato (via glutamato)",
+      "en-US": "α-Ketoglutarate family (via glutamate)",
+      "es-ES": "Familia del α-cetoglutarato (vía glutamato)"
+    }
+  },
+  {
+    "id": "phe",
+    "code3": "Phe",
+    "code1": "F",
+    "image": "./images/amino-acids/fenilalanina.webp",
+    "formula": "C9H11NO2",
+    "color": "#7C3AED",
+    "molarMass": "165,19",
+    "codons": [
+      "UUU",
+      "UUC"
+    ],
+    "groupKey": "aromatic",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Fenilalanina",
+      "en-US": "Phenylalanine",
+      "es-ES": "Fenilalanina"
+    },
+    "group": {
+      "pt-BR": "Aromático",
+      "en-US": "Aromatic",
+      "es-ES": "Aromático"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Aromático, Apolar (Hidrofóbico)",
+      "en-US": "Aromatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Aromático, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Apolar (o mais hidrofóbico dos três aromáticos, pois seu anel benzênico não possui grupos polares)",
+      "en-US": "Nonpolar (the most hydrophobic of the three aromatics, since its benzene ring has no polar groups)",
+      "es-ES": "Apolar (el más hidrofóbico de los tres aromáticos, al carecer de grupos polares en su anillo bencénico)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Anel aromático",
+        "en-US": "Aromatic ring",
+        "es-ES": "Anillo aromático"
+      },
+      {
+        "pt-BR": "Hidrofóbica",
+        "en-US": "Hydrophobic",
+        "es-ES": "Hidrofóbica"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Aromático hidrofóbico (alanina ligada a um anel benzênico); defeito em sua hidroxilação a tirosina causa a doença metabólica PKU.",
+      "en-US": "Hydrophobic aromatic (alanine linked to a benzene ring); defective hydroxylation to tyrosine causes the metabolic disorder PKU.",
+      "es-ES": "Aromático hidrofóbico (alanina unida a un anillo bencénico); el defecto en su hidroxilación a tirosina causa el trastorno metabólico PKU."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo benzil (-CH₂-C₆H₅): anel benzênico aromático planar fortemente hidrofóbico, contribuindo muito menos para a absorção UV em 280 nm do que Trp e Tyr.",
+      "en-US": "Benzyl group (-CH₂-C₆H₅): strongly hydrophobic planar benzene ring contributing much less to 280 nm UV absorbance than Trp and Tyr.",
+      "es-ES": "Grupo bencilo (-CH₂-C₆H₅): anillo bencénico aromático plano muy hidrofóbico que contribuye poco a la absorbancia UV a 280 nm frente a Trp y Tyr."
+    },
+    "physicochemical": {
+      "pKa1": "1,83",
+      "pKa2": "9,13",
+      "pKr": null,
+      "pI": "5,48"
+    },
+    "biologicalRole": {
+      "pt-BR": "Precursor direto da tirosina (via fenilalanina hidroxilase dependente de tetraidrobiopterina); o defeito genético nessa enzima causa fenilcetonúria (PKU). Também integra o dipeptídeo aspartame e, em plantas, origina lignina e compostos aromáticos como o cinamato.",
+      "en-US": "Direct precursor of tyrosine (via tetrahydrobiopterin-dependent phenylalanine hydroxylase); genetic deficiency causes phenylketonuria (PKU). Also part of the sweetener aspartame and, in plants, yields lignin and cinnamate.",
+      "es-ES": "Precursor directo de la tirosina (vía fenilalanina hidroxilasa dependiente de tetrahidrobiopterina); su déficit genético causa fenilcetonuria (PKU). Integra el aspartamo y, en plantas, origina lignina y cinamato."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C9H11NO2 (Mr ≈ 165; 165,19 g/mol) e cadeia benzil, é essencial e tanto glicogênica quanto cetogênica. A deficiência da fenilalanina hidroxilase acumula fenilpiruvato e causa fenilcetonúria (PKU) (por isso produtos com aspartame trazem alerta).",
+      "en-US": "With formula C9H11NO2 (Mr ≈ 165; 165.19 g/mol) and a benzyl side chain, it is essential and both glucogenic and ketogenic. Deficiency of phenylalanine hydroxylase accumulates phenylpyruvate and causes phenylketonuria (PKU) (explaining aspartame warnings).",
+      "es-ES": "Con fórmula C9H11NO2 (Mr ≈ 165; 165,19 g/mol) y cadena bencilo, es esencial, glucogénica y cetogénica. El déficit de fenilalanina hidroxilasa acumula fenilpiruvato y causa fenilcetonuria (PKU)."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Phe</strong> deriva de <em>Phenylalanine</em>. Na convenção de 1 letra de Margaret Dayhoff, integra os quatro símbolos foneticamente sugestivos (<strong>RFYW</strong>: <em><strong>F</strong>enylalanine</em>), evitando conflito com a Prolina (<strong>P</strong>).",
+          "en-US": "<strong>Phe</strong> comes from <em>Phenylalanine</em>. In Margaret Dayhoff's 1-letter convention, it belongs to the four phonetically suggestive symbols (<strong>RFYW</strong>: <em><strong>F</strong>enylalanine</em>), avoiding collision with Proline (<strong>P</strong>).",
+          "es-ES": "<strong>Phe</strong> deriva de <em>Phenylalanine</em>. En la convención de Dayhoff pertenece a los cuatro símbolos fonéticos (<strong>RFYW</strong>: <em><strong>F</strong>enilalanina</em>), evitando conflicto con la Prolina (<strong>P</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>aromáticos</strong> (pK<sub>1</sub> = 1,83; pK<sub>2</sub> = 9,13; pI = 5,48), é a mais <strong>apolar e hidrofóbica</strong> do grupo: diferentemente de tirosina e triptofano, não tem grupos polares no anel, contribuindo fortemente para o efeito hidrofóbico.",
+          "en-US": "Classified with <strong>aromatic R groups</strong> (pK<sub>1</sub> = 1.83; pK<sub>2</sub> = 9.13; pI = 5.48), it is the most <strong>nonpolar and hydrophobic</strong> of the three: lacking polar ring substituents, it contributes strongly to the hydrophobic effect.",
+          "es-ES": "Clasificada en los <strong>aromáticos</strong> (pK<sub>1</sub> = 1,83; pK<sub>2</sub> = 9,13; pI = 5,48), es la más <strong>apolar e hidrofóbica</strong> del grupo: al carecer de sustituyentes polares en el anillo, impulsa el efecto hidrofóbico."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 165; 165,19 g/mol) e cadeia benzil, é essencial e tanto glicogênica quanto cetogênica. A deficiência da fenilalanina hidroxilase acumula fenilpiruvato e causa <strong>fenilcetonúria (PKU)</strong> (por isso produtos com aspartame trazem alerta).",
+          "en-US": "With formula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 165; 165.19 g/mol) and a benzyl side chain, it is essential and both glucogenic and ketogenic. Deficiency of phenylalanine hydroxylase accumulates phenylpyruvate and causes <strong>phenylketonuria (PKU)</strong> (explaining aspartame warnings).",
+          "es-ES": "Con fórmula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>2</sub></strong> (M<sub>r</sub> ≈ 165; 165,19 g/mol) y cadena bencilo, es esencial, glucogénica y cetogénica. El déficit de fenilalanina hidroxilasa acumula fenilpiruvato y causa <strong>fenilcetonuria (PKU)</strong>."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico e cetogênico (gera fumarato e acetoacetato)",
+      "en-US": "Glucogenic and ketogenic (yields fumarate and acetoacetate)",
+      "es-ES": "Glucogénico y cetogénico (origina fumarato y acetoacetato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do fosfoenolpiruvato + eritrose 4-fosfato (via corismato em bactérias/plantas)",
+      "en-US": "Phosphoenolpyruvate + erythrose 4-phosphate family (via chorismate in bacteria/plants)",
+      "es-ES": "Familia de fosfoenolpiruvato + eritrosa 4-fosfato (vía corismato en bacterias/plantas)"
+    }
+  },
+  {
+    "id": "trp",
+    "code3": "Trp",
+    "code1": "W",
+    "image": "./images/amino-acids/triptofano.webp",
+    "formula": "C11H12N2O2",
+    "color": "#7C3AED",
+    "molarMass": "204,23",
+    "codons": [
+      "UGG"
+    ],
+    "groupKey": "aromatic",
+    "polarityKey": "nonpolar",
+    "name": {
+      "pt-BR": "Triptofano",
+      "en-US": "Tryptophan",
+      "es-ES": "Triptófano"
+    },
+    "group": {
+      "pt-BR": "Aromático",
+      "en-US": "Aromatic",
+      "es-ES": "Aromático"
+    },
+    "polarityTag": {
+      "pt-BR": "Apolar",
+      "en-US": "Nonpolar",
+      "es-ES": "Apolar"
+    },
+    "classification": {
+      "pt-BR": "Aromático, Apolar (Hidrofóbico)",
+      "en-US": "Aromatic, Nonpolar (Hydrophobic)",
+      "es-ES": "Aromático, Apolar (Hidrofóbico)"
+    },
+    "polarity": {
+      "pt-BR": "Relativamente apolar (hidrofóbico, mas mais polar que a fenilalanina devido ao nitrogênio do anel indólico)",
+      "en-US": "Relatively nonpolar (hydrophobic, yet more polar than phenylalanine due to the nitrogen of its indole ring)",
+      "es-ES": "Relativamente apolar (hidrofóbico, aunque más polar que la fenilalanina por el nitrógeno del anillo indólico)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Maior aromático",
+        "en-US": "Largest aromatic",
+        "es-ES": "Aromático más grande"
+      },
+      {
+        "pt-BR": "Anel indólico",
+        "en-US": "Indole ring",
+        "es-ES": "Anillo indólico"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Maior aminoácido dos 20 (anel indólico), domina a absorção UV a 280 nm, tem códon único UGG e origina a serotonina.",
+      "en-US": "Largest of the 20 amino acids (indole ring), dominates UV absorbance at 280 nm, has unique codon UGG, and yields serotonin.",
+      "es-ES": "El mayor de los 20 aminoácidos (anillo indólico), domina la absorción UV a 280 nm, tiene codón único UGG y origina serotonina."
+    },
+    "sideChain": {
+      "pt-BR": "Anel indólico (anel benzênico fundido a pirrol) volumoso que absorve fortemente luz UV em 280 nm — mais de 4 vezes mais intensamente que a tirosina em concentração equimolar.",
+      "en-US": "Bulky indole ring (fused benzene and pyrrole) that strongly absorbs UV light at 280 nm — more than four times as intensely as equimolar tyrosine.",
+      "es-ES": "Voluminoso anillo indólico (benceno fusionado a pirrol) que absorbe fuertemente luz UV a 280 nm — más de cuatro veces más que la tirosina equimolar."
+    },
+    "physicochemical": {
+      "pKa1": "2,38",
+      "pKa2": "9,39",
+      "pKr": null,
+      "pI": "5,89"
+    },
+    "biologicalRole": {
+      "pt-BR": "Principal responsável pela quantificação espectrofotométrica de proteínas a 280 nm; em animais é precursor do neurotransmissor serotonina (e da melatonina) e, em plantas, do hormônio de crescimento auxina (indol-3-acetato).",
+      "en-US": "Main contributor to protein spectrophotometric quantification at 280 nm; precursor to the neurotransmitter serotonin (and melatonin) in animals, and to the growth hormone auxin (indole-3-acetate) in plants.",
+      "es-ES": "Principal responsable de la cuantificación espectrofotométrica de proteínas a 280 nm; precursor de serotonina (y melatonina) en animales y de la hormona vegetal auxina (indol-3-acetato)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C11H12N2O2 (Mr ≈ 204; 204,23 g/mol — o maior dos 20), possui anel indólico cuja absorbância a 280 nm é mais de 4× superior à da tirosina. Codificado apenas por UGG, origina serotonina em animais e auxina em plantas.",
+      "en-US": "With formula C11H12N2O2 (Mr ≈ 204; 204.23 g/mol — largest of the 20), its indole ring absorbs over 4× more strongly at 280 nm than tyrosine. Encoded solely by UGG, it yields serotonin in animals and auxin in plants.",
+      "es-ES": "Con fórmula C11H12N2O2 (Mr ≈ 204; 204,23 g/mol — el mayor de los 20), su anillo indólico absorbe más de 4× a 280 nm que la tirosina. Codificado solo por UGG, origina serotonina en animales y auxina en plantas."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Trp</strong> vem das consoantes iniciais de <em>Tryptophan</em>. No sistema de 1 letra de Margaret Dayhoff, integra os quatro símbolos fonéticos (<strong>RFYW</strong>: \"<em>t<strong>W</strong>iptophan</em>\"), e o <strong>W</strong> também ajuda a lembrar seu anel duplo.",
+          "en-US": "<strong>Trp</strong> comes from the leading consonants of <em>Tryptophan</em>. In Margaret Dayhoff's 1-letter system, it belongs to the four phonetic symbols (<strong>RFYW</strong>: \"<em>t<strong>W</strong>iptophan</em>\"), and <strong>W</strong> also echoes its double ring.",
+          "es-ES": "<strong>Trp</strong> proviene de las consonantes de <em>Tryptophan</em>. En el código de Dayhoff pertenece a los cuatro símbolos fonéticos (<strong>RFYW</strong>: \"<em>t<strong>W</strong>iptophan</em>\"), y la <strong>W</strong> recuerda además su doble anillo."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificado nos <strong>aromáticos</strong> (pK<sub>1</sub> = 2,38; pK<sub>2</sub> = 9,39; pI = 5,89), é relativamente <strong>apolar (hidrofóbico)</strong> e contribui para o efeito hidrofóbico, embora o nitrogênio do anel indólico o torne mais polar do que a fenilalanina.",
+          "en-US": "Classified with <strong>aromatic R groups</strong> (pK<sub>1</sub> = 2.38; pK<sub>2</sub> = 9.39; pI = 5.89), it is relatively <strong>nonpolar (hydrophobic)</strong> and contributes to the hydrophobic effect, though its indole ring nitrogen makes it more polar than phenylalanine.",
+          "es-ES": "Clasificado en los <strong>aromáticos</strong> (pK<sub>1</sub> = 2,38; pK<sub>2</sub> = 9,39; pI = 5,89), es relativamente <strong>apolar (hidrofóbico)</strong>, aunque el nitrógeno del anillo indólico lo hace más polar que la fenilalanina."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>11</sub>H<sub>12</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 204; 204,23 g/mol — o maior dos 20), possui <strong>anel indólico</strong> cuja absorbância a 280 nm é mais de 4× superior à da tirosina. Codificado apenas por <strong>UGG</strong>, origina serotonina em animais e auxina em plantas.",
+          "en-US": "With formula <strong>C<sub>11</sub>H<sub>12</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 204; 204.23 g/mol — largest of the 20), its <strong>indole ring</strong> absorbs over 4× more strongly at 280 nm than tyrosine. Encoded solely by <strong>UGG</strong>, it yields serotonin in animals and auxin in plants.",
+          "es-ES": "Con fórmula <strong>C<sub>11</sub>H<sub>12</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 204; 204,23 g/mol — el mayor de los 20), su <strong>anillo indólico</strong> absorbe más de 4× a 280 nm que la tirosina. Codificado solo por <strong>UGG</strong>, origina serotonina en animales y auxina en plantas."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico e cetogênico (gera piruvato e acetil-CoA)",
+      "en-US": "Glucogenic and ketogenic (yields pyruvate and acetyl-CoA)",
+      "es-ES": "Glucogénico y cetogénico (origina piruvato y acetil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do fosfoenolpiruvato + eritrose 4-fosfato (via corismato em bactérias/plantas)",
+      "en-US": "Phosphoenolpyruvate + erythrose 4-phosphate family (via chorismate in bacteria/plants)",
+      "es-ES": "Familia de fosfoenolpiruvato + eritrosa 4-fosfato (vía corismato en bacterias/plantas)"
+    }
+  },
+  {
+    "id": "ser",
+    "code3": "Ser",
+    "code1": "S",
+    "image": "./images/amino-acids/serina.webp",
+    "formula": "C3H7NO3",
+    "color": "#0D9488",
+    "molarMass": "105,09",
+    "codons": [
+      "UCU",
+      "UCC",
+      "UCA",
+      "UCG",
+      "AGU",
+      "AGC"
+    ],
+    "groupKey": "polar",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Serina",
+      "en-US": "Serine",
+      "es-ES": "Serina"
+    },
+    "group": {
+      "pt-BR": "Polar",
+      "en-US": "Polar",
+      "es-ES": "Polar"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Hidroxilado, Polar Não Carregado",
+      "en-US": "Hydroxylated, Polar Uncharged",
+      "es-ES": "Hidroxilado, Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Polar não carregado (grupo hidroxila -OH forma ligações de hidrogênio com a água sem ionizar em pH 7,0)",
+      "en-US": "Polar uncharged (hydroxyl -OH forms hydrogen bonds with water without ionizing at pH 7.0)",
+      "es-ES": "Polar no cargado (su hidroxilo -OH forma puentes de hidrógeno con el agua sin ionizarse a pH 7,0)"
+    },
+    "essentiality": {
+      "pt-BR": "Não essencial (sintetizado pelo organismo a partir do 3-fosfoglicerato da glicólise)",
+      "en-US": "Nonessential (synthesized by the body from glycolytic 3-phosphoglycerate)",
+      "es-ES": "No esencial (sintetizado por el organismo a partir del 3-fosfoglicerato de la glucólisis)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Possui OH",
+        "en-US": "Has OH",
+        "es-ES": "Tiene OH"
+      },
+      {
+        "pt-BR": "Sítio de fosforilação",
+        "en-US": "Phosphorylation site",
+        "es-ES": "Sitio de fosforilación"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Alanina com uma hidroxila (-OH); codificado por 6 códons, atua na catálise da quimotripsina e é alvo clássico de fosforilação.",
+      "en-US": "Alanine with a hydroxyl (-OH) group; encoded by 6 codons, drives chymotrypsin catalysis, and is a classic phosphorylation target.",
+      "es-ES": "Alanina con un hidroxilo (-OH); codificado por 6 codones, actúa en la catálisis de la quimotripsina y es blanco clásico de fosforilación."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo hidroximetil (-CH₂-OH) polar neutro que forma ligações de hidrogênio e atua como nucleófilo catalítico em enzimas como serina-proteases.",
+      "en-US": "Polar uncharged hydroxymethyl group (-CH₂-OH) that forms hydrogen bonds and acts as a catalytic nucleophile in serine proteases.",
+      "es-ES": "Grupo hidroximetilo (-CH₂-OH) polar neutro que forma puentes de hidrógeno y actúa como nucleófilo en serina-proteasas."
+    },
+    "physicochemical": {
+      "pKa1": "2,21",
+      "pKa2": "9,15",
+      "pKr": null,
+      "pI": "5,68"
+    },
+    "biologicalRole": {
+      "pt-BR": "Alvo frequente de fosforilação reversível (regulação enzimática e sinalização), resíduo nucleofílico da quimotripsina (acilação/desacilação), precursor de glicina, cisteína, selenocisteína e fosfolipídios de membrana.",
+      "en-US": "Frequent site of reversible phosphorylation (enzyme regulation and signaling), catalytic nucleophile of chymotrypsin (acylation/deacylation), and precursor of glycine, cysteine, selenocysteine, and membrane phospholipids.",
+      "es-ES": "Blanco frecuente de fosforilación reversible, nucleófilo catalítico de la quimotripsina y precursor de glicina, cisteína, selenocisteína y fosfolípidos de membrana."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C3H7NO3 (Mr ≈ 105; 105,09 g/mol) e 6 códons no mRNA, tem cadeia -CH2-OH que sofre fosforilação regulatória, catalisa a clivagem peptídica na quimotripsina e dá origem à rara selenocisteína.",
+      "en-US": "With formula C3H7NO3 (Mr ≈ 105; 105.09 g/mol) and 6 mRNA codons, its -CH2-OH side chain undergoes regulatory phosphorylation, drives chymotrypsin catalysis, and gives rise to the rare residue selenocysteine.",
+      "es-ES": "Con fórmula C3H7NO3 (Mr ≈ 105; 105,09 g/mol) y 6 codones, su cadena -CH2-OH sufre fosforilación reguladora, cataliza la quimotripsina y origina la rara selenocisteína."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Ser</strong> e <strong>S</strong> derivam diretamente de <em>Serine</em> (Serina), integrante dos seis aminoácidos com inicial única no sistema de Margaret Dayhoff (<strong>CHIMSV</strong>).",
+          "en-US": "<strong>Ser</strong> and <strong>S</strong> derive directly from <em>Serine</em>, one of the six amino acids with a unique starting letter in Margaret Dayhoff's system (<strong>CHIMSV</strong>).",
+          "es-ES": "<strong>Ser</strong> y <strong>S</strong> derivan directamente de <em>Serine</em> (Serina), uno de los seis aminoácidos con inicial única en el sistema de Margaret Dayhoff (<strong>CHIMSV</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>polares não carregados</strong> (pK<sub>1</sub> = 2,21; pK<sub>2</sub> = 9,15; pI = 5,68). Sua polaridade e solubilidade em água derivam do grupo <strong>hidroxila (-OH)</strong>, que estabelece ligações de hidrogênio sem se ionizar em pH 7,0.",
+          "en-US": "Classified with <strong>polar, uncharged R groups</strong> (pK<sub>1</sub> = 2.21; pK<sub>2</sub> = 9.15; pI = 5.68). Its hydrophilicity comes from the <strong>hydroxyl (-OH)</strong> group, which forms hydrogen bonds with water without ionizing at pH 7.0.",
+          "es-ES": "Clasificada en los <strong>polares no cargados</strong> (pK<sub>1</sub> = 2,21; pK<sub>2</sub> = 9,15; pI = 5,68). Su hidrofilicidad proviene del grupo <strong>hidroxilo (-OH)</strong>, que forma puentes de hidrógeno sin ionizarse a pH 7,0."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 105; 105,09 g/mol) e 6 códons no mRNA, tem cadeia -CH<sub>2</sub>-OH que sofre <strong>fosforilação regulatória</strong>, catalisa a clivagem peptídica na quimotripsina e dá origem à rara <strong>selenocisteína</strong>.",
+          "en-US": "With formula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 105; 105.09 g/mol) and 6 mRNA codons, its -CH<sub>2</sub>-OH side chain undergoes <strong>regulatory phosphorylation</strong>, drives chymotrypsin catalysis, and gives rise to the rare residue <strong>selenocysteine</strong>.",
+          "es-ES": "Con fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 105; 105,09 g/mol) y 6 codones, su cadena -CH<sub>2</sub>-OH sufre <strong>fosforilación reguladora</strong>, cataliza la quimotripsina y origina la rara <strong>selenocisteína</strong>."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a piruvato)",
+      "en-US": "Glucogenic (degraded to pyruvate)",
+      "es-ES": "Glucogénico (degradado a piruvato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do 3-fosfoglicerato",
+      "en-US": "3-Phosphoglycerate family",
+      "es-ES": "Familia del 3-fosfoglicerato"
+    }
+  },
+  {
+    "id": "thr",
+    "code3": "Thr",
+    "code1": "T",
+    "image": "./images/amino-acids/treonina.webp",
+    "formula": "C4H9NO3",
+    "color": "#0D9488",
+    "molarMass": "119,12",
+    "codons": [
+      "ACU",
+      "ACC",
+      "ACA",
+      "ACG"
+    ],
+    "groupKey": "polar",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Treonina",
+      "en-US": "Threonine",
+      "es-ES": "Treonina"
+    },
+    "group": {
+      "pt-BR": "Polar",
+      "en-US": "Polar",
+      "es-ES": "Polar"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Hidroxilado Ramificado, Polar Não Carregado",
+      "en-US": "Branched Hydroxylated, Polar Uncharged",
+      "es-ES": "Hidroxilado Ramificado, Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Polar não carregado (grupo hidroxila -OH secundário forma ligações de hidrogênio com a água)",
+      "en-US": "Polar uncharged (secondary hydroxyl -OH group forms hydrogen bonds with water)",
+      "es-ES": "Polar no cargado (el hidroxilo -OH secundario forma puentes de hidrógeno con el agua)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Possui OH",
+        "en-US": "Has OH",
+        "es-ES": "Tiene OH"
+      },
+      {
+        "pt-BR": "Ramificada",
+        "en-US": "Branched",
+        "es-ES": "Ramificada"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Último dos 20 aminoácidos a ser descoberto (1938); polar hidroxilado ramificado com dois carbonos quirais (como a isoleucina).",
+      "en-US": "Last of the 20 amino acids discovered (1938); branched polar hydroxylated residue with two chiral carbons (like isoleucine).",
+      "es-ES": "Último de los 20 aminoácidos descubierto (1938); polar hidroxilado ramificado con dos carbonos quirales (como la isoleucina)."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo 1-hidroxietil (-CH(OH)-CH₃) polar e ramificado no carbono β, criando um segundo centro quiral além do carbono α.",
+      "en-US": "Polar 1-hydroxyethyl group (-CH(OH)-CH₃) branched at the β-carbon, creating a second chiral center alongside the α-carbon.",
+      "es-ES": "Grupo 1-hidroxietilo (-CH(OH)-CH₃) polar y ramificado en el carbono β, generando un segundo centro quiral además del carbono α."
+    },
+    "physicochemical": {
+      "pKa1": "2,11",
+      "pKa2": "9,62",
+      "pKr": null,
+      "pI": "5,87"
+    },
+    "biologicalRole": {
+      "pt-BR": "Alvo de fosforilação reversível por quinases Ser/Thr e de O-glicosilação em proteínas; essencial na dieta humana, atua como precursor metabólico da isoleucina em bactérias (exemplo clássico de inibição por retroalimentação).",
+      "en-US": "Target of reversible phosphorylation by Ser/Thr kinases and O-linked glycosylation; dietarily essential in humans and the metabolic precursor of isoleucine in bacteria (classic feedback inhibition example).",
+      "es-ES": "Blanco de fosforilación reversible por quinasas Ser/Thr y de O-glicosilación; esencial en humanos y precursor metabólico de isoleucina en bacterias (ejemplo clásico de inhibición por retroalimentación)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C4H9NO3 (Mr ≈ 119; 119,12 g/mol), foi o último dos 20 aminoácidos a ser descoberto (1938). Possui dois centros quirais (carbonos α e β, como a isoleucina), é essencial e tanto glicogênica quanto cetogênica.",
+      "en-US": "With formula C4H9NO3 (Mr ≈ 119; 119.12 g/mol), it was the last of the 20 amino acids discovered (1938). It has two chiral centers (α and β carbons, like isoleucine), is essential, and is both glucogenic and ketogenic.",
+      "es-ES": "Con fórmula C4H9NO3 (Mr ≈ 119; 119,12 g/mol), fue el último de los 20 aminoácidos descubierto (1938). Posee dos centros quirales (como la isoleucina), es esencial, glucogénica y cetogénica."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Thr</strong> vem das três primeiras letras de <em>Threonine</em>. No sistema de 1 letra de Margaret Dayhoff (grupo <strong>AGLPT</strong>), manteve <strong>T</strong> por ser mais comum em proteínas do que Tirosina (<strong>Y</strong>) e Triptofano (<strong>W</strong>).",
+          "en-US": "<strong>Thr</strong> comes from the first three letters of <em>Threonine</em>. In Margaret Dayhoff's 1-letter system (<strong>AGLPT</strong> rule), it kept <strong>T</strong> because it is more abundant in proteins than Tyrosine (<strong>Y</strong>) and Tryptophan (<strong>W</strong>).",
+          "es-ES": "<strong>Thr</strong> proviene de <em>Threonine</em>. En el código de Dayhoff (regla <strong>AGLPT</strong>) conservó la <strong>T</strong> por ser más abundante en proteínas que Tirosina (<strong>Y</strong>) y Triptófano (<strong>W</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>polares não carregados</strong> (pK<sub>1</sub> = 2,11; pK<sub>2</sub> = 9,62; pI = 5,87). Sua solubilidade em água resulta do grupo <strong>hidroxila (-OH)</strong>, que faz ligações de hidrogênio sem se ionizar em pH fisiológico.",
+          "en-US": "Classified with <strong>polar, uncharged R groups</strong> (pK<sub>1</sub> = 2.11; pK<sub>2</sub> = 9.62; pI = 5.87). Its water solubility comes from the <strong>hydroxyl (-OH)</strong> group, which forms hydrogen bonds without ionizing at physiological pH.",
+          "es-ES": "Clasificada en los <strong>polares no cargados</strong> (pK<sub>1</sub> = 2,11; pK<sub>2</sub> = 9,62; pI = 5,87). Su hidrofilicidad proviene del grupo <strong>hidroxilo (-OH)</strong>, que forma puentes de hidrógeno sin ionizarse a pH fisiológico."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>4</sub>H<sub>9</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 119; 119,12 g/mol), foi o último dos 20 aminoácidos a ser descoberto (1938). Possui <strong>dois centros quirais</strong> (carbonos α e β, como a isoleucina), é essencial e tanto glicogênica quanto cetogênica.",
+          "en-US": "With formula <strong>C<sub>4</sub>H<sub>9</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 119; 119.12 g/mol), it was the last of the 20 amino acids discovered (1938). It has <strong>two chiral centers</strong> (α and β carbons, like isoleucine), is essential, and is both glucogenic and ketogenic.",
+          "es-ES": "Con fórmula <strong>C<sub>4</sub>H<sub>9</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 119; 119,12 g/mol), fue el último de los 20 aminoácidos descubierto (1938). Posee <strong>dos centros quirales</strong> (como la isoleucina), es esencial, glucogénica y cetogénica."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico e cetogênico (gera piruvato/succinil-CoA e acetil-CoA)",
+      "en-US": "Glucogenic and ketogenic (yields pyruvate/succinyl-CoA and acetyl-CoA)",
+      "es-ES": "Glucogénico y cetogénico (origina piruvato/succinil-CoA y acetil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato (via aspartato em bactérias)",
+      "en-US": "Oxaloacetate family (via aspartate in bacteria)",
+      "es-ES": "Familia del oxalacetato (vía aspartato en bacterias)"
+    }
+  },
+  {
+    "id": "asn",
+    "code3": "Asn",
+    "code1": "N",
+    "image": "./images/amino-acids/asparagina.webp",
+    "formula": "C4H8N2O3",
+    "color": "#0D9488",
+    "molarMass": "132,12",
+    "codons": [
+      "AAU",
+      "AAC"
+    ],
+    "groupKey": "polar",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Asparagina",
+      "en-US": "Asparagine",
+      "es-ES": "Asparagina"
+    },
+    "group": {
+      "pt-BR": "Polar",
+      "en-US": "Polar",
+      "es-ES": "Polar"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Amida, Polar Não Carregado",
+      "en-US": "Amide, Polar Uncharged",
+      "es-ES": "Amida, Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Polar não carregado (grupo amida hidrofílico que forma ligações de hidrogênio sem se ionizar em pH 7,0)",
+      "en-US": "Polar uncharged (hydrophilic amide group forming hydrogen bonds without ionizing at pH 7.0)",
+      "es-ES": "Polar no cargado (grupo amida hidrofílico que forma puentes de hidrógeno sin ionizarse a pH 7,0)"
+    },
+    "essentiality": {
+      "pt-BR": "Não essencial (sintetizado pelo organismo a partir do aspartato)",
+      "en-US": "Nonessential (synthesized by the body from aspartate)",
+      "es-ES": "No esencial (sintetizado por el organismo a partir del aspartato)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Amida",
+        "en-US": "Amide",
+        "es-ES": "Amida"
+      },
+      {
+        "pt-BR": "Sítio de glicosilação",
+        "en-US": "Glycosylation site",
+        "es-ES": "Sitio de glicosilación"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Primeiro dos 20 aminoácidos descoberto (1806); derivado amida neutro de um aminoácido ácido de 4 carbonos e sítio clássico de N-glicosilação.",
+      "en-US": "First of the 20 amino acids discovered (1806); neutral amide of a 4-carbon acidic amino acid and classic site of N-linked glycosylation.",
+      "es-ES": "Primero de los 20 aminoácidos descubierto (1806); amida neutra de un aminoácido ácido de 4 carbonos y sitio clásico de N-glicosilación."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo carboxamida (-CH₂-CONH₂), amida do ácido aspártico facilmente hidrolisável por ácido ou base e capaz de doar e aceitar ligações de hidrogênio.",
+      "en-US": "Carboxamide group (-CH₂-CONH₂), the amide of aspartate, readily hydrolyzed by acid or base and capable of both donating and accepting hydrogen bonds.",
+      "es-ES": "Grupo carboxamida (-CH₂-CONH₂), amida del aspartato fácilmente hidrolizable por ácido o base y capaz de donar y aceptar puentes de hidrógeno."
+    },
+    "physicochemical": {
+      "pKa1": "2,02",
+      "pKa2": "8,80",
+      "pKr": null,
+      "pI": "5,41"
+    },
+    "biologicalRole": {
+      "pt-BR": "Principal ponto de ancoragem para N-glicosilação de glicoproteínas no retículo endoplasmático (direcionamento e reconhecimento celular) e degradada via aspartato até oxaloacetato.",
+      "en-US": "Primary attachment site for N-linked glycosylation of glycoproteins in the endoplasmic reticulum (protein targeting and recognition) and degraded via aspartate to oxaloacetate.",
+      "es-ES": "Principal sitio de anclaje para N-glicosilación de glicoproteínas en el retículo endoplasmático y degradada vía aspartato hasta oxalacetato."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C4H8N2O3 (Mr ≈ 132; 132,12 g/mol), foi o primeiro dos 20 aminoácidos a ser isolado (1806). Sua cadeia amida é o sítio clássico de N-glicosilação no retículo endoplasmático e é degradada a oxaloacetato.",
+      "en-US": "With formula C4H8N2O3 (Mr ≈ 132; 132.12 g/mol), it was the very first of the 20 amino acids discovered (1806). Its amide side chain is the classic site of N-linked glycosylation in the ER and is degraded to oxaloacetate.",
+      "es-ES": "Con fórmula C4H8N2O3 (Mr ≈ 132; 132,12 g/mol), fue el primero de los 20 aminoácidos descubierto (1806). Su cadena amida es el sitio clásico de N-glicosilación en el RE y se degrada a oxalacetato."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Asn</strong> deriva de <em>Asparagine</em> (isolada pela 1ª vez em aspargos, 1806). No código de 1 letra de Margaret Dayhoff, integra o grupo <strong>DNEQ</strong>: recebeu <strong>N</strong> por ser uma letra marcante no nome (<em>asparagi<strong>N</strong>e</em>), evitando conflito com Alanina (<strong>A</strong>) e Aspartato (<strong>D</strong>).",
+          "en-US": "<strong>Asn</strong> derives from <em>Asparagine</em> (first isolated from asparagus in 1806). In Margaret Dayhoff's 1-letter code (<strong>DNEQ</strong> group), it received <strong>N</strong> from within its name (<em>asparagi<strong>N</strong>e</em>), avoiding Alanine (<strong>A</strong>) and Aspartate (<strong>D</strong>).",
+          "es-ES": "<strong>Asn</strong> deriva de <em>Asparagine</em> (descubierta en espárragos en 1806). En el código de Dayhoff (grupo <strong>DNEQ</strong>) recibió la <strong>N</strong> de su nombre (<em>asparagi<strong>N</strong>a</em>), diferenciándose de Alanina (<strong>A</strong>) y Aspartato (<strong>D</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>polares não carregados</strong> (pK<sub>1</sub> = 2,02; pK<sub>2</sub> = 8,80; pI = 5,41). É a <strong>amida do aspartato</strong>: seu grupo -CONH<sub>2</sub> não se ioniza em pH 7,0, mas forma ligações de hidrogênio com a água.",
+          "en-US": "Classified with <strong>polar, uncharged R groups</strong> (pK<sub>1</sub> = 2.02; pK<sub>2</sub> = 8.80; pI = 5.41). As the <strong>amide of aspartate</strong>, its -CONH<sub>2</sub> group does not ionize at pH 7.0 but readily hydrogen-bonds with water.",
+          "es-ES": "Clasificada en los <strong>polares no cargados</strong> (pK<sub>1</sub> = 2,02; pK<sub>2</sub> = 8,80; pI = 5,41). Es la <strong>amida del aspartato</strong>: su grupo -CONH<sub>2</sub> no se ioniza a pH 7,0, pero forma puentes de hidrógeno con el agua."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>4</sub>H<sub>8</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 132; 132,12 g/mol), foi o primeiro dos 20 aminoácidos a ser isolado (1806). Sua cadeia amida é o sítio clássico de <strong>N-glicosilação</strong> no retículo endoplasmático e é degradada a oxaloacetato.",
+          "en-US": "With formula <strong>C<sub>4</sub>H<sub>8</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 132; 132.12 g/mol), it was the very first of the 20 amino acids discovered (1806). Its amide side chain is the classic site of <strong>N-linked glycosylation</strong> in the ER and is degraded to oxaloacetate.",
+          "es-ES": "Con fórmula <strong>C<sub>4</sub>H<sub>8</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 132; 132,12 g/mol), fue el primero de los 20 aminoácidos descubierto (1806). Su cadena amida es el sitio clásico de <strong>N-glicosilación</strong> en el RE y se degrada a oxalacetato."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (hidrolisado a aspartato e convertido a oxaloacetato)",
+      "en-US": "Glucogenic (hydrolyzed to aspartate and converted to oxaloacetate)",
+      "es-ES": "Glucogénico (hidrolizado a aspartato y convertido en oxalacetato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato (via aspartato)",
+      "en-US": "Oxaloacetate family (via aspartate)",
+      "es-ES": "Familia del oxalacetato (vía aspartato)"
+    }
+  },
+  {
+    "id": "gln",
+    "code3": "Gln",
+    "code1": "Q",
+    "image": "./images/amino-acids/glutamina.webp",
+    "formula": "C5H10N2O3",
+    "color": "#0D9488",
+    "molarMass": "146,14",
+    "codons": [
+      "CAA",
+      "CAG"
+    ],
+    "groupKey": "polar",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Glutamina",
+      "en-US": "Glutamine",
+      "es-ES": "Glutamina"
+    },
+    "group": {
+      "pt-BR": "Polar",
+      "en-US": "Polar",
+      "es-ES": "Polar"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Amida, Polar Não Carregado",
+      "en-US": "Amide, Polar Uncharged",
+      "es-ES": "Amida, Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Polar não carregado (grupo amida hidrofílico sem carga líquida em pH 7,0)",
+      "en-US": "Polar uncharged (hydrophilic amide group with no net charge at pH 7.0)",
+      "es-ES": "Polar no cargado (grupo amida hidrofílico sin carga neta a pH 7,0)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (sintetizado a partir do glutamato pela glutamina sintetase; maior demanda em doença ou crescimento)",
+      "en-US": "Conditionally essential (synthesized from glutamate by glutamine synthetase; higher demand during illness or growth)",
+      "es-ES": "Condicionalmente esencial (sintetizado a partir del glutamato por glutamina sintetasa; mayor demanda en enfermedad o crecimiento)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Amida maior",
+        "en-US": "Larger amide",
+        "es-ES": "Amida más grande"
+      },
+      {
+        "pt-BR": "Transporta amônia",
+        "en-US": "Transports ammonia",
+        "es-ES": "Transporta amoníaco"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Amida neutra de 5 carbonos; transporta amônia de forma atóxica na corrente sanguínea e doa nitrogênio para purinas e pirimidinas.",
+      "en-US": "Neutral 5-carbon amide; safely transports ammonia in the bloodstream and donates nitrogen for purines and pyrimidines.",
+      "es-ES": "Amida neutra de 5 carbonos; transporta amoníaco de forma atóxica en la sangre y dona nitrógeno para purinas y pirimidinas."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo carboxamida (-CH₂-CH₂-CONH₂) com um carbono metileno a mais que a asparagina, hidrofílico e sujeito a desaminação em altas temperaturas.",
+      "en-US": "Carboxamide group (-CH₂-CH₂-CONH₂) one methylene carbon longer than asparagine, hydrophilic and prone to deamination at high temperatures.",
+      "es-ES": "Grupo carboxamida (-CH₂-CH₂-CONH₂) con un metileno más que la asparagina, hidrofílico y susceptible a desaminación a altas temperaturas."
+    },
+    "physicochemical": {
+      "pKa1": "2,17",
+      "pKa2": "9,13",
+      "pKr": null,
+      "pI": "5,65"
+    },
+    "biologicalRole": {
+      "pt-BR": "Principal transportador intercelular de amônia dos tecidos extra-hepáticos (inclusive cérebro) para o fígado e rins, além de atuar com o glutamato como porta de entrada do nitrogênio na síntese de aminoácidos e nucleotídeos.",
+      "en-US": "Primary intercellular carrier of ammonia from extrahepatic tissues (including brain) to liver and kidneys, and acts with glutamate as the main nitrogen entry point for amino acid and nucleotide biosynthesis.",
+      "es-ES": "Principal transportador intercelular de amoníaco desde tejidos extrahepáticos al hígado y riñones, y punto central de entrada de nitrógeno para aminoácidos y nucleótidos."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C5H10N2O3 (Mr ≈ 146; 146,14 g/mol), transporta amônia em forma atóxica pela corrente sanguínea (sintetizada pela glutamina sintetase) e doa nitrogênio amídico na biossíntese de purinas, pirimidinas e outros aminoácidos.",
+      "en-US": "With formula C5H10N2O3 (Mr ≈ 146; 146.14 g/mol), it carries ammonia safely in blood (synthesized by glutamine synthetase) and donates amide nitrogen in purine, pyrimidine, and amino acid biosynthesis.",
+      "es-ES": "Con fórmula C5H10N2O3 (Mr ≈ 146; 146,14 g/mol), transporta amoníaco sin toxicidad en la sangre (vía glutamina sintetasa) y dona nitrógeno amídico para purinas y pirimidinas."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Gln</strong> deriva de <em>Glutamine</em>. No código de 1 letra de Margaret Dayhoff, integra o grupo <strong>DNEQ</strong>, usando <strong>Q</strong> pelo mnemônico fonético <em><strong>Q</strong>-tamine</em> (já que <strong>G</strong> pertence à Glicina e <strong>E</strong> ao Glutamato).",
+          "en-US": "<strong>Gln</strong> derives from <em>Glutamine</em>. In Margaret Dayhoff's 1-letter code (<strong>DNEQ</strong> group), it uses <strong>Q</strong> via the mnemonic <em><strong>Q</strong>-tamine</em> (since <strong>G</strong> belongs to Glycine and <strong>E</strong> to Glutamate).",
+          "es-ES": "<strong>Gln</strong> deriva de <em>Glutamine</em>. En el código de Dayhoff (grupo <strong>DNEQ</strong>) usa <strong>Q</strong> por el mnemónico <em><strong>Q</strong>-tamina</em> (ya que <strong>G</strong> es Glicina y <strong>E</strong> es Glutamato)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>polares não carregados</strong> (pK<sub>1</sub> = 2,17; pK<sub>2</sub> = 9,13; pI = 5,65). É a <strong>amida do glutamato</strong>: sua cadeia -CH<sub>2</sub>-CH<sub>2</sub>-CONH<sub>2</sub> é neutra em pH 7,0 e altamente solúvel em água.",
+          "en-US": "Classified with <strong>polar, uncharged R groups</strong> (pK<sub>1</sub> = 2.17; pK<sub>2</sub> = 9.13; pI = 5.65). As the <strong>amide of glutamate</strong>, its -CH<sub>2</sub>-CH<sub>2</sub>-CONH<sub>2</sub> chain is uncharged at pH 7.0 and highly water-soluble.",
+          "es-ES": "Clasificada en los <strong>polares no cargados</strong> (pK<sub>1</sub> = 2,17; pK<sub>2</sub> = 9,13; pI = 5,65). Es la <strong>amida del glutamato</strong>: su cadena -CH<sub>2</sub>-CH<sub>2</sub>-CONH<sub>2</sub> es neutra a pH 7,0 y muy hidrofílica."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>5</sub>H<sub>10</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 146; 146,14 g/mol), transporta amônia em forma atóxica pela corrente sanguínea (sintetizada pela <strong>glutamina sintetase</strong>) e doa nitrogênio amídico na biossíntese de purinas, pirimidinas e outros aminoácidos.",
+          "en-US": "With formula <strong>C<sub>5</sub>H<sub>10</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 146; 146.14 g/mol), it carries ammonia safely in blood (synthesized by <strong>glutamine synthetase</strong>) and donates amide nitrogen in purine, pyrimidine, and amino acid biosynthesis.",
+          "es-ES": "Con fórmula <strong>C<sub>5</sub>H<sub>10</sub>N<sub>2</sub>O<sub>3</sub></strong> (M<sub>r</sub> ≈ 146; 146,14 g/mol), transporta amoníaco sin toxicidad en la sangre (vía <strong>glutamina sintetasa</strong>) y dona nitrógeno amídico para purinas y pirimidinas."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (convertido a glutamato e depois a α-cetoglutarato)",
+      "en-US": "Glucogenic (converted to glutamate and then α-ketoglutarate)",
+      "es-ES": "Glucogénico (convertido en glutamato y luego en α-cetoglutarato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do α-cetoglutarato (via glutamato)",
+      "en-US": "α-Ketoglutarate family (via glutamate)",
+      "es-ES": "Familia del α-cetoglutarato (vía glutamato)"
+    }
+  },
+  {
+    "id": "cys",
+    "code3": "Cys",
+    "code1": "C",
+    "image": "./images/amino-acids/cisteina.webp",
+    "formula": "C3H7NO2S",
+    "color": "#0D9488",
+    "molarMass": "121,16",
+    "codons": [
+      "UGU",
+      "UGC"
+    ],
+    "groupKey": "polar",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Cisteína",
+      "en-US": "Cysteine",
+      "es-ES": "Cisteína"
+    },
+    "group": {
+      "pt-BR": "Polar",
+      "en-US": "Polar",
+      "es-ES": "Polar"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Sulfurizado (Tiol), Polar Não Carregado",
+      "en-US": "Sulfur-Containing (Thiol), Polar Uncharged",
+      "es-ES": "Azufrado (Tiol), Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Polar não carregado (polaridade modesta pelo grupo sulfidrila -SH, ácido fraco capaz de ligações de H fracas com O ou N)",
+      "en-US": "Polar uncharged (modest polarity from its sulfhydryl -SH group, a weak acid forming weak H bonds with O or N)",
+      "es-ES": "Polar no cargado (polaridad modesta por su grupo sulfhidrilo -SH, ácido débil que forma enlaces de H débiles con O o N)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (sintetizado a partir de serina e enxofre da metionina; maior demanda no crescimento ou em doença)",
+      "en-US": "Conditionally essential (synthesized from serine and methionine sulfur; higher demand during growth or illness)",
+      "es-ES": "Condicionalmente esencial (sintetizado a partir de serina y azufre de metionina; mayor demanda en crecimiento o enfermedad)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Grupo SH (tiol)",
+        "en-US": "SH group (thiol)",
+        "es-ES": "Grupo SH (tiol)"
+      },
+      {
+        "pt-BR": "Pontes dissulfeto",
+        "en-US": "Disulfide bonds",
+        "es-ES": "Puentes disulfuro"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Contém grupo sulfidrila/tiol (-SH, pKᵣ = 8,18) que oxida em pares formando pontes dissulfeto (-S-S-); integra o tampão redox glutationa.",
+      "en-US": "Has a sulfhydryl/thiol group (-SH, pKᵣ = 8.18) that oxidizes in pairs to form disulfide bonds (-S-S-); part of the redox buffer glutathione.",
+      "es-ES": "Posee grupo sulfhidrilo/tiol (-SH, pKᵣ = 8,18) que se oxida en pares formando puentes disulfuro (-S-S-); integra el tampón redox glutatión."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo sulfidrila/tiol (-CH₂-SH) com pKᵣ = 8,18; atua como ácido fraco e oxida-se reversivelmente formando o dímero cistina com ponte dissulfeto (-S-S-) fortemente hidrofóbica.",
+      "en-US": "Sulfhydryl/thiol group (-CH₂-SH) with pKᵣ = 8.18; acts as a weak acid and oxidizes reversibly to the dimeric residue cystine with a strongly hydrophobic disulfide bond (-S-S-).",
+      "es-ES": "Grupo sulfhidrilo/tiol (-CH₂-SH) con pKᵣ = 8,18; actúa como ácido débil y se oxida reversiblemente formando cistina con un puente disulfuro (-S-S-) hidrofóbico."
+    },
+    "physicochemical": {
+      "pKa1": "1,96",
+      "pKa2": "10,28",
+      "pKr": "8,18",
+      "pI": "5,07"
+    },
+    "biologicalRole": {
+      "pt-BR": "Forma pontes dissulfeto covalentes que estabilizam proteínas extracelulares e α-queratinas (cabelo, unhas); junto com glutamato e glicina compõe a glutationa (GSH), tampão redox celular que remove peróxidos tóxicos.",
+      "en-US": "Forms covalent disulfide bonds stabilizing extracellular proteins and α-keratins (hair, nails); together with glutamate and glycine builds glutathione (GSH), the cellular redox buffer that removes toxic peroxides.",
+      "es-ES": "Forma puentes disulfuro covalentes que estabilizan proteínas extracelulares y α-queratinas; junto con glutamato y glicina forma el glutatión (GSH), tampón redox celular."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C3H7NO2S (Mr ≈ 121; 121,16 g/mol), oxida-se em pares formando a cistina — unida por uma ponte dissulfeto (-S-S-) hidrofóbica que estabiliza proteínas — e fornece o grupo redox ativo da glutationa (GSH).",
+      "en-US": "With formula C3H7NO2S (Mr ≈ 121; 121.16 g/mol), pairs oxidize reversibly to cystine — linked by a hydrophobic disulfide bond (-S-S-) stabilizing proteins — and provide the active redox thiol of glutathione (GSH).",
+      "es-ES": "Con fórmula C3H7NO2S (Mr ≈ 121; 121,16 g/mol), se oxida en pares formando cistina — unida por un puente disulfuro (-S-S-) hidrofóbico — y aporta el tiol activo del glutatión (GSH)."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Cys</strong> e <strong>C</strong> derivam diretamente de <em>Cysteine</em> (Cisteína), pertencente aos seis aminoácidos com inicial única no sistema de Margaret Dayhoff (<strong>CHIMSV</strong>).",
+          "en-US": "<strong>Cys</strong> and <strong>C</strong> derive directly from <em>Cysteine</em>, belonging to the six amino acids with a unique starting letter in Margaret Dayhoff's system (<strong>CHIMSV</strong>).",
+          "es-ES": "<strong>Cys</strong> y <strong>C</strong> derivan directamente de <em>Cysteine</em> (Cisteína), perteneciente a los seis aminoácidos con inicial única en el sistema de Margaret Dayhoff (<strong>CHIMSV</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>polares não carregados</strong> (pK<sub>1</sub> = 1,96; pK<sub>2</sub> = 10,28; pI = 5,07), embora seja um caso limítrofe: seu grupo <strong>sulfidrila (-SH)</strong> tem polaridade modesta, comporta-se como ácido fraco (pK<sub>R</sub> = 8,18) e forma ligações de H fracas com O ou N.",
+          "en-US": "Classified with <strong>polar, uncharged R groups</strong> (pK<sub>1</sub> = 1.96; pK<sub>2</sub> = 10.28; pI = 5.07), though it is an outlier: its <strong>sulfhydryl (-SH)</strong> group has modest polarity, acts as a weak acid (pK<sub>R</sub> = 8.18), and forms weak H bonds with O or N.",
+          "es-ES": "Clasificada en los <strong>polares no cargados</strong> (pK<sub>1</sub> = 1,96; pK<sub>2</sub> = 10,28; pI = 5,07), aunque con polaridad modesta: su grupo <strong>sulfhidrilo (-SH)</strong> es un ácido débil (pK<sub>R</sub> = 8,18) y forma enlaces de H débiles con O o N."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 121; 121,16 g/mol), oxida-se em pares formando a <strong>cistina</strong> — unida por uma <strong>ponte dissulfeto (-S-S-)</strong> hidrofóbica que estabiliza proteínas — e fornece o grupo redox ativo da <strong>glutationa (GSH)</strong>.",
+          "en-US": "With formula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 121; 121.16 g/mol), pairs oxidize reversibly to <strong>cystine</strong> — linked by a hydrophobic <strong>disulfide bond (-S-S-)</strong> stabilizing proteins — and provide the active redox thiol of <strong>glutathione (GSH)</strong>.",
+          "es-ES": "Con fórmula <strong>C<sub>3</sub>H<sub>7</sub>NO<sub>2</sub>S</strong> (M<sub>r</sub> ≈ 121; 121,16 g/mol), se oxida en pares formando <strong>cistina</strong> — unida por un <strong>puente disulfuro (-S-S-)</strong> hidrofóbico — y aporta el tiol activo del <strong>glutatión (GSH)</strong>."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a piruvato)",
+      "en-US": "Glucogenic (degraded to pyruvate)",
+      "es-ES": "Glucogénico (degradado a piruvato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do 3-fosfoglicerato (via serina)",
+      "en-US": "3-Phosphoglycerate family (via serine)",
+      "es-ES": "Familia del 3-fosfoglicerato (vía serina)"
+    }
+  },
+  {
+    "id": "tyr",
+    "code3": "Tyr",
+    "code1": "Y",
+    "image": "./images/amino-acids/tirosina.webp",
+    "formula": "C9H11NO3",
+    "color": "#7C3AED",
+    "molarMass": "181,19",
+    "codons": [
+      "UAU",
+      "UAC"
+    ],
+    "groupKey": "aromatic",
+    "polarityKey": "polar",
+    "name": {
+      "pt-BR": "Tirosina",
+      "en-US": "Tyrosine",
+      "es-ES": "Tirosina"
+    },
+    "group": {
+      "pt-BR": "Aromático",
+      "en-US": "Aromatic",
+      "es-ES": "Aromático"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar Neutro",
+      "en-US": "Polar Neutral",
+      "es-ES": "Polar Neutro"
+    },
+    "classification": {
+      "pt-BR": "Aromático Hidroxilado, Polar Não Carregado",
+      "en-US": "Hydroxylated Aromatic, Polar Uncharged",
+      "es-ES": "Aromático Hidroxilado, Polar No Cargado"
+    },
+    "polarity": {
+      "pt-BR": "Aromático relativamente polar (grupo hidroxila fenólico -OH forma ligações de H e a torna bem mais polar que a fenilalanina)",
+      "en-US": "Relatively polar aromatic (phenolic hydroxyl -OH forms H bonds, making it significantly more polar than phenylalanine)",
+      "es-ES": "Aromático relativamente polar (el hidroxilo fenólico -OH forma puentes de H y la hace más polar que la fenilalanina)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (sintetizado a partir da fenilalanina; torna-se essencial na fenilcetonúria)",
+      "en-US": "Conditionally essential (derived from phenylalanine in mammals; becomes essential in phenylketonuria)",
+      "es-ES": "Condicionalmente esencial (derivado de la fenilalanina en mamíferos; se vuelve esencial en la fenilcetonuria)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Aromático + OH",
+        "en-US": "Aromatic + OH",
+        "es-ES": "Aromático + OH"
+      },
+      {
+        "pt-BR": "Sítio de fosforilação",
+        "en-US": "Phosphorylation site",
+        "es-ES": "Sitio de fosforilación"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Isolado originalmente do queijo; aromático com hidroxila fenólica (-OH) que absorve UV a 280 nm e origina dopamina, noradrenalina e adrenalina.",
+      "en-US": "First isolated from cheese; aromatic with a phenolic -OH that absorbs UV at 280 nm and yields dopamine, norepinephrine, and epinephrine.",
+      "es-ES": "Aislado originalmente del queso; aromático con -OH fenólico que absorbe UV a 280 nm y origina dopamina, noradrenalina y adrenalina."
+    },
+    "sideChain": {
+      "pt-BR": "Anel fenólico (para-hidroxibenzil, pKᵣ = 10,07) capaz de formar ligações de hidrogênio, absorver luz UV próximo a 280 nm e sofrer fosforilação regulatória.",
+      "en-US": "Phenolic ring (para-hydroxybenzyl, pKᵣ = 10.07) capable of hydrogen bonding, absorbing UV light near 280 nm, and undergoing regulatory phosphorylation.",
+      "es-ES": "Anillo fenólico (para-hidroxibencilo, pKᵣ = 10,07) capaz de formar puentes de hidrógeno, absorber luz UV a 280 nm y sufrir fosforilación reguladora."
+    },
+    "physicochemical": {
+      "pKa1": "2,20",
+      "pKa2": "9,11",
+      "pKr": "10,07",
+      "pI": "5,66"
+    },
+    "biologicalRole": {
+      "pt-BR": "Precursor das catecolaminas (dopamina, noradrenalina e adrenalina — via L-dopa), melanina e hormônios tireoidianos; alvo-chave de receptores tirosina-quinase na sinalização celular (como o receptor de insulina).",
+      "en-US": "Precursor of catecholamines (dopamine, norepinephrine, and epinephrine via L-dopa), melanin, and thyroid hormones; key phosphorylation site for receptor tyrosine kinases (such as the insulin receptor).",
+      "es-ES": "Precursor de catecolaminas (dopamina, noradrenalina y adrenalina vía L-dopa), melanina y hormonas tiroideas; blanco clave de receptores tirosina-quinasa (como el receptor de insulina)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C9H11NO3 (Mr ≈ 181; 181,19 g/mol), absorve luz UV perto de 280 nm, atua em sítios ativos enzimáticos e em receptores tirosina-quinase, e origina as catecolaminas (dopamina, noradrenalina e adrenalina) por descarboxilação dependente de PLP.",
+      "en-US": "With formula C9H11NO3 (Mr ≈ 181; 181.19 g/mol), it absorbs UV light near 280 nm, functions in enzyme active sites and receptor tyrosine kinases, and yields catecholamines (dopamine, norepinephrine, epinephrine) via PLP-dependent decarboxylation.",
+      "es-ES": "Con fórmula C9H11NO3 (Mr ≈ 181; 181,19 g/mol), absorbe UV a 280 nm, actúa en receptores tirosina-quinasa y origina las catecolaminas (dopamina, noradrenalina y adrenalina) por descarboxilación dependiente de PLP."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Tyr</strong> vem de <em>Tyrosine</em> (do grego <em>tyros</em>, \"queijo\"). No sistema de 1 letra de Margaret Dayhoff, integra os quatro símbolos foneticamente sugestivos (<strong>RFYW</strong>: <em>t<strong>Y</strong>rosine</em>), pois <strong>T</strong> pertence à Treonina.",
+          "en-US": "<strong>Tyr</strong> comes from <em>Tyrosine</em> (Greek <em>tyros</em>, \"cheese\"). In Margaret Dayhoff's 1-letter system, it belongs to the four phonetically suggestive symbols (<strong>RFYW</strong>: <em>t<strong>Y</strong>rosine</em>), as <strong>T</strong> belongs to Threonine.",
+          "es-ES": "<strong>Tyr</strong> proviene de <em>Tyrosine</em> (del griego <em>tyros</em>, \"queso\"). En el código de Dayhoff pertenece a los cuatro símbolos fonéticos (<strong>RFYW</strong>: <em>t<strong>Y</strong>rosine</em>), ya que la <strong>T</strong> pertenece a la Treonina."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>aromáticos</strong> (pK<sub>1</sub> = 2,20; pK<sub>2</sub> = 9,11; pI = 5,66), participa do efeito hidrofóbico mas é significativamente mais polar que a fenilalanina devido à <strong>hidroxila fenólica (-OH)</strong> (pK<sub>R</sub> = 10,07), que forma ligações de hidrogênio.",
+          "en-US": "Classified with <strong>aromatic R groups</strong> (pK<sub>1</sub> = 2.20; pK<sub>2</sub> = 9.11; pI = 5.66), it contributes to the hydrophobic effect yet is significantly more polar than phenylalanine due to its <strong>phenolic hydroxyl (-OH)</strong> (pK<sub>R</sub> = 10.07), which forms H bonds.",
+          "es-ES": "Clasificada en los <strong>aromáticos</strong> (pK<sub>1</sub> = 2,20; pK<sub>2</sub> = 9,11; pI = 5,66), es bastante más polar que la fenilalanina gracias a su <strong>hidroxilo fenólico (-OH)</strong> (pK<sub>R</sub> = 10,07), que forma puentes de hidrógeno."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 181; 181,19 g/mol), absorve luz UV perto de 280 nm, atua em sítios ativos enzimáticos e em receptores tirosina-quinase, e origina as <strong>catecolaminas</strong> (dopamina, noradrenalina e adrenalina) por descarboxilação dependente de PLP.",
+          "en-US": "With formula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 181; 181.19 g/mol), it absorbs UV light near 280 nm, functions in enzyme active sites and receptor tyrosine kinases, and yields <strong>catecholamines</strong> (dopamine, norepinephrine, epinephrine) via PLP-dependent decarboxylation.",
+          "es-ES": "Con fórmula <strong>C<sub>9</sub>H<sub>11</sub>NO<sub>3</sub></strong> (M<sub>r</sub> ≈ 181; 181,19 g/mol), absorbe UV a 280 nm, actúa en receptores tirosina-quinasa y origina las <strong>catecolaminas</strong> (dopamina, noradrenalina y adrenalina) por descarboxilación dependiente de PLP."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico e cetogênico (gera fumarato e acetoacetato)",
+      "en-US": "Glucogenic and ketogenic (yields fumarate and acetoacetate)",
+      "es-ES": "Glucogénico y cetogénico (origina fumarato y acetoacetato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Derivado da fenilalanina em mamíferos (corismato em bactérias/plantas)",
+      "en-US": "Derived from phenylalanine in mammals (chorismate in bacteria/plants)",
+      "es-ES": "Derivado de la fenilalanina en mamíferos (corismato en bacterias/plantas)"
+    }
+  },
+  {
+    "id": "asp",
+    "code3": "Asp",
+    "code1": "D",
+    "image": "./images/amino-acids/acido_aspartato.webp",
+    "formula": "C4H7NO4",
+    "color": "#C026D3",
+    "molarMass": "133,10",
+    "codons": [
+      "GAU",
+      "GAC"
+    ],
+    "groupKey": "acidic",
+    "polarityKey": "negative",
+    "name": {
+      "pt-BR": "Aspartato",
+      "en-US": "Aspartate",
+      "es-ES": "Aspartato"
+    },
+    "group": {
+      "pt-BR": "Ácido",
+      "en-US": "Acidic",
+      "es-ES": "Ácido"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar (−)",
+      "en-US": "Polar (−)",
+      "es-ES": "Polar (−)"
+    },
+    "classification": {
+      "pt-BR": "Ácido, Polar com Carga Negativa (pH 7,4)",
+      "en-US": "Acidic, Polar Negatively Charged (pH 7.4)",
+      "es-ES": "Ácido, Polar con Carga Negativa (pH 7,4)"
+    },
+    "polarity": {
+      "pt-BR": "Polar carregado negativamente em pH 7,0 (segunda carboxila desprotonada -COO⁻; extremamente hidrofílico)",
+      "en-US": "Polar negatively charged at pH 7.0 (second carboxyl deprotonated -COO⁻; highly hydrophilic)",
+      "es-ES": "Polar cargado negativamente a pH 7,0 (segundo carboxilo desprotonado -COO⁻; muy hidrofílico)"
+    },
+    "essentiality": {
+      "pt-BR": "Não essencial (sintetizado pelo organismo por transaminação do oxaloacetato)",
+      "en-US": "Nonessential (synthesized by the body via transamination of oxaloacetate)",
+      "es-ES": "No esencial (sintetizado por el organismo por transaminación del oxalacetato)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Carga negativa",
+        "en-US": "Negative charge",
+        "es-ES": "Carga negativa"
+      },
+      {
+        "pt-BR": "Ácido dicarboxílico",
+        "en-US": "Dicarboxylic acid",
+        "es-ES": "Ácido dicarboxílico"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Ácido com carga negativa em pH 7,0 (menor pI dos 20: 2,77); fornece o segundo nitrogênio no ciclo da ureia e participa da síntese de pirimidinas.",
+      "en-US": "Negatively charged acidic residue at pH 7.0 (lowest pI of all 20: 2.77); supplies the second nitrogen in the urea cycle and builds pyrimidines.",
+      "es-ES": "Ácido con carga negativa a pH 7,0 (menor pI de los 20: 2,77); aporta el segundo nitrógeno en el ciclo de la urea y forma pirimidinas."
+    },
+    "sideChain": {
+      "pt-BR": "Segunda carboxila na posição β (-CH₂-COO⁻, pKᵣ = 3,65), totalmente ionizada em pH fisiológico e capaz de formar pares iônicos (pontes salinas) com resíduos básicos.",
+      "en-US": "Second carboxyl group at the β position (-CH₂-COO⁻, pKᵣ = 3.65), fully ionized at physiological pH and forming ion pairs (salt bridges) with basic residues.",
+      "es-ES": "Segundo grupo carboxilo en posición β (-CH₂-COO⁻, pKᵣ = 3,65), ionizado a pH fisiológico y capaz de formar puentes salinos con residuos básicos."
+    },
+    "physicochemical": {
+      "pKa1": "1,88",
+      "pKa2": "9,60",
+      "pKr": "3,65",
+      "pI": "2,77"
+    },
+    "biologicalRole": {
+      "pt-BR": "Fornece o segundo grupo amino para a formação de argininossuccinato no ciclo da ureia, atua na lançadeira malato-aspartato, participa da síntese de novo de nucleotídeos pirimidínicos e integra a tríade catalítica de serina-proteases.",
+      "en-US": "Supplies the second amino group forming argininosuccinate in the urea cycle, operates in the malate-aspartate shuttle, enters de novo pyrimidine nucleotide synthesis, and belongs to the serine protease catalytic triad.",
+      "es-ES": "Aporta el segundo grupo amino en el ciclo de la urea, participa en la lanzadera malato-aspartato, en la síntesis de pirimidinas e integra la tríada catalítica de serina-proteasas."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C4H7NO4 (Mr ≈ 133; 133,10 g/mol — 4 oxigênios pelas duas carboxilas), doa o segundo grupo amino no ciclo da ureia, constrói o anel das pirimidinas e interconverte-se com o oxaloacetato.",
+      "en-US": "With formula C4H7NO4 (Mr ≈ 133; 133.10 g/mol — 4 oxygens from two carboxyls), it donates the second amino group in the urea cycle, builds the pyrimidine ring, and interconverts with oxaloacetate.",
+      "es-ES": "Con fórmula C4H7NO4 (Mr ≈ 133; 133,10 g/mol — 4 oxígenos por dos carboxilos), dona el segundo grupo amino en el ciclo de la urea, forma pirimidinas y se interconvierte con oxalacetato."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Asp</strong> vem de <em>Aspartate</em>. Na convenção de 1 letra de Margaret Dayhoff, integra o grupo <strong>DNEQ</strong>, usando <strong>D</strong> pela sugestão fonética \"<em>aspar<strong>D</strong>ic</em>\" (e formando o par <strong>D / E</strong> com o Glutamato).",
+          "en-US": "<strong>Asp</strong> comes from <em>Aspartate</em>. In Margaret Dayhoff's 1-letter convention (<strong>DNEQ</strong> group), it uses <strong>D</strong> from the phonetic cue \"<em>aspar<strong>D</strong>ic</em>\" (forming the acidic pair <strong>D / E</strong> with Glutamate).",
+          "es-ES": "<strong>Asp</strong> proviene de <em>Aspartate</em>. En el código de Dayhoff (grupo <strong>DNEQ</strong>) usa <strong>D</strong> por el mnemónico \"<em>aspar<strong>D</strong>ic</em>\" (formando el par ácido <strong>D / E</strong> con el Glutamato)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Um dos dois aminoácidos com <strong>Grupo R carregado negativamente (ácido)</strong> em pH 7,0: sua segunda carboxila (pK<sub>R</sub> = 3,65) perde o próton (-COO<sup>−</sup>), conferindo o <strong>menor ponto isoelétrico dos 20</strong> (pI = 2,77) e alta hidrofilicidade.",
+          "en-US": "One of the two amino acids with a <strong>negatively charged (acidic) R group</strong> at pH 7.0: its second carboxyl (pK<sub>R</sub> = 3.65) is deprotonated (-COO<sup>−</sup>), giving it the <strong>lowest isoelectric point of all 20</strong> (pI = 2.77) and high hydrophilicity.",
+          "es-ES": "Uno de los dos aminoácidos con <strong>grupo R cargado negativamente (ácido)</strong> a pH 7,0: su segundo carboxilo (pK<sub>R</sub> = 3,65) está desprotonado (-COO<sup>−</sup>), dándole el <strong>menor pI de los 20</strong> (2,77)."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>4</sub>H<sub>7</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 133; 133,10 g/mol — 4 oxigênios pelas duas carboxilas), doa o segundo grupo amino no <strong>ciclo da ureia</strong>, constrói o anel das pirimidinas e interconverte-se com o oxaloacetato.",
+          "en-US": "With formula <strong>C<sub>4</sub>H<sub>7</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 133; 133.10 g/mol — 4 oxygens from two carboxyls), it donates the second amino group in the <strong>urea cycle</strong>, builds the pyrimidine ring, and interconverts with oxaloacetate.",
+          "es-ES": "Con fórmula <strong>C<sub>4</sub>H<sub>7</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 133; 133,10 g/mol — 4 oxígenos por dos carboxilos), dona el segundo grupo amino en el <strong>ciclo de la urea</strong>, forma pirimidinas y se interconvierte con oxalacetato."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (convertido diretamente a oxaloacetato)",
+      "en-US": "Glucogenic (converted directly to oxaloacetate)",
+      "es-ES": "Glucogénico (convertido directamente en oxalacetato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato",
+      "en-US": "Oxaloacetate family",
+      "es-ES": "Familia del oxalacetato"
+    }
+  },
+  {
+    "id": "glu",
+    "code3": "Glu",
+    "code1": "E",
+    "image": "./images/amino-acids/acido_glutamato.webp",
+    "formula": "C5H9NO4",
+    "color": "#C026D3",
+    "molarMass": "147,13",
+    "codons": [
+      "GAA",
+      "GAG"
+    ],
+    "groupKey": "acidic",
+    "polarityKey": "negative",
+    "name": {
+      "pt-BR": "Glutamato",
+      "en-US": "Glutamate",
+      "es-ES": "Glutamato"
+    },
+    "group": {
+      "pt-BR": "Ácido",
+      "en-US": "Acidic",
+      "es-ES": "Ácido"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar (−)",
+      "en-US": "Polar (−)",
+      "es-ES": "Polar (−)"
+    },
+    "classification": {
+      "pt-BR": "Ácido, Polar com Carga Negativa (pH 7,4)",
+      "en-US": "Acidic, Polar Negatively Charged (pH 7.4)",
+      "es-ES": "Ácido, Polar con Carga Negativa (pH 7,4)"
+    },
+    "polarity": {
+      "pt-BR": "Polar carregado negativamente em pH 7,0 (carboxila γ desprotonada -COO⁻; altamente hidrofílico)",
+      "en-US": "Polar negatively charged at pH 7.0 (deprotonated γ-carboxyl -COO⁻; highly hydrophilic)",
+      "es-ES": "Polar cargado negativamente a pH 7,0 (carboxilo γ desprotonado -COO⁻; muy hidrofílico)"
+    },
+    "essentiality": {
+      "pt-BR": "Não essencial (sintetizado pelo organismo a partir do α-cetoglutarato do ciclo do ácido cítrico)",
+      "en-US": "Nonessential (synthesized by the body from citric acid cycle α-ketoglutarate)",
+      "es-ES": "No esencial (sintetizado por el organismo a partir del α-cetoglutarato del ciclo del ácido cítrico)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Carga negativa",
+        "en-US": "Negative charge",
+        "es-ES": "Carga negativa"
+      },
+      {
+        "pt-BR": "Neurotransmissor",
+        "en-US": "Neurotransmitter",
+        "es-ES": "Neurotransmisor"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Ácido negativo em pH 7,0 (pI = 3,22), reservatório central de grupos amino nas transaminações, precursor do neurotransmissor GABA e componente da glutationa.",
+      "en-US": "Negatively charged acid at pH 7.0 (pI = 3.22), central collector of amino groups in transamination, precursor to GABA, and part of glutathione.",
+      "es-ES": "Ácido negativo a pH 7,0 (pI = 3,22), reservorio central de grupos amino en transaminaciones, precursor del GABA y componente del glutatión."
+    },
+    "sideChain": {
+      "pt-BR": "Segunda carboxila na posição γ (-CH₂-CH₂-COO⁻, pKᵣ = 4,25); blocos adjacentes de resíduos negativos se repelem em pH 7,0 e desestabilizam α-hélices.",
+      "en-US": "Second carboxyl group at the γ position (-CH₂-CH₂-COO⁻, pKᵣ = 4.25); contiguous blocks of negatively charged residues repel at pH 7.0 and destabilize α helices.",
+      "es-ES": "Segundo grupo carboxilo en posición γ (-CH₂-CH₂-COO⁻, pKᵣ = 4,25); bloques contiguos negativos se repelen a pH 7,0 y desestabilizan hélices α."
+    },
+    "physicochemical": {
+      "pKa1": "2,19",
+      "pKa2": "9,67",
+      "pKr": "4,25",
+      "pI": "3,22"
+    },
+    "biologicalRole": {
+      "pt-BR": "Reservatório central de grupos amino coletados de outros aminoácidos por transaminação (PLP) para liberação de NH₄⁺ nas mitocôndrias hepáticas; sua descarboxilação gera o neurotransmissor inibitório GABA, integra a glutationa (GSH) e forma γ-carboxiglutamato na protrombina (ligação a Ca²⁺).",
+      "en-US": "Central collector of amino groups transferred from other amino acids via PLP-dependent transamination for NH₄⁺ release in liver mitochondria; decarboxylates to the inhibitory neurotransmitter GABA, builds glutathione (GSH), and forms γ-carboxyglutamate in prothrombin (Ca²⁺ binding).",
+      "es-ES": "Reservorio central de grupos amino por transaminación (PLP) hacia mitocondrias hepáticas; su descarboxilación genera el neurotransmisor inhibidor GABA, forma glutatión (GSH) y γ-carboxiglutamato en la protrombina."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C5H9NO4 (Mr ≈ 147; 147,13 g/mol), é o eixo central das transaminações, origina o GABA por descarboxilação (PLP), integra a glutationa (GSH) e, na protrombina, é carboxilado a γ-carboxiglutamato para ligar Ca2+ na coagulação.",
+      "en-US": "With formula C5H9NO4 (Mr ≈ 147; 147.13 g/mol), it anchors transaminations, decarboxylates (PLP) to GABA, forms glutathione (GSH), and is modified to γ-carboxyglutamate in prothrombin to bind Ca2+ in blood clotting.",
+      "es-ES": "Con fórmula C5H9NO4 (Mr ≈ 147; 147,13 g/mol), centraliza transaminaciones, origina GABA por descarboxilación (PLP), integra el glutatión (GSH) y forma γ-carboxiglutamato en la protrombina."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Glu</strong> deriva de <em>Glutamate</em> (isolado do glúten de trigo). No código de 1 letra de Margaret Dayhoff, integra o grupo <strong>DNEQ</strong>, usando <strong>E</strong> pelo som \"<em>glutam<strong>E</strong>ke</em>\" (e logo após <strong>D</strong> para os dois aminoácidos ácidos).",
+          "en-US": "<strong>Glu</strong> comes from <em>Glutamate</em> (first isolated from wheat gluten). In Margaret Dayhoff's 1-letter system (<strong>DNEQ</strong> group), it uses <strong>E</strong> from \"<em>glutam<strong>E</strong>ke</em>\" (pairing sequentially with <strong>D</strong> for the two acidic residues).",
+          "es-ES": "<strong>Glu</strong> deriva de <em>Glutamate</em> (aislado del gluten de trigo). En el código de Dayhoff (grupo <strong>DNEQ</strong>) usa <strong>E</strong> por \"<em>glutam<strong>E</strong>ke</em>\" (siguiendo a la <strong>D</strong> para los dos aminoácidos ácidos)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Um dos dois aminoácidos com <strong>Grupo R carregado negativamente (ácido)</strong> em pH 7,0: sua carboxila γ (pK<sub>R</sub> = 4,25) permanece desprotonada (-COO<sup>−</sup>), gerando ponto isoelétrico ácido (pI = 3,22) — a média dos dois pK<sub>a</sub> ácidos.",
+          "en-US": "One of the two amino acids with a <strong>negatively charged (acidic) R group</strong> at pH 7.0: its γ-carboxyl (pK<sub>R</sub> = 4.25) stays deprotonated (-COO<sup>−</sup>), yielding an acidic isoelectric point (pI = 3.22) — the mean of its two acidic pK<sub>a</sub> values.",
+          "es-ES": "Uno de los dos aminoácidos con <strong>grupo R cargado negativamente (ácido)</strong> a pH 7,0: su carboxilo γ (pK<sub>R</sub> = 4,25) permanece desprotonado (-COO<sup>−</sup>), con pI ácido de 3,22."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 147; 147,13 g/mol), é o eixo central das transaminações, origina o <strong>GABA</strong> por descarboxilação (PLP), integra a <strong>glutationa (GSH)</strong> e, na protrombina, é carboxilado a <strong>γ-carboxiglutamato</strong> para ligar Ca<sup>2+</sup> na coagulação.",
+          "en-US": "With formula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 147; 147.13 g/mol), it anchors transaminations, decarboxylates (PLP) to <strong>GABA</strong>, forms <strong>glutathione (GSH)</strong>, and is modified to <strong>γ-carboxyglutamate</strong> in prothrombin to bind Ca<sup>2+</sup> in blood clotting.",
+          "es-ES": "Con fórmula <strong>C<sub>5</sub>H<sub>9</sub>NO<sub>4</sub></strong> (M<sub>r</sub> ≈ 147; 147,13 g/mol), centraliza transaminaciones, origina <strong>GABA</strong> por descarboxilación (PLP), integra el <strong>glutatión (GSH)</strong> y forma <strong>γ-carboxiglutamato</strong> en la protrombina."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (convertido diretamente a α-cetoglutarato)",
+      "en-US": "Glucogenic (converted directly to α-ketoglutarate)",
+      "es-ES": "Glucogénico (convertido directamente en α-cetoglutarato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do α-cetoglutarato",
+      "en-US": "α-Ketoglutarate family",
+      "es-ES": "Familia del α-cetoglutarato"
+    }
+  },
+  {
+    "id": "lys",
+    "code3": "Lys",
+    "code1": "K",
+    "image": "./images/amino-acids/lisina.webp",
+    "formula": "C6H14N2O2",
+    "color": "#3B82F6",
+    "molarMass": "146,19",
+    "codons": [
+      "AAA",
+      "AAG"
+    ],
+    "groupKey": "basic",
+    "polarityKey": "positive",
+    "name": {
+      "pt-BR": "Lisina",
+      "en-US": "Lysine",
+      "es-ES": "Lisina"
+    },
+    "group": {
+      "pt-BR": "Básico",
+      "en-US": "Basic",
+      "es-ES": "Básico"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar (+)",
+      "en-US": "Polar (+)",
+      "es-ES": "Polar (+)"
+    },
+    "classification": {
+      "pt-BR": "Básico, Polar com Carga Positiva (pH 7,4)",
+      "en-US": "Basic, Polar Positively Charged (pH 7.4)",
+      "es-ES": "Básico, Polar con Carga Positiva (pH 7,4)"
+    },
+    "polarity": {
+      "pt-BR": "Polar carregado positivamente em pH 7,0 (segundo grupo amino primário na posição ε protonado como -NH₃⁺)",
+      "en-US": "Polar positively charged at pH 7.0 (second primary amino group at the ε position protonated as -NH₃⁺)",
+      "es-ES": "Polar cargado positivamente a pH 7,0 (segundo grupo amino primario en posición ε protonado como -NH₃⁺)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado por humanos; deve ser obtido pela alimentação)",
+      "en-US": "Essential (cannot be synthesized by humans; must be obtained from the diet)",
+      "es-ES": "Esencial (no sintetizado por humanos; debe obtenerse mediante la dieta)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Carga positiva",
+        "en-US": "Positive charge",
+        "es-ES": "Carga positiva"
+      },
+      {
+        "pt-BR": "Amino extra",
+        "en-US": "Extra amino",
+        "es-ES": "Amino extra"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Básico essencial com segundo grupo amino primário na posição ε (+1 em pH 7,0); exclusivamente cetogênico e forma desmosina na elastina.",
+      "en-US": "Essential basic residue with a second primary amino group at the ε position (+1 at pH 7.0); exclusively ketogenic and forms desmosine in elastin.",
+      "es-ES": "Básico esencial con un segundo grupo amino primario en posición ε (+1 a pH 7,0); exclusivamente cetogénico y forma desmosina en la elastina."
+    },
+    "sideChain": {
+      "pt-BR": "Cadeia alifática com um segundo grupo amino primário na posição ε (-(CH₂)₄-NH₃⁺, pKᵣ = 10,53), protonado e altamente hidrofílico em pH fisiológico.",
+      "en-US": "Aliphatic chain bearing a second primary amino group at the ε position (-(CH₂)₄-NH₃⁺, pKᵣ = 10.53), protonated and strongly hydrophilic at physiological pH.",
+      "es-ES": "Cadena alifática con un segundo grupo amino primario en posición ε (-(CH₂)₄-NH₃⁺, pKᵣ = 10,53), protonado y muy hidrofílico a pH fisiológico."
+    },
+    "physicochemical": {
+      "pKa1": "2,18",
+      "pKa2": "8,95",
+      "pKr": "10,53",
+      "pI": "9,74"
+    },
+    "biologicalRole": {
+      "pt-BR": "Abundante em histonas (onde interage com o DNA negativo e sofre acetilação/metilação epigenética), forma ligações cruzadas no colágeno e o derivado desmosina (4 resíduos) na elastina, é sítio de ubiquitinação e, com a leucina, um dos dois aminoácidos exclusivamente cetogênicos.",
+      "en-US": "Abundant in histones (binding negatively charged DNA and undergoing epigenetic acetylation/methylation), forms cross-links in collagen and desmosine (4 residues) in elastin, serves as the ubiquitination site, and (with leucine) is exclusively ketogenic.",
+      "es-ES": "Abundante en histonas (uniéndose al ADN y sufriendo acetilación/metilación), forma enlaces cruzados en el colágeno y desmosina (4 residuos) en la elastina, es blanco de ubiquitinación y (con leucina) exclusivamente cetogénica."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C6H14N2O2 (Mr ≈ 146; 146,19 g/mol), é essencial e exclusivamente cetogênica (como a leucina). Quatro resíduos condensam-se formando a desmosina da elastina, além de mediar ligações cruzadas no colágeno e modificações epigenéticas em histonas.",
+      "en-US": "With formula C6H14N2O2 (Mr ≈ 146; 146.19 g/mol), it is essential and exclusively ketogenic (like leucine). Four residues condense into desmosine in elastin, and it also mediates collagen cross-links and histone epigenetic modifications.",
+      "es-ES": "Con fórmula C6H14N2O2 (Mr ≈ 146; 146,19 g/mol), es esencial y exclusivamente cetogénica (como la leucina). Cuatro residuos forman la desmosina de la elastina y participa en enlaces cruzados del colágeno e histonas."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Lys</strong> deriva de <em>Lysine</em>. No código de 1 letra de Margaret Dayhoff, sobraram poucas letras e <strong>K</strong> foi escolhida por ser a letra disponível mais próxima de <strong>L</strong> (já ocupada pela Leucina).",
+          "en-US": "<strong>Lys</strong> derives from <em>Lysine</em>. In Margaret Dayhoff's 1-letter code, with few letters left, <strong>K</strong> was chosen because it is alphabetically closest to <strong>L</strong> (already assigned to Leucine).",
+          "es-ES": "<strong>Lys</strong> deriva de <em>Lysine</em>. En el código de Dayhoff se eligió <strong>K</strong> por ser la letra disponible más cercana a la <strong>L</strong> (ya ocupada por la Leucina)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>carregados positivamente (básicos)</strong> (pK<sub>1</sub> = 2,18; pK<sub>2</sub> = 8,95; pI = 9,74). Seu segundo grupo amino primário na posição ε tem pK<sub>R</sub> = 10,53, permanecendo protonado (-NH<sub>3</sub><sup>+</sup>) e muito hidrofílico em pH 7,0.",
+          "en-US": "Classified with <strong>positively charged (basic) R groups</strong> (pK<sub>1</sub> = 2.18; pK<sub>2</sub> = 8.95; pI = 9.74). Its second primary amino group at the ε position has pK<sub>R</sub> = 10.53, remaining protonated (-NH<sub>3</sub><sup>+</sup>) and highly hydrophilic at pH 7.0.",
+          "es-ES": "Clasificada en los <strong>cargados positivamente (básicos)</strong> (pK<sub>1</sub> = 2,18; pK<sub>2</sub> = 8,95; pI = 9,74). Su segundo amino primario en posición ε tiene pK<sub>R</sub> = 10,53, permaneciendo protonado (-NH<sub>3</sub><sup>+</sup>) a pH 7,0."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 146; 146,19 g/mol), é essencial e <strong>exclusivamente cetogênica</strong> (como a leucina). Quatro resíduos condensam-se formando a <strong>desmosina</strong> da elastina, além de mediar ligações cruzadas no colágeno e modificações epigenéticas em histonas.",
+          "en-US": "With formula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 146; 146.19 g/mol), it is essential and <strong>exclusively ketogenic</strong> (like leucine). Four residues condense into <strong>desmosine</strong> in elastin, and it also mediates collagen cross-links and histone epigenetic modifications.",
+          "es-ES": "Con fórmula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>2</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 146; 146,19 g/mol), es esencial y <strong>exclusivamente cetogénica</strong> (como la leucina). Cuatro residuos forman la <strong>desmosina</strong> de la elastina y participa en enlaces cruzados del colágeno e histonas."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Exclusivamente cetogênico (degradado a acetoacetil-CoA)",
+      "en-US": "Exclusively ketogenic (degraded to acetoacetyl-CoA)",
+      "es-ES": "Exclusivamente cetogénico (degradado a acetoacetil-CoA)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do oxaloacetato (via aspartato em bactérias)",
+      "en-US": "Oxaloacetate family (via aspartate in bacteria)",
+      "es-ES": "Familia del oxalacetato (vía aspartato en bacterias)"
+    }
+  },
+  {
+    "id": "arg",
+    "code3": "Arg",
+    "code1": "R",
+    "image": "./images/amino-acids/arginina.webp",
+    "formula": "C6H14N4O2",
+    "color": "#3B82F6",
+    "molarMass": "174,20",
+    "codons": [
+      "CGU",
+      "CGC",
+      "CGA",
+      "CGG",
+      "AGA",
+      "AGG"
+    ],
+    "groupKey": "basic",
+    "polarityKey": "positive",
+    "name": {
+      "pt-BR": "Arginina",
+      "en-US": "Arginine",
+      "es-ES": "Arginina"
+    },
+    "group": {
+      "pt-BR": "Básico",
+      "en-US": "Basic",
+      "es-ES": "Básico"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar (+)",
+      "en-US": "Polar (+)",
+      "es-ES": "Polar (+)"
+    },
+    "classification": {
+      "pt-BR": "Básico, Polar com Carga Positiva (pH 7,4)",
+      "en-US": "Basic, Polar Positively Charged (pH 7.4)",
+      "es-ES": "Básico, Polar con Carga Positiva (pH 7,4)"
+    },
+    "polarity": {
+      "pt-BR": "Polar carregado positivamente em pH 7,0 (grupo guanidínio com pKᵣ = 12,48; o aminoácido mais básico e mais alto pI dos 20)",
+      "en-US": "Polar positively charged at pH 7.0 (guanidinium group with pKᵣ = 12.48; the most basic amino acid with the highest pI of all 20)",
+      "es-ES": "Polar cargado positivamente a pH 7,0 (grupo guanidinio con pKᵣ = 12,48; el aminoácido más básico y con mayor pI de los 20)"
+    },
+    "essentiality": {
+      "pt-BR": "Condicionalmente essencial (produzido no ciclo da ureia; requerido em maior grau em indivíduos em crescimento ou em estados de doença)",
+      "en-US": "Conditionally essential (produced in the urea cycle; required to some degree during growth or illness)",
+      "es-ES": "Condicionalmente esencial (producido en el ciclo de la urea; requerido en mayor grado durante el crecimiento o enfermedad)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Carga positiva",
+        "en-US": "Positive charge",
+        "es-ES": "Carga positiva"
+      },
+      {
+        "pt-BR": "Grupo guanidino",
+        "en-US": "Guanidino group",
+        "es-ES": "Grupo guanidino"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Grupo guanidínio (maior pI dos 20: 10,76; pKᵣ = 12,48), codificado por 6 códons; gera ureia, creatina e o mensageiro gasoso óxido nítrico (NO).",
+      "en-US": "Guanidinium group (highest pI of all 20: 10.76; pKᵣ = 12.48), encoded by 6 codons; yields urea, creatine, and the signaling gas nitric oxide (NO).",
+      "es-ES": "Grupo guanidinio (mayor pI de los 20: 10,76; pKᵣ = 12,48), codificado por 6 codones; origina urea, creatina y el mensajero gaseoso óxido nítrico (NO)."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo guanidínio positivamente carregado (-(CH₂)₃-NH-C(=NH₂⁺)-NH₂, pKᵣ = 12,48), estabilizado por ressonância e extremamente hidrofílico.",
+      "en-US": "Positively charged guanidinium group (-(CH₂)₃-NH-C(=NH₂⁺)-NH₂, pKᵣ = 12.48), resonance-stabilized and strongly hydrophilic.",
+      "es-ES": "Grupo guanidinio cargado positivamente (-(CH₂)₃-NH-C(=NH₂⁺)-NH₂, pKᵣ = 12,48), estabilizado por resonancia y sumamente hidrofílico."
+    },
+    "physicochemical": {
+      "pKa1": "2,17",
+      "pKa2": "9,04",
+      "pKr": "12,48",
+      "pI": "10,76"
+    },
+    "biologicalRole": {
+      "pt-BR": "Intermediário do ciclo da ureia (clivado em ureia e ornitina), precursor da creatina (com glicina e metionina/SAM) e do óxido nítrico (NO, via óxido nítrico sintase — regulação da pressão arterial, coagulação e neurotransmissão).",
+      "en-US": "Urea cycle intermediate (cleaved into urea and ornithine), precursor of creatine (with glycine and methionine/SAM) and nitric oxide (NO, via nitric oxide synthase — regulating blood pressure, clotting, and neurotransmission).",
+      "es-ES": "Intermediario del ciclo de la urea (escindido en urea y ornitina), precursor de creatina (con glicina y metionina/SAM) y de óxido nítrico (NO, vía óxido nítrico sintasa)."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C6H14N4O2 (Mr ≈ 174; 174,20 g/mol — 4 nitrogênios!) e 6 códons no mRNA, é clivada em ureia + ornitina no ciclo da ureia, forma creatina (com Gly e Met/SAM) e origina o mensageiro biológico óxido nítrico (NO).",
+      "en-US": "With formula C6H14N4O2 (Mr ≈ 174; 174.20 g/mol — 4 nitrogens!) and 6 mRNA codons, it is cleaved to urea + ornithine in the urea cycle, builds creatine (with Gly and Met/SAM), and produces the biological messenger nitric oxide (NO).",
+      "es-ES": "Con fórmula C6H14N4O2 (Mr ≈ 174; 174,20 g/mol — ¡4 nitrógenos!) y 6 codones, genera urea y ornitina en el ciclo de la urea, forma creatina y origina el mensajero óxido nítrico (NO)."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>Arg</strong> vem de <em>Arginine</em>. No sistema de 1 letra de Margaret Dayhoff, integra os quatro símbolos foneticamente sugestivos (<strong>RFYW</strong>: <em>a<strong>R</strong>ginine</em>), diferenciando-se da Alanina (<strong>A</strong>).",
+          "en-US": "<strong>Arg</strong> comes from <em>Arginine</em>. In Margaret Dayhoff's 1-letter system, it belongs to the four phonetically suggestive symbols (<strong>RFYW</strong>: <em>a<strong>R</strong>ginine</em>), distinguishing it from Alanine (<strong>A</strong>).",
+          "es-ES": "<strong>Arg</strong> proviene de <em>Arginine</em>. En el código de Dayhoff pertenece a los cuatro símbolos fonéticos (<strong>RFYW</strong>: <em>a<strong>R</strong>ginina</em>), diferenciándose de la Alanina (<strong>A</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>carregados positivamente (básicos)</strong> (pK<sub>1</sub> = 2,17; pK<sub>2</sub> = 9,04), possui o <strong>maior pI dos 20</strong> (10,76): seu <strong>grupo guanidínio</strong> (pK<sub>R</sub> = 12,48) permanece protonado (+1) em toda a faixa fisiológica.",
+          "en-US": "Classified with <strong>positively charged (basic) R groups</strong> (pK<sub>1</sub> = 2.17; pK<sub>2</sub> = 9.04), it has the <strong>highest pI of all 20</strong> (10.76): its <strong>guanidinium group</strong> (pK<sub>R</sub> = 12.48) stays protonated (+1) across the entire physiological pH range.",
+          "es-ES": "Clasificada en los <strong>cargados positivamente (básicos)</strong> (pK<sub>1</sub> = 2,17; pK<sub>2</sub> = 9,04), tiene el <strong>mayor pI de los 20</strong> (10,76): su <strong>grupo guanidinio</strong> (pK<sub>R</sub> = 12,48) permanece protonado (+1) en todo el rango fisiológico."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 174; 174,20 g/mol — 4 nitrogênios!) e 6 códons no mRNA, é clivada em ureia + ornitina no <strong>ciclo da ureia</strong>, forma <strong>creatina</strong> (com Gly e Met/SAM) e origina o mensageiro biológico <strong>óxido nítrico (NO)</strong>.",
+          "en-US": "With formula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 174; 174.20 g/mol — 4 nitrogens!) and 6 mRNA codons, it is cleaved to urea + ornithine in the <strong>urea cycle</strong>, builds <strong>creatine</strong> (with Gly and Met/SAM), and produces the biological messenger <strong>nitric oxide (NO)</strong>.",
+          "es-ES": "Con fórmula <strong>C<sub>6</sub>H<sub>14</sub>N<sub>4</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 174; 174,20 g/mol — ¡4 nitrógenos!) y 6 codones, genera urea y ornitina en el <strong>ciclo de la urea</strong>, forma <strong>creatina</strong> y origina el mensajero <strong>óxido nítrico (NO)</strong>."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a α-cetoglutarato via glutamato)",
+      "en-US": "Glucogenic (degraded to α-ketoglutarate via glutamate)",
+      "es-ES": "Glucogénico (degradado a α-cetoglutarato vía glutamato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família do α-cetoglutarato (via glutamato, ornitina e citrulina)",
+      "en-US": "α-Ketoglutarate family (via glutamate, ornithine, and citrulline)",
+      "es-ES": "Familia del α-cetoglutarato (vía glutamato, ornitina y citrulina)"
+    }
+  },
+  {
+    "id": "his",
+    "code3": "His",
+    "code1": "H",
+    "image": "./images/amino-acids/histidina.webp",
+    "formula": "C6H9N3O2",
+    "color": "#3B82F6",
+    "molarMass": "155,15",
+    "codons": [
+      "CAU",
+      "CAC"
+    ],
+    "groupKey": "basic",
+    "polarityKey": "positive",
+    "name": {
+      "pt-BR": "Histidina",
+      "en-US": "Histidine",
+      "es-ES": "Histidina"
+    },
+    "group": {
+      "pt-BR": "Básico",
+      "en-US": "Basic",
+      "es-ES": "Básico"
+    },
+    "polarityTag": {
+      "pt-BR": "Polar (+/0)",
+      "en-US": "Polar (+/0)",
+      "es-ES": "Polar (+/0)"
+    },
+    "classification": {
+      "pt-BR": "Básico (Imidazol), Polar Parcialmente Positivo (pH 7,4)",
+      "en-US": "Basic (Imidazole), Polar Partially Positive (pH 7.4)",
+      "es-ES": "Básico (Imidazol), Polar Parcialmente Positivo (pH 7,4)"
+    },
+    "polarity": {
+      "pt-BR": "Polar (anel aromático imidazol com pKᵣ = 6,00 — único aminoácido comum com poder tamponante próximo à neutralidade, podendo estar protonado ou neutro em pH 7,0)",
+      "en-US": "Polar (aromatic imidazole ring with pKᵣ = 6.00 — the only common amino acid providing significant buffering near neutral pH, existing protonated or uncharged at pH 7.0)",
+      "es-ES": "Polar (anillo aromático imidazol con pKᵣ = 6,00 — el único aminoácido común con poder tampón cerca de pH neutro, presente protonado o neutro a pH 7,0)"
+    },
+    "essentiality": {
+      "pt-BR": "Essencial (não sintetizado em quantidade suficiente por humanos; obtido pela alimentação)",
+      "en-US": "Essential (must be obtained from the diet in humans)",
+      "es-ES": "Esencial (debe obtenerse mediante la dieta en humanos)"
+    },
+    "properties": [
+      {
+        "pt-BR": "Tampão fisiológico",
+        "en-US": "Physiological buffer",
+        "es-ES": "Tampón fisiológico"
+      },
+      {
+        "pt-BR": "Anel imidazol",
+        "en-US": "Imidazole ring",
+        "es-ES": "Anillo imidazol"
+      }
+    ],
+    "tip": {
+      "pt-BR": "Único aminoácido comum com pKᵣ próximo ao pH neutro (anel imidazol, pKᵣ = 6,00): atua como tampão fisiológico e doador/aceptor de prótons em enzimas.",
+      "en-US": "Only common amino acid with pKᵣ near neutral pH (imidazole ring, pKᵣ = 6.00): acts as a physiological buffer and proton donor/acceptor in enzymes.",
+      "es-ES": "Único aminoácido común con pKᵣ cercano a pH neutro (anillo imidazol, pKᵣ = 6,00): actúa como tampón fisiológico y donante/aceptor de protones en enzimas."
+    },
+    "sideChain": {
+      "pt-BR": "Grupo aromático heterocíclico imidazol (pKᵣ = 6,00), que permite coexistência das formas protonada (+1) e não carregada (0) próximo a pH 7,0.",
+      "en-US": "Aromatic heterocyclic imidazole group (pKᵣ = 6.00), allowing both protonated (+1) and uncharged (0) forms to coexist near pH 7.0.",
+      "es-ES": "Grupo aromático heterocíclico imidazol (pKᵣ = 6,00), que permite la coexistencia de formas protonada (+1) y neutra (0) cerca de pH 7,0."
+    },
+    "physicochemical": {
+      "pKa1": "1,82",
+      "pKa2": "9,17",
+      "pKr": "6,00",
+      "pI": "7,59"
+    },
+    "biologicalRole": {
+      "pt-BR": "Facilita inúmeras reações enzimáticas atuando como doador/aceptor de prótons (catálise ácido-base, como na quimotripsina), coordena o ferro do heme na mioglobina/hemoglobina e sofre descarboxilação (PLP) gerando o vasodilatador histamina (alergias e secreção ácida gástrica).",
+      "en-US": "Facilitates many enzymatic reactions as a proton donor/acceptor (acid-base catalysis, e.g., chymotrypsin), coordinates heme iron in myoglobin/hemoglobin, and decarboxylates (PLP) to the vasodilator histamine (allergic response and gastric acid secretion).",
+      "es-ES": "Facilita reacciones enzimáticas como donante/aceptor de protones (catálisis ácido-base), coordina el hierro del hemo en mioglobina/hemoglobina y se descarboxila (PLP) generando histamina."
+    },
+    "justification": {
+      "pt-BR": "Com fórmula C6H9N3O2 (Mr ≈ 155; 155,15 g/mol) e anel aromático imidazol, é essencial na dieta, atua na catálise enzimática e na ligação do heme em globinas, e origina o vasodilatador histamina por descarboxilação dependente de PLP.",
+      "en-US": "With formula C6H9N3O2 (Mr ≈ 155; 155.15 g/mol) and an aromatic imidazole ring, it is dietarily essential, acts in enzyme catalysis and globin heme binding, and yields the vasodilator histamine via PLP-dependent decarboxylation.",
+      "es-ES": "Con fórmula C6H9N3O2 (Mr ≈ 155; 155,15 g/mol) y un anillo aromático imidazol, es esencial, participa en catálisis enzimática y unión al hemo en globinas, y origina histamina por descarboxilación."
+    },
+    "justifications": {
+      "nomenclature": {
+        "text": {
+          "pt-BR": "<strong>His</strong> e <strong>H</strong> derivam diretamente de <em>Histidine</em> (Histidina), pertencente aos seis aminoácidos com inicial única no sistema de Margaret Dayhoff (<strong>CHIMSV</strong>).",
+          "en-US": "<strong>His</strong> and <strong>H</strong> derive directly from <em>Histidine</em>, belonging to the six amino acids with a unique starting letter in Margaret Dayhoff's system (<strong>CHIMSV</strong>).",
+          "es-ES": "<strong>His</strong> y <strong>H</strong> derivan directamente de <em>Histidine</em> (Histidina), perteneciente a los seis aminoácidos con inicial única en el sistema de Margaret Dayhoff (<strong>CHIMSV</strong>)."
+        }
+      },
+      "properties": {
+        "text": {
+          "pt-BR": "Classificada nos <strong>carregados positivamente (básicos)</strong> (pK<sub>1</sub> = 1,82; pK<sub>2</sub> = 9,17; pI = 7,59), é o <strong>único aminoácido comum</strong> com cadeia lateral ionizável de pK<sub>R</sub> próximo à neutralidade (<strong>6,00</strong>), conferindo poder tamponante fisiológico e catálise ácido-base.",
+          "en-US": "Classified with <strong>positively charged (basic) R groups</strong> (pK<sub>1</sub> = 1.82; pK<sub>2</sub> = 9.17; pI = 7.59), it is the <strong>only common amino acid</strong> with an ionizable side chain pK<sub>R</sub> near neutrality (<strong>6.00</strong>), providing physiological buffering and acid-base catalysis.",
+          "es-ES": "Clasificada en los <strong>cargados positivamente (básicos)</strong> (pK<sub>1</sub> = 1,82; pK<sub>2</sub> = 9,17; pI = 7,59), es el <strong>único aminoácido común</strong> con pK<sub>R</sub> cercano a la neutralidad (<strong>6,00</strong>), aportando poder tampón y catálisis ácido-base."
+        }
+      },
+      "structure": {
+        "text": {
+          "pt-BR": "Com fórmula <strong>C<sub>6</sub>H<sub>9</sub>N<sub>3</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 155; 155,15 g/mol) e <strong>anel aromático imidazol</strong>, é essencial na dieta, atua na catálise enzimática e na ligação do heme em globinas, e origina o vasodilatador <strong>histamina</strong> por descarboxilação dependente de PLP.",
+          "en-US": "With formula <strong>C<sub>6</sub>H<sub>9</sub>N<sub>3</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 155; 155.15 g/mol) and an <strong>aromatic imidazole ring</strong>, it is dietarily essential, acts in enzyme catalysis and globin heme binding, and yields the vasodilator <strong>histamine</strong> via PLP-dependent decarboxylation.",
+          "es-ES": "Con fórmula <strong>C<sub>6</sub>H<sub>9</sub>N<sub>3</sub>O<sub>2</sub></strong> (M<sub>r</sub> ≈ 155; 155,15 g/mol) y un <strong>anillo aromático imidazol</strong>, es esencial, participa en catálisis enzimática y unión al hemo en globinas, y origina <strong>histamina</strong> por descarboxilación."
+        }
+      }
+    },
+    "metabolicFate": {
+      "pt-BR": "Glicogênico (degradado a α-cetoglutarato via glutamato)",
+      "en-US": "Glucogenic (degraded to α-ketoglutarate via glutamate)",
+      "es-ES": "Glucogénico (degradado a α-cetoglutarato vía glutamato)"
+    },
+    "biosyntheticFamily": {
+      "pt-BR": "Família da ribose 5-fosfato (via PRPP em bactérias/plantas)",
+      "en-US": "Ribose 5-phosphate family (via PRPP in bacteria/plants)",
+      "es-ES": "Familia de la ribosa 5-fosfato (vía PRPP en bacterias/plantas)"
+    }
+  }
+]

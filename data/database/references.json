@@ -1,0 +1,94 @@
+{
+  "scientific": [
+    {
+      "id": "lehninger",
+      "short": {
+        "pt-BR": "Nelson, Cox & Hoskins (Lehninger, 8ª ed., 2022)",
+        "en-US": "Nelson, Cox & Hoskins (Lehninger, 8th ed., 2021)",
+        "es-ES": "Nelson, Cox & Hoskins (Lehninger, 8ª ed., 2022)"
+      },
+      "citation": {
+        "pt-BR": "NELSON, D. L.; COX, M. M.; HOSKINS, A. A. Princípios de Bioquímica de Lehninger. 8. ed. Porto Alegre: Artmed, 2022.",
+        "en-US": "NELSON, D. L.; COX, M. M.; HOSKINS, A. A. Lehninger Principles of Biochemistry. 8th ed. New York: W. H. Freeman / Macmillan Learning, 2021.",
+        "es-ES": "NELSON, D. L.; COX, M. M.; HOSKINS, A. A. Principios de Bioquímica de Lehninger. 8.ª ed. Barcelona: Omega, 2022."
+      },
+      "scope": {
+        "pt-BR": "Classificação por grupo R, polaridade, valores de pK₁, pK₂, pKᵣ e pI (Tabela 3-1), convenção de 1 letra de Margaret Dayhoff, essencialidade (Tabela 18-1), destino metabólico, precursores biossintéticos (Tabela 22-1) e código genético (Cap. 27).",
+        "en-US": "R-group classification, polarity, pK₁, pK₂, pKᵣ and pI values (Table 3-1), Margaret Dayhoff's 1-letter code, essentiality (Table 18-1), metabolic fate, biosynthetic families (Table 22-1), and genetic code (Ch. 27).",
+        "es-ES": "Clasificación por grupo R, polaridad, valores de pK₁, pK₂, pKᵣ y pI (Tabla 3-1), convención de 1 letra de Margaret Dayhoff, esencialidad (Tabla 18-1), destino metabólico, familias biosintéticas (Tabla 22-1) y código genético (Cap. 27)."
+      },
+      "url": null
+    },
+    {
+      "id": "brasil_escola",
+      "short": {
+        "pt-BR": "Brasil Escola — UOL (acesso em 2026)",
+        "en-US": "Brasil Escola — UOL (accessed 2026)",
+        "es-ES": "Brasil Escola — UOL (acceso en 2026)"
+      },
+      "citation": {
+        "pt-BR": "BRASIL ESCOLA (UOL). Aminoácidos: o que são, estrutura, classificação e funções. Acesso em: 2026.",
+        "en-US": "BRASIL ESCOLA (UOL). Aminoácidos: overview, structure, classification, and functions. Accessed: 2026.",
+        "es-ES": "BRASIL ESCOLA (UOL). Aminoácidos: estructura, clasificación y funciones. Acceso en: 2026."
+      },
+      "scope": {
+        "pt-BR": "Material didático complementar sobre estrutura geral, classificação e funções dos aminoácidos.",
+        "en-US": "Supplementary educational overview of amino acid structure, classification, and functions.",
+        "es-ES": "Material didáctico complementario sobre estructura general, clasificación y funciones de los aminoácidos."
+      },
+      "url": "https://brasilescola.uol.com.br/biologia/aminoacidos.htm"
+    },
+    {
+      "id": "pubchem",
+      "short": {
+        "pt-BR": "NCBI PubChem (acesso em 2026)",
+        "en-US": "NCBI PubChem (accessed 2026)",
+        "es-ES": "NCBI PubChem (acceso en 2026)"
+      },
+      "citation": {
+        "pt-BR": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Database. Atualização contínua. Acesso em: 2026.",
+        "en-US": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Database. Continuously updated. Accessed: 2026.",
+        "es-ES": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). PubChem Compound Database. Actualización continua. Acceso en: 2026."
+      },
+      "scope": {
+        "pt-BR": "Fórmulas moleculares, massas molares e dados físico-químicos.",
+        "en-US": "Molecular formulas, molar masses, and physicochemical data.",
+        "es-ES": "Fórmulas moleculares, masas molares y datos fisicoquímicos."
+      },
+      "url": "https://pubchem.ncbi.nlm.nih.gov/"
+    },
+    {
+      "id": "ncbi_genetic_code",
+      "short": {
+        "pt-BR": "NCBI Genetic Codes — Table 1 (acesso em 2026)",
+        "en-US": "NCBI Genetic Codes — Table 1 (accessed 2026)",
+        "es-ES": "NCBI Genetic Codes — Table 1 (acceso en 2026)"
+      },
+      "citation": {
+        "pt-BR": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). The Genetic Codes — Standard Code (Table 1). Atualização contínua. Acesso em: 2026.",
+        "en-US": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). The Genetic Codes — Standard Code (Table 1). Continuously updated. Accessed: 2026.",
+        "es-ES": "NATIONAL CENTER FOR BIOTECHNOLOGY INFORMATION (NCBI). The Genetic Codes — Standard Code (Table 1). Actualización continua. Acceso en: 2026."
+      },
+      "scope": {
+        "pt-BR": "Mapeamento oficial dos códons de mRNA no código genético padrão.",
+        "en-US": "Official mRNA codon assignments in the standard genetic code.",
+        "es-ES": "Asignación oficial de codones de ARNm en el código genético estándar."
+      },
+      "url": "https://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi"
+    }
+  ],
+  "media": [
+    {
+      "id": "sigma",
+      "labelKey": "creditsRefStructures",
+      "linkText": "sigmaaldrich.com",
+      "url": "https://www.sigmaaldrich.com/"
+    },
+    {
+      "id": "alamy_gly",
+      "labelKey": "creditsRefGlycine",
+      "linkText": "alamy.com (Glicina)",
+      "url": "https://www.alamy.com/glycine-amino-acid-chemical-molecule-and-essential-chain-structure-vector-molecular-formula-glycine-formula-with-molecule-atoms-chain-structure-of-image614708635.html?imageid=3629830F-46CF-4AAE-9F7F-B17B2FCFC0D3&pn=1&searchId=28781746b24ec981b7024df3752a3f2f&searchtype=9"
+    }
+  ]
+}
