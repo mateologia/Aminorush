@@ -1,10 +1,9 @@
 /**
  * Controlador completo do Banco de Dados:
- * - Grid simultâneo com 20 cards
- * - Filtros multi-seleção por grupo químico + busca textual
- * - Painel lateral recolhível (só abre quando um card é clicado)
- * - Visualização detalhada focada (+ Mais Detalhes)
- * - Modal de Zoom na estrutura química
+ * - Abas principais: Fichas dos Aminoácidos | Banco de Questões
+ * - Grid simultâneo com 20 cards + filtros multi-seleção + busca textual
+ * - Painel lateral recolhível, Visualização Detalhada (+ Mais Detalhes) e Zoom
+ * - Delegação para o questionBankController quando a aba Banco de Questões está ativa
  */
 
 import { achievementSystem } from '../core/achievementSystem.js';
@@ -19,11 +18,14 @@ import {
     renderSidePanel,
     renderZoomModal,
 } from './databaseView.js';
+import { questionBankController } from './questionBankController.js';
+import { renderMainDatabaseTabs } from './questionBankView.js';
 
 const ALL_GROUPS = ['nonpolar', 'polar', 'aromatic', 'acidic', 'basic'];
 
 class DatabaseController {
     constructor() {
+        this.activeTab = 'cards';
         this.activeGroups = new Set();
         this.searchQuery = '';
         this.selectedId = null;
@@ -32,10 +34,11 @@ class DatabaseController {
     }
 
     /**
-     * Abre o Banco de Dados na visão inicial limpa (grid completo sem painel lateral aberto).
+     * Abre o Banco de Dados na aba de Fichas (grid limpo sem painel lateral aberto).
      */
     open() {
         achievementSystem.unlock('bookworm');
+        this.activeTab = 'cards';
         this.activeGroups.clear();
         this.searchQuery = '';
         this.selectedId = null;
@@ -46,6 +49,26 @@ class DatabaseController {
         if (searchInput) searchInput.value = '';
 
         this.render();
+    }
+
+    /**
+     * Alterna entre a aba de Fichas ('cards') e a aba de Banco de Questões ('questions').
+     * @param {'cards' | 'questions'} tab
+     */
+    switchTab(tab) {
+        if (tab !== 'cards' && tab !== 'questions') return;
+        this.activeTab = tab;
+        if (tab === 'questions') {
+            this.isFullDetailOpen = false;
+            this.isZoomOpen = false;
+            renderZoomModal(null, false);
+            questionBankController.open();
+        }
+        this.render();
+    }
+
+    getActiveTab() {
+        return this.activeTab;
     }
 
     /**
@@ -121,7 +144,6 @@ class DatabaseController {
                 this.activeGroups.add(groupKey);
             }
 
-            // Se todos os 5 grupos forem marcados, equivale a "Todos"
             if (this.activeGroups.size === ALL_GROUPS.length) {
                 this.activeGroups.clear();
             }
@@ -152,10 +174,13 @@ class DatabaseController {
         this.render();
     }
 
-    /**
-     * Navega para o próximo aminoácido dentro da lista filtrada atual.
-     */
     next() {
+        if (this.activeTab === 'questions') {
+            if (questionBankController.activeSubtab === 'practice') {
+                questionBankController.nextQuestion();
+            }
+            return;
+        }
         const items = this.getFilteredItems();
         if (!items.length) return;
         const currentIdx = items.findIndex((aa) => aa.id === this.selectedId);
@@ -164,10 +189,13 @@ class DatabaseController {
         this.render();
     }
 
-    /**
-     * Navega para o aminoácido anterior dentro da lista filtrada atual.
-     */
     prev() {
+        if (this.activeTab === 'questions') {
+            if (questionBankController.activeSubtab === 'practice') {
+                questionBankController.prevQuestion();
+            }
+            return;
+        }
         const items = this.getFilteredItems();
         if (!items.length) return;
         const currentIdx = items.findIndex((aa) => aa.id === this.selectedId);
@@ -179,10 +207,8 @@ class DatabaseController {
         this.render();
     }
 
-    /**
-     * Trata tecla Escape em cascata: fecha Zoom -> sai do + Detalhes -> fecha Painel Lateral.
-     */
     handleEscape() {
+        if (this.activeTab === 'questions') return;
         if (this.isZoomOpen) {
             this.closeZoom();
         } else if (this.isFullDetailOpen) {
@@ -192,17 +218,24 @@ class DatabaseController {
         }
     }
 
-    /**
-     * Alias mantido para compatibilidade com main.js ao trocar idioma.
-     */
     renderCurrent() {
         this.render();
     }
 
     render() {
+        renderMainDatabaseTabs(this.activeTab);
+
+        if (this.activeTab === 'questions') {
+            if (state.screen === 'studyScreen') {
+                screenManager.setLayoutMode('wide');
+            }
+            renderFullDetailView(null, false);
+            questionBankController.render();
+            return;
+        }
+
         const items = this.getFilteredItems();
 
-        // Se o aminoácido selecionado não está mais nos filtros atuais, fecha o painel
         if (this.selectedId && !items.some((aa) => aa.id === this.selectedId)) {
             this.selectedId = null;
             this.isFullDetailOpen = false;
