@@ -17,6 +17,7 @@
     <link rel="stylesheet" href="./css/game.css">
     <link rel="stylesheet" href="./css/codon-blitz.css">
     <link rel="stylesheet" href="./css/database.css">
+    <link rel="stylesheet" href="./css/question-bank.css">
     <link rel="stylesheet" href="./css/responsive.css">
 </head>
 <body>
@@ -227,11 +228,23 @@
                         </button>
                     </div>
                     <div class="db-topbar-center">
-                        <h2 class="db-title" data-i18n="dbTitle">BANCO DE DADOS DE AMINOÁCIDOS</h2>
+                        <h2 class="db-title" id="dbMainTitle" data-i18n="dbTitle">BANCO DE DADOS DE AMINOÁCIDOS</h2>
                     </div>
                     <div class="db-topbar-spacer" aria-hidden="true"></div>
                 </div>
 
+                <!-- Abas Principais do Banco de Dados -->
+                <div class="db-main-tabs" role="tablist" aria-label="Seções do Banco de Dados">
+                    <button type="button" class="db-main-tab active" role="tab" aria-selected="true" data-action="db-switch-tab" data-tab="cards">
+                        <span data-i18n="dbTabCards">🧬 Fichas dos Aminoácidos</span>
+                    </button>
+                    <button type="button" class="db-main-tab" role="tab" aria-selected="false" data-action="db-switch-tab" data-tab="questions">
+                        <span data-i18n="dbTabQuestions">📝 Banco de Questões</span>
+                    </button>
+                </div>
+
+                <!-- ABA 1: Fichas dos Aminoácidos -->
+                <div id="dbCardsTab">
                 <!-- Barra de Pesquisa e Filtros Multi-seleção -->
                 <div class="db-toolbar">
                     <div class="db-search-box">
@@ -314,6 +327,101 @@
                             <span data-i18n="dbCloseDetails">✖ Fechar Detalhes</span>
                         </button>
                     </aside>
+                </div>
+                </div>
+
+                <!-- ABA 2: Banco de Questões (Subabas: Caderno Dissertativo | Prática Interativa) -->
+                <div id="dbQuestionsTab" hidden>
+                    <div class="qb-subtabs" role="tablist" aria-label="Modos do Banco de Questões">
+                        <button type="button" class="qb-subtab active" role="tab" aria-selected="true" data-action="qb-switch-subtab" data-subtab="essay">
+                            <span data-i18n="qbSubtabEssay">📄 Caderno Dissertativo</span>
+                        </button>
+                        <button type="button" class="qb-subtab" role="tab" aria-selected="false" data-action="qb-switch-subtab" data-subtab="practice">
+                            <span data-i18n="qbSubtabPractice">🎮 Prática Interativa (Múltipla Escolha)</span>
+                        </button>
+                    </div>
+
+                    <div class="qb-filter-bar">
+                        <div class="qb-block-filters" id="qbBlockFilters" role="group" aria-label="Filtros por bloco temático"></div>
+                        <div class="db-counter" id="qbBlockCounter">Mostrando: 40 / 40</div>
+                    </div>
+
+                    <!-- SUBABA 1: Caderno Dissertativo (PDF sem gabarito) -->
+                    <div id="qbEssayPanel" class="qb-card">
+                        <div class="qb-essay-header">
+                            <div>
+                                <h3 class="qb-essay-title" data-i18n="qbEssayTitle">📄 Caderno de Questões Dissertativas</h3>
+                                <p class="qb-essay-desc" data-i18n="qbEssayDesc">Baixe o caderno de questões abertas para responder à mão ou no tablet e estudar com calma (sem gabarito). Depois, valide suas respostas na Prática Interativa!</p>
+                            </div>
+                            <button type="button" class="btn btn-success btn-qb-pdf" data-action="qb-export-pdf">
+                                <span data-i18n="qbBtnSavePdf">📥 Salvar Caderno em PDF</span>
+                            </button>
+                        </div>
+
+                        <div class="qb-essay-list" id="qbEssayList"></div>
+                    </div>
+
+                    <!-- SUBABA 2: Prática Interativa (Múltipla Escolha sem cronômetro) -->
+                    <div id="qbPracticePanel" class="qb-card" hidden>
+                        <div class="qb-practice-top">
+                            <div class="qb-practice-meta">
+                                <span class="qb-practice-counter" id="qbPracticeCounter">Q01 · 1 / 40</span>
+                                <span class="qb-practice-block-badge" id="qbPracticeBlockBadge"></span>
+                            </div>
+
+                            <div class="qb-practice-stats">
+                                <span class="qb-stat-chip is-ok">✅ <span id="qbPracticeCorrect">0</span></span>
+                                <span class="qb-stat-chip is-err">❌ <span id="qbPracticeWrong">0</span></span>
+                                <span class="qb-stat-chip">📊 <span id="qbPracticeProgress">0 / 40</span></span>
+                            </div>
+
+                            <div class="qb-practice-controls">
+                                <button type="button" class="qb-mini-btn" id="qbShuffleBtn" data-action="qb-toggle-shuffle" aria-pressed="false">
+                                    <span data-i18n="qbPracticeShuffle">🔀 Embaralhar Ordem</span>
+                                </button>
+                                <button type="button" class="qb-mini-btn" data-action="qb-restart">
+                                    <span data-i18n="qbPracticeRestart">🔄 Reiniciar</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="qb-nav-strip" id="qbNavStrip" aria-label="Navegação rápida das questões"></div>
+
+                        <div class="qb-practice-summary" id="qbPracticeSummary" hidden>
+                            <div class="qb-summary-text">
+                                <span data-i18n="qbSummaryTitle">🏁 Prática concluída! Desempenho:</span>
+                                <strong id="qbSummaryScore">0 / 40 (0%)</strong>
+                            </div>
+                            <div class="qb-summary-actions">
+                                <button type="button" class="qb-mini-btn" id="qbReviewWrongBtn" data-action="qb-review-wrong">
+                                    <span data-i18n="qbReviewWrong">📝 Refazer Erros</span>
+                                </button>
+                                <button type="button" class="qb-mini-btn" data-action="qb-restart">
+                                    <span data-i18n="qbPracticeRestart">🔄 Reiniciar</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="qb-practice-prompt" id="qbPracticePrompt"></div>
+                        <div class="qb-options-grid" id="qbPracticeOptions"></div>
+
+                        <div class="justification-panel qb-justification-panel" id="qbPracticeJustification" hidden aria-live="polite">
+                            <div class="justification-header">
+                                <span class="justification-status" id="qbPracticeJustStatus"></span>
+                                <span class="justification-aa-pill" id="qbPracticeJustCode"></span>
+                            </div>
+                            <p class="justification-text" id="qbPracticeJustText"></p>
+                        </div>
+
+                        <div class="qb-practice-footer">
+                            <button type="button" class="btn btn-secondary btn-small" id="qbPrevBtn" data-action="qb-prev">
+                                <span data-i18n="qbPracticePrev">◀ Anterior</span>
+                            </button>
+                            <button type="button" class="btn btn-primary btn-small" id="qbNextBtn" data-action="qb-next">
+                                <span data-i18n="qbPracticeNext">Próxima Questão ▶</span>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -541,6 +649,9 @@
     <div class="toast-container" id="toastContainer" aria-live="polite"></div>
     <canvas id="confettiCanvas" aria-hidden="true"></canvas>
     <div class="feedback-overlay" id="feedbackOverlay" aria-live="assertive"></div>
+
+    <!-- Folha limpa de impressão / PDF do Caderno Dissertativo (oculta na tela) -->
+    <div id="qbPrintSheet" class="qb-print-sheet" aria-hidden="true"></div>
 
     <!-- Ponto de Entrada ES Module (Bloco 4) -->
     <script type="module" src="./javascript/main.js"></script>
