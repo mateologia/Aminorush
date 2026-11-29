@@ -10,4 +10,4 @@ Jogo educacional interativo desenvolvido na disciplina **Atividade Integradora I
 * **Modo Completo:** todos os temas balanceados cobrindo os 20 aminoácidos.
 * **Justificativas com pausa:** feedback detalhado ao acertar, errar ou esgotar o tempo, com botão **Continuar** (`Enter`/`Espaço`) e revisão de erros ao final.
 * **Codon Blitz (Arcade):** 7 níveis de síntese peptídica com power-ups (*Radar* e *Congelar*) e 3 vidas.
-* **Banco de Dados Interativo:** grid com os 20 cards, busca inteligente (nome, sigla de 1/3 letras, códon ou fórmula), filtros multi-seleção por grupo químico com paleta padronizada, painel lateral recolhível, visualização detalhada (`+ Mais Detalhes`) e zoom da estrutura.
+* **Banco de Dados Interativo:** grid com os 20 cards, busca inteligente (nome, sigla de 1/3 letras, códon ou fórmula), filtros multi-seleção por grupo químico com paleta padronizada, painel lateral recolhível, visualização detalhada (`+ Mais Detalhes`) e zoom da estrutura. Banco de questões baseados no livro de bioquímica do Lehninger, podendo fazer o download do caderno em PDF e também uma prática interativa destas questões em formato de múltipla escolha.
