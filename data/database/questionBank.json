@@ -1,0 +1,2271 @@
+{
+  "blocks": [
+    {
+      "id": "structure_general",
+      "short": {
+        "pt-BR": "Bloco 1 · Estrutura & Siglas",
+        "en-US": "Block 1 · Structure & Symbols",
+        "es-ES": "Bloque 1 · Estructura y Siglas"
+      },
+      "title": {
+        "pt-BR": "Bloco 1 — Estrutura Geral, Estereoquímica e Nomenclatura (Seção 3.1 e Tabela 3-1)",
+        "en-US": "Block 1 — General Structure, Stereochemistry & Nomenclature (Section 3.1 & Table 3-1)",
+        "es-ES": "Bloque 1 — Estructura General, Estereoquímica y Nomenclatura (Sección 3.1 y Tabla 3-1)"
+      }
+    },
+    {
+      "id": "classification",
+      "short": {
+        "pt-BR": "Bloco 2 · Classificação (20 AA)",
+        "en-US": "Block 2 · Classification (20 AA)",
+        "es-ES": "Bloque 2 · Clasificación (20 AA)"
+      },
+      "title": {
+        "pt-BR": "Bloco 2 — Classificação Química dos 20 Aminoácidos e Casos Especiais (Tabela 3-1)",
+        "en-US": "Block 2 — Chemical Classification of the 20 Amino Acids & Special Cases (Table 3-1)",
+        "es-ES": "Bloque 2 — Clasificación Química de los 20 Aminoácidos y Casos Especiales (Tabla 3-1)"
+      }
+    },
+    {
+      "id": "acid_base",
+      "short": {
+        "pt-BR": "Bloco 3 · Ácido-Base & pI",
+        "en-US": "Block 3 · Acid-Base & pI",
+        "es-ES": "Bloque 3 · Ácido-Base y pI"
+      },
+      "title": {
+        "pt-BR": "Bloco 3 — Propriedades Ácido-Base, Zwitterion, Titulação e Ponto Isoelétrico (Seção 3.1)",
+        "en-US": "Block 3 — Acid-Base Properties, Zwitterion, Titration & Isoelectric Point (Section 3.1)",
+        "es-ES": "Bloque 3 — Propiedades Ácido-Base, Zwitterión, Titulación y Punto Isoeléctrico (Sección 3.1)"
+      }
+    },
+    {
+      "id": "peptide_protein",
+      "short": {
+        "pt-BR": "Bloco 4 · Peptídeos & Proteínas",
+        "en-US": "Block 4 · Peptides & Proteins",
+        "es-ES": "Bloque 4 · Péptidos y Proteínas"
+      },
+      "title": {
+        "pt-BR": "Bloco 4 — Ligação Peptídica e Níveis de Organização Proteica (Seção 3.2 e Capítulo 4)",
+        "en-US": "Block 4 — Peptide Bond & Levels of Protein Structure (Section 3.2 & Chapter 4)",
+        "es-ES": "Bloque 4 — Enlace Peptídico y Niveles de Organización Proteica (Sección 3.2 y Capítulo 4)"
+      }
+    },
+    {
+      "id": "metabolism",
+      "short": {
+        "pt-BR": "Bloco 5 · Metabolismo & Derivados",
+        "en-US": "Block 5 · Metabolism & Derivatives",
+        "es-ES": "Bloque 5 · Metabolismo y Derivados"
+      },
+      "title": {
+        "pt-BR": "Bloco 5 — Metabolismo, Essencialidade e Derivados Biológicos (Capítulos 18, 22 e 27)",
+        "en-US": "Block 5 — Metabolism, Essentiality & Biological Derivatives (Chapters 18, 22 & 27)",
+        "es-ES": "Bloque 5 — Metabolismo, Esencialidad y Derivados Biológicos (Capítulos 18, 22 y 27)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "Q01",
+      "number": 1,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Descreva a estrutura geral de um α-aminoácido padrão, identificando o carbono α, os grupos α-amino e α-carboxila, o átomo de hidrogênio e a cadeia lateral (grupo R). Explique por que a prolina constitui uma exceção estrutural nesse arranjo.",
+        "en-US": "Describe the general structure of a standard α-amino acid, identifying the α-carbon, α-amino and α-carboxyl groups, hydrogen atom, and side chain (R group). Explain why proline is a structural exception.",
+        "es-ES": "Describe la estructura general de un α-aminoácido estándar, identificando el carbono α, los grupos α-amino y α-carboxilo, el átomo de hidrógeno y la cadena lateral (grupo R). Explica por qué la prolina es una excepción estructural."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre a estrutura geral dos 20 α-aminoácidos padrão e a exceção representada pela prolina, assinale a alternativa correta:",
+        "en-US": "Regarding the general structure of the 20 standard α-amino acids and the exception represented by proline, select the correct statement:",
+        "es-ES": "Sobre la estructura general de los 20 α-aminoácidos estándar y la excepción de la prolina, señala la alternativa correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Todos possuem um carbono α ligado a um grupo carboxila, um hidrogênio, um grupo R e um nitrogênio α-amino; na prolina, a cadeia lateral fecha um anel rígido com esse nitrogênio (amina secundária/grupo imino).",
+            "en-US": "All have an α-carbon bonded to a carboxyl group, a hydrogen, an R group, and an α-amino nitrogen; in proline, the side chain closes a rigid ring with that nitrogen (secondary amine/imino group).",
+            "es-ES": "Todos poseen un carbono α unido a un carboxilo, un hidrógeno, un grupo R y un nitrógeno α-amino; en la prolina, la cadena lateral cierra un anillo rígido con ese nitrógeno (amina secundaria/grupo imino)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A prolina é exceção porque seu grupo amino está ligado ao carbono β e não ao carbono α, impedindo que participe de ligações peptídicas.",
+            "en-US": "Proline is an exception because its amino group is attached to the β-carbon rather than the α-carbon, preventing peptide bond formation.",
+            "es-ES": "La prolina es excepción porque su grupo amino está unido al carbono β y no al carbono α, impidiendo la formación de enlaces peptídicos."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A prolina é o único aminoácido sem grupo carboxila livre, substituído por um anel aromático ligado diretamente ao carbono α.",
+            "en-US": "Proline is the only amino acid lacking a free carboxyl group, replaced by an aromatic ring attached directly to the α-carbon.",
+            "es-ES": "La prolina es el único aminoácido sin grupo carboxilo libre, reemplazado por un anillo aromático unido al carbono α."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Todos os 20 aminoácidos possuem grupo α-amino primário (-NH₃⁺) em pH 7,0, inclusive a prolina, que difere apenas por conter enxofre no anel.",
+            "en-US": "All 20 amino acids have a primary α-amino group (-NH₃⁺) at pH 7.0, including proline, which differs only by containing sulfur in its ring.",
+            "es-ES": "Los 20 aminoácidos poseen grupo α-amino primario (-NH₃⁺) a pH 7,0, incluida la prolina, que solo difiere por contener azufre."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Nos α-aminoácidos padrão, o carbono α liga-se a um grupo α-carboxila, um átomo de hidrogênio, uma cadeia lateral (R) e um grupo α-amino. Em 19 deles o α-amino é primário, mas na <strong>prolina</strong> a cadeia alifática se liga covalentemente ao nitrogênio α-amino formando um anel pirrolidínico rígido (grupo imino/amina secundária).",
+        "en-US": "In standard α-amino acids, the α-carbon is bonded to an α-carboxyl group, a hydrogen atom, a side chain (R), and an α-amino group. Nineteen have a primary α-amino group, whereas in <strong>proline</strong> the aliphatic side chain covalently closes a rigid pyrrolidine ring with the α-amino nitrogen (secondary amine/imino group).",
+        "es-ES": "En los α-aminoácidos estándar, el carbono α se une a un α-carboxilo, un hidrógeno, una cadena lateral (R) y un grupo α-amino. En 19 es una amina primaria, pero en la <strong>prolina</strong> la cadena lateral cierra un anillo pirrolidínico rígido con ese nitrógeno (amina secundaria/grupo imino)."
+      }
+    },
+    {
+      "id": "Q02",
+      "number": 2,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Por que a cadeia lateral (grupo R) define a identidade química e biológica de cada aminoácido? Dê dois exemplos concretos de propriedades determinadas pelo grupo R (como polaridade, carga elétrica, volume estérico ou reatividade catalítica).",
+        "en-US": "Why does the side chain (R group) define the chemical and biological identity of each amino acid? Give two concrete examples of properties determined by the R group (such as polarity, electric charge, steric bulk, or catalytic reactivity).",
+        "es-ES": "¿Por qué la cadena lateral (grupo R) define la identidad química y biológica de cada aminoácido? Da dos ejemplos concretos de propiedades determinadas por el grupo R (polaridad, carga eléctrica, volumen estérico o reactividad catalítica)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que a cadeia lateral (grupo R) é o componente determinante na diferenciação funcional dos 20 aminoácidos em proteínas?",
+        "en-US": "Why is the side chain (R group) the determining component in the functional differentiation of the 20 amino acids in proteins?",
+        "es-ES": "¿Por qué la cadena lateral (grupo R) es el componente determinante en la diferenciación funcional de los 20 aminoácidos en proteínas?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Porque os grupos α-amino e α-carboxila são compartilhados por todos (e comprometidos na ligação peptídica), cabendo ao grupo R definir tamanho, polaridade, carga em pH 7,0 e reatividade química.",
+            "en-US": "Because the α-amino and α-carboxyl groups are shared by all (and tied up in peptide bonds), leaving the R group to determine size, polarity, charge at pH 7.0, and chemical reactivity.",
+            "es-ES": "Porque los grupos α-amino y α-carboxilo son comunes a todos (y se emplean en el enlace peptídico), dejando al grupo R definir tamaño, polaridad, carga a pH 7,0 y reactividad química."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque o grupo R é o único componente que participa diretamente da formação covalente das ligações peptídicas da cadeia principal.",
+            "en-US": "Because the R group is the only component that directly forms the covalent peptide bonds of the polypeptide backbone.",
+            "es-ES": "Porque el grupo R es el único componente que forma directamente los enlaces peptídicos covalentes del esqueleto polipeptídico."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque todos os grupos R possuem carga elétrica líquida diferente de zero em pH fisiológico, impedindo que proteínas se dobrem em meio aquoso.",
+            "en-US": "Because all R groups carry a nonzero net electric charge at physiological pH, preventing proteins from folding in water.",
+            "es-ES": "Porque todos los grupos R tienen carga eléctrica neta distinta de cero a pH fisiológico, impidiendo el plegamiento en agua."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque o grupo R determina exclusivamente a massa molar da proteína, sem influenciar sua solubilidade ou capacidade catalítica.",
+            "en-US": "Because the R group determines only protein molar mass without affecting solubility or catalytic activity.",
+            "es-ES": "Porque el grupo R determina únicamente la masa molar de la proteína, sin influir en su solubilidad ni en su actividad catalítica."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Enquanto o esqueleto α-amino/α-carboxila é comum e forma as ligações peptídicas, os <strong>grupos R</strong> variam amplamente em estrutura, tamanho, polaridade, carga elétrica e reatividade — determinando solubilidade em água, enovelamento hidrofóbico, interações iônicas e mecanismos catalíticos em enzimas.",
+        "en-US": "While the α-amino/α-carboxyl backbone is shared and forms peptide bonds, <strong>R groups</strong> vary widely in structure, size, polarity, electric charge, and reactivity — dictating water solubility, hydrophobic folding, ionic interactions, and enzymatic catalysis.",
+        "es-ES": "Mientras el esqueleto α-amino/α-carboxilo es común y forma los enlaces peptídicos, los <strong>grupos R</strong> varían en estructura, tamaño, polaridad, carga y reactividad, definiendo solubilidad, plegamiento hidrofóbico, puentes salinos y catálisis enzimática."
+      }
+    },
+    {
+      "id": "Q03",
+      "number": 3,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Explique o que é um carbono quiral (centro assimétrico) nos aminoácidos, por que a glicina é o único aminoácido padrão aquiral e quais são os dois únicos aminoácidos que possuem dois centros quirais (carbonos α e β).",
+        "en-US": "Explain what a chiral carbon (asymmetric center) is in amino acids, why glycine is the only achiral standard amino acid, and which two amino acids possess two chiral centers (α and β carbons).",
+        "es-ES": "Explica qué es un carbono quiral (centro asimétrico) en los aminoácidos, por qué la glicina es el único aminoácido estándar aquiral y cuáles son los dos únicos aminoácidos con dos centros quirales (carbonos α y β)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Em relação à quiralidade (centros assimétricos) dos 20 aminoácidos padrão, qual afirmação está correta?",
+        "en-US": "Regarding chirality (asymmetric centers) among the 20 standard amino acids, which statement is correct?",
+        "es-ES": "Respecto a la quiralidad (centros asimétricos) de los 20 aminoácidos estándar, ¿qué afirmación es correcta?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A glicina é o único aquiral (seu carbono α liga-se a dois hidrogênios), enquanto isoleucina e treonina são os únicos com dois centros quirais (carbonos α e β).",
+            "en-US": "Glycine is the only achiral amino acid (its α-carbon bonds two hydrogens), whereas isoleucine and threonine are the only ones with two chiral centers (α and β carbons).",
+            "es-ES": "La glicina es el único aquiral (su carbono α se une a dos hidrógenos), mientras que isoleucina y treonina son los únicos con dos centros quirales (carbonos α y β)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A alanina é o único aminoácido aquiral, enquanto valina e leucina possuem dois centros quirais devido às suas cadeias ramificadas.",
+            "en-US": "Alanine is the only achiral amino acid, whereas valine and leucine have two chiral centers due to their branched chains.",
+            "es-ES": "La alanina es el único aminoácido aquiral, mientras que valina y leucina poseen dos centros quirales por sus cadenas ramificadas."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A glicina e a prolina são ambas aquirais, e todos os demais 18 aminoácidos possuem exatamente um centro quiral.",
+            "en-US": "Glycine and proline are both achiral, and all other 18 amino acids possess exactly one chiral center.",
+            "es-ES": "La glicina y la prolina son ambas aquirales, y los otros 18 aminoácidos poseen exactamente un centro quiral."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Nenhum aminoácido padrão possui mais de um carbono quiral, pois a assimetria ocorre exclusivamente no carbono α.",
+            "en-US": "No standard amino acid has more than one chiral carbon, because asymmetry occurs exclusively at the α-carbon.",
+            "es-ES": "Ningún aminoácido estándar tiene más de un carbono quiral, pues la asimetría ocurre exclusivamente en el carbono α."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Um carbono quiral liga-se a quatro substituintes diferentes. Na <strong>glicina</strong>, o grupo R é um segundo átomo de hidrogênio (-H), tornando-a a única <strong>aquiral</strong> (sem atividade óptica). Já a <strong>isoleucina</strong> (grupo <em>sec</em>-butil) e a <strong>treonina</strong> (grupo 1-hidroxietil) possuem um segundo carbono assimétrico na posição β.",
+        "en-US": "A chiral carbon binds four different substituents. In <strong>glycine</strong>, the R group is a second hydrogen (-H), making it the only <strong>achiral</strong> standard amino acid. <strong>Isoleucine</strong> (<em>sec</em>-butyl) and <strong>threonine</strong> (1-hydroxyethyl) each have a second asymmetric center at the β-carbon.",
+        "es-ES": "Un carbono quiral une cuatro sustituyentes distintos. En la <strong>glicina</strong>, el grupo R es un segundo hidrógeno (-H), haciéndola el único aminoácido estándar <strong>aquiral</strong>. En cambio, <strong>isoleucina</strong> y <strong>treonina</strong> poseen un segundo centro quiral en el carbono β."
+      }
+    },
+    {
+      "id": "Q04",
+      "number": 4,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Diferencie as configurações estereoquímicas L e D dos aminoácidos segundo a convenção de Fischer (baseada no gliceraldeído) e explique qual série estereoisomérica predomina nas proteínas ribossomais e por quê.",
+        "en-US": "Differentiate the L and D stereochemical configurations of amino acids according to Fischer's convention (based on glyceraldehyde) and explain which stereoisomeric series predominates in ribosomal proteins and why.",
+        "es-ES": "Diferencia las configuraciones estereoquímicas L y D de los aminoácidos según la convención de Fischer (basada en el gliceraldehído) y explica qué serie estereoisomérica predomina en las proteínas ribosomales y por qué."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre a estereoquímica (série L e série D) dos aminoácidos presentes em proteínas, assinale a alternativa correta:",
+        "en-US": "Regarding the stereochemistry (L and D series) of amino acids in proteins, choose the correct option:",
+        "es-ES": "Sobre la estereoquímica (serie L y serie D) de los aminoácidos en las proteínas, elige la opción correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Praticamente todos os resíduos em proteínas são estereoisômeros L (configuração relacionada ao L-gliceraldeído), pois sítios ativos enzimáticos são estereoespecíficos e estruturas secundárias regulares exigem uniformidade estereoquímica.",
+            "en-US": "Virtually all amino acid residues in proteins are L stereoisomers (related to L-glyceraldehyde), because enzyme active sites are stereospecific and regular secondary structures require stereochemical uniformity.",
+            "es-ES": "Casi todos los residuos en proteínas son estereoisómeros L (relacionados con el L-gliceraldehído), pues los sitios activos enzimáticos son estereoespecíficos y las estructuras secundarias regulares exigen uniformidad estereoquímica."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Os símbolos L e D indicam exclusivamente se o aminoácido desvia a luz polarizada para a esquerda (levogiro) ou para a direita (dextrogiro), e proteínas humanas contêm proporção 50/50 de L e D.",
+            "en-US": "The symbols L and D exclusively denote whether an amino acid rotates polarized light left or right, and human proteins contain a 50/50 mixture of L and D.",
+            "es-ES": "Los símbolos L y D indican únicamente si desvían la luz polarizada a izquierda o derecha, y las proteínas humanas contienen 50% L y 50% D."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "As proteínas ribossomais utilizam exclusivamente D-aminoácidos (como a D-glicose), enquanto L-aminoácidos existem apenas em paredes celulares bacterianas.",
+            "en-US": "Ribosomal proteins use exclusively D-amino acids (like D-glucose), whereas L-amino acids occur only in bacterial cell walls.",
+            "es-ES": "Las proteínas ribosomales utilizan exclusivamente D-aminoácidos (como la D-glucosa), mientras los L-aminoácidos solo existen en paredes bacterianas."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A síntese química em laboratório produz apenas L-aminoácidos, enquanto células vivas sintetizam sempre misturas racêmicas de L e D.",
+            "en-US": "Chemical synthesis in the laboratory yields only L-amino acids, whereas living cells always produce racemic mixtures of L and D.",
+            "es-ES": "La síntesis química en laboratorio produce solo L-aminoácidos, mientras las células vivas sintetizan mezclas racémicas de L y D."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Pela convenção de Emil Fischer, L e D referem-se à <strong>configuração absoluta</strong> relacionada ao L- e D-gliceraldeído (e não ao sentido de rotação óptica). Nas proteínas, quase 100% dos resíduos são <strong>L-aminoácidos</strong>: enzimas biossintéticas são estereoespecíficas e a formação de α-hélices e folhas β estáveis requer uma única série estereoquímica. (Os raros D-aminoácidos surgem em peptidoglicanos bacterianos ou por modificação pós-sintética.)",
+        "en-US": "Under Emil Fischer's convention, L and D specify <strong>absolute configuration</strong> relative to L- and D-glyceraldehyde (not the direction of optical rotation). Virtually all residues in proteins are <strong>L-amino acids</strong> because biosynthetic enzymes are stereospecific and stable secondary structures require a single stereochemical series.",
+        "es-ES": "Según la convención de Fischer, L y D indican la <strong>configuración absoluta</strong> respecto al L- y D-gliceraldehído (no la rotación óptica). En proteínas predominan casi exclusivamente los <strong>L-aminoácidos</strong> por la estereoespecificidad enzimática y la necesidad de uniformidad en hélices α y láminas β."
+      }
+    },
+    {
+      "id": "Q05",
+      "number": 5,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Explique a lógica do sistema de abreviaturas de três letras e de símbolos de uma letra (proposto por Margaret Dayhoff) adotado internacionalmente, justificando por que aminoácidos como triptofano (W), lisina (K), arginina (R), aspartato (D) e glutamina (Q) não usam a primeira letra de seus nomes.",
+        "en-US": "Explain the logic behind the three-letter abbreviations and one-letter symbols (devised by Margaret Dayhoff), justifying why tryptophan (W), lysine (K), arginine (R), aspartate (D), and glutamine (Q) do not use the first letter of their names.",
+        "es-ES": "Explica la lógica del sistema de abreviaturas de tres letras y símbolos de una letra (propuesto por Margaret Dayhoff), justificando por qué triptófano (W), lisina (K), arginina (R), aspartato (D) y glutamina (Q) no usan su primera letra."
+      },
+      "mcPrompt": {
+        "pt-BR": "No sistema de códigos de uma letra criado por Margaret Dayhoff, qual alternativa associa corretamente o aminoácido, seu símbolo e a justificativa da escolha?",
+        "en-US": "In Margaret Dayhoff's one-letter symbol system, which option correctly pairs the amino acid, its symbol, and the rationale for the choice?",
+        "es-ES": "En el sistema de símbolos de una letra de Margaret Dayhoff, ¿qué opción asocia correctamente aminoácido, símbolo y justificación?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Triptofano (W) e Arginina (R) seguem associações fonéticas (tWiptophan / aRginine), Lisina (K) usa a letra vizinha a L (ocupada pela Leucina), e Aspartato (D) e Glutamina (Q) derivam de letras/sons internos (asparDic / Q-tamine).",
+            "en-US": "Tryptophan (W) and Arginine (R) use phonetic cues (tWiptophan / aRginine), Lysine (K) uses the letter adjacent to L (taken by Leucine), and Aspartate (D) and Glutamine (Q) come from internal letters/sounds (asparDic / Q-tamine).",
+            "es-ES": "Triptófano (W) y Arginina (R) siguen claves fonéticas (tWiptophan / aRginine), Lisina (K) usa la letra vecina a L (ocupada por Leucina), y Aspartato (D) y Glutamina (Q) usan sonidos/letras internos (asparDic / Q-tamine)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Todas as letras fora da inicial (W, K, R, D, Q) foram sorteadas aleatoriamente por computadores sem nenhuma relação fonética ou alfabética.",
+            "en-US": "All non-initial letters (W, K, R, D, Q) were randomly assigned by computers with no phonetic or alphabetical rationale.",
+            "es-ES": "Todas las letras distintas de la inicial (W, K, R, D, Q) fueron asignadas al azar sin relación fonética ni alfabética."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Lisina usa K por vir do latim 'Kalium', Triptofano usa W por ser o mais leve dos 20, e Glutamina usa Q por ser o único aminoácido ácido.",
+            "en-US": "Lysine uses K from Latin 'Kalium', Tryptophan uses W for being the lightest of the 20, and Glutamine uses Q for being the only acidic amino acid.",
+            "es-ES": "Lisina usa K por el latín 'Kalium', Triptófano usa W por ser el más ligero y Glutamina usa Q por ser el único ácido."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Alanina, Glicina, Leucina, Prolina e Treonina perderam suas iniciais por serem os aminoácidos menos frequentes em proteínas.",
+            "en-US": "Alanine, Glycine, Leucine, Proline, and Threonine lost their initial letters because they are the rarest amino acids in proteins.",
+            "es-ES": "Alanina, Glicina, Leucina, Prolina y Treonina perdieron sus iniciales por ser los aminoácidos menos frecuentes en proteínas."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Margaret Dayhoff criou o código de 1 letra seguindo 5 regras: 6 iniciais únicas (<strong>CHIMSV</strong>); 5 mais abundantes quando há empate de inicial (<strong>AGLPT</strong>); 4 foneticamente sugestivos (<strong>RFYW</strong>: aRginine, Fenylalanine, tYrosine, tWiptophan); 4 por letras/sons sugeridos pelo nome (<strong>DNEQ</strong>: asparDic, asparagiNe, glutamEke, Q-tamine); e <strong>K</strong> para Lisina por ser a letra disponível mais próxima de L.",
+        "en-US": "Margaret Dayhoff designed the 1-letter code using 5 rules: 6 unique initials (<strong>CHIMSV</strong>); 5 most abundant in proteins when initials collide (<strong>AGLPT</strong>); 4 phonetically suggestive (<strong>RFYW</strong>: aRginine, Fenylalanine, tYrosine, tWiptophan); 4 from letters/sounds in their names (<strong>DNEQ</strong>: asparDic, asparagiNe, glutamEke, Q-tamine); and <strong>K</strong> for Lysine as the closest available letter to L.",
+        "es-ES": "Margaret Dayhoff diseñó el código de 1 letra con 5 reglas: 6 iniciales únicas (<strong>CHIMSV</strong>); 5 más frecuentes en proteínas (<strong>AGLPT</strong>); 4 fonéticos (<strong>RFYW</strong>); 4 de letras/sonidos internos (<strong>DNEQ</strong>); y <strong>K</strong> para Lisina por ser la letra más cercana a L."
+      }
+    },
+    {
+      "id": "Q06",
+      "number": 6,
+      "blockId": "structure_general",
+      "essayPrompt": {
+        "pt-BR": "Diferencie aminoácido livre, resíduo de aminoácido, dipeptídeo, oligopeptídeo, polipeptídeo e proteína, explicando o que ocorre quimicamente com os átomos da molécula quando um aminoácido é incorporado a uma cadeia polipeptídica.",
+        "en-US": "Differentiate free amino acid, amino acid residue, dipeptide, oligopeptide, polypeptide, and protein, explaining what happens chemically to the atoms of an amino acid when it is incorporated into a polypeptide chain.",
+        "es-ES": "Diferencia aminoácido libre, residuo de aminoácido, dipéptido, oligopéptido, polipéptido y proteína, explicando qué ocurre químicamente con los átomos cuando un aminoácido se incorpora a una cadena polipeptídica."
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que cada unidade de aminoácido incorporada a um peptídeo ou proteína é tecnicamente chamada de 'resíduo'?",
+        "en-US": "Why is each amino acid unit incorporated into a peptide or protein technically referred to as a 'residue'?",
+        "es-ES": "¿Por qué cada unidad de aminoácido incorporada a un péptido o proteína se denomina técnicamente 'residuo'?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Porque a formação da ligação peptídica remove os elementos de uma molécula de água (Mᵣ = 18; -OH da carboxila de um e -H do grupo amino do outro), restando a porção remanescente na cadeia.",
+            "en-US": "Because peptide bond formation removes the elements of one water molecule (Mᵣ = 18; -OH from one carboxyl and -H from the next amino group), leaving behind the remaining portion in the chain.",
+            "es-ES": "Porque la formación del enlace peptídico elimina los elementos de una molécula de agua (Mᵣ = 18; -OH del carboxilo y -H del amino vecino), quedando la porción remanente en la cadena."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque o aminoácido perde toda a sua cadeia lateral (grupo R) durante a tradução ribossomal, permanecendo apenas o carbono α.",
+            "en-US": "Because the amino acid loses its entire side chain (R group) during ribosomal translation, leaving only the α-carbon.",
+            "es-ES": "Porque el aminoácido pierde toda su cadena lateral (grupo R) durante la traducción ribosomal, quedando solo el carbono α."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque somente dipeptídeos e oligopeptídeos possuem aminoácidos intactos, enquanto proteínas são feitas de fragmentos degradados na digestão.",
+            "en-US": "Because only dipeptides and oligopeptides contain intact amino acids, whereas proteins consist of degraded digestive fragments.",
+            "es-ES": "Porque solo los dipéptidos y oligopéptidos contienen aminoácidos intactos, mientras las proteínas se componen de fragmentos degradados."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque o termo 'resíduo' aplica-se apenas aos dois aminoácidos das extremidades N-terminal e C-terminal, nunca aos internos.",
+            "en-US": "Because the term 'residue' applies only to the N-terminal and C-terminal amino acids, never to internal ones.",
+            "es-ES": "Porque el término 'residuo' se aplica solo a los extremos N-terminal y C-terminal, nunca a los internos."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na condensação entre dois aminoácidos (dipeptídeo), poucos resíduos (oligopeptídeo) ou muitos resíduos (polipeptídeo/proteína), eliminam-se os elementos da água (H₂O, Mᵣ = 18) em cada ligação peptídica formada — por isso cada unidade remanescente na cadeia chama-se <strong>resíduo de aminoácido</strong>.",
+        "en-US": "When amino acids condense into dipeptides, oligopeptides, or polypeptides/proteins, the elements of water (H₂O, Mᵣ = 18) are removed at each peptide bond — hence each remaining unit in the chain is called an <strong>amino acid residue</strong>.",
+        "es-ES": "Al condensarse aminoácidos en dipéptidos, oligopéptidos o polipéptidos/proteínas, se eliminan los elementos del agua (H₂O, Mᵣ = 18) en cada enlace peptídico; por eso cada unidad remanente se llama <strong>residuo de aminoácido</strong>."
+      }
+    },
+    {
+      "id": "Q07",
+      "number": 7,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Liste os sete aminoácidos com grupos R apolares alifáticos (glicina, alanina, prolina, valina, leucina, isoleucina e metionina) e compare o impacto estrutural de glicina, alanina e prolina na estabilidade de α-hélices e voltas β.",
+        "en-US": "List the seven amino acids with nonpolar aliphatic R groups (glycine, alanine, proline, valine, leucine, isoleucine, and methionine) and compare the structural impact of glycine, alanine, and proline on α-helix and β-turn stability.",
+        "es-ES": "Enumera los siete aminoácidos con grupos R apolares alifáticos (glicina, alanina, prolina, valina, leucina, isoleucina y metionina) y compara el impacto estructural de glicina, alanina y prolina en hélices α y giros β."
+      },
+      "mcPrompt": {
+        "pt-BR": "Entre os apolares alifáticos, como glicina, alanina e prolina diferem em sua influência sobre α-hélices e voltas β?",
+        "en-US": "Among nonpolar aliphatic residues, how do glycine, alanine, and proline differ in their effects on α-helices and β-turns?",
+        "es-ES": "Entre los apolares alifáticos, ¿cómo difieren glicina, alanina y prolina en su efecto sobre hélices α y giros β?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A alanina tem a maior propensão intrínseca a formar α-hélices; já prolina (anel rígido, sem H amídico e com ~6% de ligações cis) e glicina (flexibilidade excessiva) são raras em α-hélices e frequentes em voltas β.",
+            "en-US": "Alanine has the highest intrinsic propensity to form α-helices; proline (rigid ring, no amide H, ~6% cis peptide bonds) and glycine (excessive flexibility) are rare in α-helices and common in β-turns.",
+            "es-ES": "La alanina tiene la mayor propensión intrínseca a formar hélices α; prolina (anillo rígido, sin H amídico y ~6% enlaces cis) y glicina (flexibilidad excesiva) son raras en hélices α y frecuentes en giros β."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A prolina e a glicina são os maiores estabilizadores de α-hélices contínuas, enquanto a alanina costuma quebrá-las por impedimento estérico.",
+            "en-US": "Proline and glycine are the strongest stabilizers of continuous α-helices, whereas alanine typically breaks them due to steric clash.",
+            "es-ES": "Prolina y glicina son los mayores estabilizadores de hélices α continuas, mientras la alanina suele romperlas por impedimento estérico."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A glicina contribui fortemente para o núcleo hidrofóbico das proteínas, enquanto alanina e prolina são classificadas como polares carregadas.",
+            "en-US": "Glycine contributes strongly to the hydrophobic core of proteins, whereas alanine and proline are classified as charged polar residues.",
+            "es-ES": "La glicina contribuye fuertemente al núcleo hidrofóbico proteico, mientras alanina y prolina son polares cargadas."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Apenas a prolina ocorre em voltas β, enquanto a glicina é totalmente excluída delas por causa do seu grande volume estérico.",
+            "en-US": "Only proline occurs in β-turns, whereas glycine is completely excluded from them due to its large steric bulk.",
+            "es-ES": "Solo la prolina aparece en giros β, mientras la glicina queda excluida por su gran volumen estérico."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Segundo o Lehninger (Cap. 4), a <strong>alanina</strong> exibe a maior propensão intrínseca a formar α-hélices. Em contrapartida, <strong>prolina</strong> (anel pirrolidínico rígido sem rotação N–Cα nem H amídico para pontes de H) e <strong>glicina</strong> (flexibilidade conformacional muito alta) raramente ocorrem em α-hélices, sendo ambas abundantes em <strong>voltas β</strong>.",
+        "en-US": "According to Lehninger (Ch. 4), <strong>alanine</strong> shows the greatest intrinsic propensity to form α-helices. Conversely, <strong>proline</strong> (rigid pyrrolidine ring lacking N–Cα rotation and an amide H for H-bonding) and <strong>glycine</strong> (excessive conformational flexibility) rarely appear in α-helices and are both common in <strong>β-turns</strong>.",
+        "es-ES": "Según Lehninger (Cap. 4), la <strong>alanina</strong> posee la mayor propensión a formar hélices α. En cambio, <strong>prolina</strong> (anillo rígido sin rotación N–Cα ni H amídico) y <strong>glicina</strong> (flexibilidad extrema) son raras en hélices α y frecuentes en <strong>giros β</strong>."
+      }
+    },
+    {
+      "id": "Q08",
+      "number": 8,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Compare os três aminoácidos de cadeia ramificada — BCAAs (valina, leucina e isoleucina) — quanto à estrutura da cadeia lateral, isomeria constitucional (C₆H₁₃NO₂), quiralidade e papel no núcleo hidrofóbico das proteínas.",
+        "en-US": "Compare the three branched-chain amino acids — BCAAs (valine, leucine, and isoleucine) — regarding side-chain structure, constitutional isomerism (C₆H₁₃NO₂), chirality, and role in hydrophobic protein cores.",
+        "es-ES": "Compara los tres aminoácidos de cadena ramificada — BCAA (valina, leucina e isoleucina) — en estructura lateral, isomería constitucional (C₆H₁₃NO₂), quiralidad y papel en el núcleo hidrofóbico proteico."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre os três aminoácidos de cadeia ramificada (Valina, Leucina e Isoleucina), qual comparação está inteiramente correta?",
+        "en-US": "Regarding the three branched-chain amino acids (Valine, Leucine, and Isoleucine), which comparison is completely accurate?",
+        "es-ES": "Sobre los tres aminoácidos de cadena ramificada (Valina, Leucina e Isoleucina), ¿qué comparación es completamente correcta?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Todos são apolares alifáticos essenciais que estabilizam o núcleo hidrofóbico proteico; leucina e isoleucina são isômeros (C₆H₁₃NO₂), mas a isoleucina possui 2 carbonos quirais (ramificação em Cβ) contra 1 na leucina (ramificação em Cγ).",
+            "en-US": "All are essential nonpolar aliphatics stabilizing hydrophobic cores; leucine and isoleucine are isomers (C₆H₁₃NO₂), but isoleucine has 2 chiral carbons (β-branched) versus 1 in leucine (γ-branched).",
+            "es-ES": "Todos son apolares alifáticos esenciales que estabilizan el núcleo hidrofóbico; leucina e isoleucina son isómeros (C₆H₁₃NO₂), pero la isoleucina tiene 2 carbonos quirales (ramificación en Cβ) frente a 1 en leucina (Cγ)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Valina e leucina são isômeros estruturais com fórmula C₅H₁₁NO₂, enquanto a isoleucina é um aminoácido polar aromático.",
+            "en-US": "Valine and leucine are structural isomers with formula C₅H₁₁NO₂, whereas isoleucine is a polar aromatic amino acid.",
+            "es-ES": "Valina y leucina son isómeros estructurales de fórmula C₅H₁₁NO₂, mientras la isoleucina es un aromático polar."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Leucina e isoleucina são idênticas em quiralidade (ambas com 2 carbonos quirais) e diferem apenas por a valina conter enxofre.",
+            "en-US": "Leucine and isoleucine are identical in chirality (both having 2 chiral carbons) and differ only because valine contains sulfur.",
+            "es-ES": "Leucina e isoleucina son idénticas en quiralidad (ambas con 2 carbonos quirales) y difieren solo porque la valina tiene azufre."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Os três BCAAs são não essenciais em humanos e posicionam-se preferencialmente na superfície externa das proteínas solúveis em água.",
+            "en-US": "All three BCAAs are nonessential in humans and sit preferentially on the outer surface of water-soluble proteins.",
+            "es-ES": "Los tres BCAA son no esenciales en humanos y se ubican preferentemente en la superficie externa de proteínas solubles."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "<strong>Valina</strong> (isopropil, C₅H₁₁NO₂), <strong>leucina</strong> (isobutil, C₆H₁₃NO₂) e <strong>isoleucina</strong> (<em>sec</em>-butil, C₆H₁₃NO₂) são essenciais e fortemente hidrofóbicos, agrupando-se no interior proteico pelo efeito hidrofóbico. Leucina e isoleucina compartilham massa molar (131,17 g/mol) e fórmula, mas a ramificação no carbono β torna a isoleucina portadora de <strong>dois centros quirais</strong>.",
+        "en-US": "<strong>Valine</strong> (isopropyl, C₅H₁₁NO₂), <strong>leucine</strong> (isobutyl, C₆H₁₃NO₂), and <strong>isoleucine</strong> (<em>sec</em>-butyl, C₆H₁₃NO₂) are essential, strongly hydrophobic residues that pack into protein interiors. Leucine and isoleucine share the same formula and mass (131.17 g/mol), but β-branching gives isoleucine <strong>two chiral centers</strong>.",
+        "es-ES": "<strong>Valina</strong> (isopropilo), <strong>leucina</strong> (isobutilo, C₆H₁₃NO₂) e <strong>isoleucina</strong> (<em>sec</em>-butilo, C₆H₁₃NO₂) son esenciales y muy hidrofóbicos. Leucina e isoleucina comparten fórmula y masa, pero la ramificación en Cβ otorga a la isoleucina <strong>dos centros quirales</strong>."
+      }
+    },
+    {
+      "id": "Q09",
+      "number": 9,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Compare os dois aminoácidos que contêm enxofre (cisteína e metionina) quanto ao grupo funcional sulfurado, polaridade, papel na iniciação da tradução (códon AUG / SAM) e capacidade de formar pontes dissulfeto (cistina).",
+        "en-US": "Compare the two sulfur-containing amino acids (cysteine and methionine) regarding their sulfur functional group, polarity, role in translation initiation (AUG codon / SAM), and ability to form disulfide bonds (cystine).",
+        "es-ES": "Compara los dos aminoácidos que contienen azufre (cisteína y metionina) en grupo funcional azufrado, polaridad, papel en el inicio de la traducción (codón AUG / SAM) y capacidad para formar puentes disulfuro (cistina)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa diferencia corretamente os dois aminoácidos sulfurados — cisteína e metionina?",
+        "en-US": "Which option accurately distinguishes the two sulfur-containing amino acids — cysteine and methionine?",
+        "es-ES": "¿Qué alternativa diferencia correctamente los dos aminoácidos azufrados — cisteína y metionina?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A cisteína possui grupo tiol (-SH) polar/fracamente ácido que oxida em pares formando pontes dissulfeto (cistina); a metionina tem tioéter (-S-CH₃) apolar, não forma dissulfetos, inicia a tradução (AUG) e gera o cofator SAM.",
+            "en-US": "Cysteine has a polar/weakly acidic thiol (-SH) that oxidizes in pairs into disulfide bonds (cystine); methionine has a nonpolar thioether (-S-CH₃), cannot form disulfides, initiates translation (AUG), and yields SAM.",
+            "es-ES": "La cisteína posee un tiol (-SH) polar/débilmente ácido que se oxida formando puentes disulfuro (cistina); la metionina tiene un tioéter (-S-CH₃) apolar, no forma disulfuros, inicia la traducción (AUG) y origina SAM."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Ambas formam pontes dissulfeto covalentes com a mesma facilidade, diferenciando-se apenas porque a cisteína é codificada pelo códon único de iniciação AUG.",
+            "en-US": "Both form covalent disulfide bonds equally readily, differing only because cysteine is encoded by the unique initiation codon AUG.",
+            "es-ES": "Ambas forman puentes disulfuro covalentes con igual facilidad, diferenciándose solo porque la cisteína está codificada por AUG."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A metionina possui grupo sulfidrila livre (-SH) muito reativo que estabiliza a insulina, enquanto a cisteína é apolar alifática.",
+            "en-US": "Methionine has a highly reactive free sulfhydryl (-SH) group that stabilizes insulin, whereas cysteine is nonpolar aliphatic.",
+            "es-ES": "La metionina tiene un grupo sulfhidrilo (-SH) muy reactivo que estabiliza la insulina, mientras la cisteína es apolar alifática."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Nem cisteína nem metionina participam de reações redox ou transferências de carbono; seu enxofre serve apenas para aumentar a massa molar.",
+            "en-US": "Neither cysteine nor methionine participates in redox or one-carbon transfers; their sulfur merely increases molar mass.",
+            "es-ES": "Ni cisteína ni metionina participan en reacciones redox ni transferencias de metilo; su azufre solo aumenta la masa molar."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na <strong>cisteína</strong> (polar não carregada), o grupo sulfidrila/tiol (-SH, pKᵣ = 8,18) oxida-se reversivelmente com outra cisteína gerando a <strong>cistina</strong> (-S-S-), estabilizando proteínas extracelulares. Na <strong>metionina</strong> (apolar alifática), o enxofre está bloqueado em um <strong>tioéter (-S-CH₃)</strong>, não formando dissulfetos; é codificada apenas por <strong>AUG</strong> e origina a S-adenosilmetionina (SAM).",
+        "en-US": "In <strong>cysteine</strong> (polar uncharged), the sulfhydryl/thiol (-SH, pKᵣ = 8.18) oxidizes reversibly with another cysteine to form <strong>cystine</strong> (-S-S-), stabilizing extracellular proteins. In <strong>methionine</strong> (nonpolar aliphatic), sulfur is locked in a <strong>thioether (-S-CH₃)</strong> unable to form disulfides; it is encoded solely by <strong>AUG</strong> and forms S-adenosylmethionine (SAM).",
+        "es-ES": "En la <strong>cisteína</strong> (polar no cargada), el grupo tiol (-SH, pKᵣ = 8,18) se oxida en pares formando <strong>cistina</strong> (-S-S-). En la <strong>metionina</strong> (apolar alifática), el azufre forma un <strong>tioéter (-S-CH₃)</strong> que no forma disulfuros; está codificada solo por <strong>AUG</strong> y origina SAM."
+      }
+    },
+    {
+      "id": "Q10",
+      "number": 10,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Compare os três aminoácidos aromáticos (fenilalanina, tirosina e triptofano) quanto à estrutura de seus anéis, gradiente de polaridade e absorção de luz ultravioleta em 280 nm (espectrofotometria de proteínas).",
+        "en-US": "Compare the three aromatic amino acids (phenylalanine, tyrosine, and tryptophan) regarding their ring structures, polarity gradient, and UV light absorption at 280 nm (protein spectrophotometry).",
+        "es-ES": "Compara los tres aminoácidos aromáticos (fenilalanina, tirosina y triptófano) en estructura de anillos, gradiente de polaridad y absorción de luz UV a 280 nm (espectrofotometría de proteínas)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Quanto à polaridade e à absorção de luz UV em 280 nm pelos três aminoácidos aromáticos (Phe, Tyr e Trp), qual afirmação reflete os dados do Lehninger?",
+        "en-US": "Regarding polarity and UV light absorption at 280 nm by the three aromatic amino acids (Phe, Tyr, and Trp), which statement matches Lehninger?",
+        "es-ES": "Respecto a la polaridad y la absorción de luz UV a 280 nm por los tres aromáticos (Phe, Tyr y Trp), ¿qué afirmación coincide con Lehninger?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Tirosina (hidroxila fenólica) e triptofano (nitrogênio indólico) são mais polares que a fenilalanina e dominam a absorbância a 280 nm — sendo a do triptofano mais de 4× maior que a da tirosina, enquanto a fenilalanina contribui muito pouco.",
+            "en-US": "Tyrosine (phenolic hydroxyl) and tryptophan (indole nitrogen) are more polar than phenylalanine and dominate 280 nm absorbance — tryptophan's being over 4× greater than tyrosine's, while phenylalanine contributes very little.",
+            "es-ES": "Tirosina (hidroxilo fenólico) y triptófano (nitrógeno indólico) son más polares que fenilalanina y dominan la absorbancia a 280 nm — la del triptófano es >4× mayor que la de tirosina, y fenilalanina aporta muy poco."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A fenilalanina é a mais polar e a principal responsável pela absorbância proteica a 280 nm, enquanto o triptofano praticamente não absorve luz UV.",
+            "en-US": "Phenylalanine is the most polar and the main contributor to protein absorbance at 280 nm, whereas tryptophan barely absorbs UV light.",
+            "es-ES": "La fenilalanina es la más polar y principal responsable de la absorbancia a 280 nm, mientras el triptófano casi no absorbe UV."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Os três aromáticos possuem exatamente a mesma polaridade e absorvem luz UV com a mesma intensidade em 280 nm.",
+            "en-US": "All three aromatic amino acids have identical polarity and absorb UV light with identical intensity at 280 nm.",
+            "es-ES": "Los tres aromáticos tienen idéntica polaridad y absorben luz UV con la misma intensidad a 280 nm."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A tirosina e o triptofano absorvem luz exclusivamente no espectro visível (acima de 500 nm), razão pela qual todas as proteínas em solução são coloridas.",
+            "en-US": "Tyrosine and tryptophan absorb light exclusively in the visible spectrum (above 500 nm), which is why all proteins in solution are colored.",
+            "es-ES": "Tirosina y triptófano absorben exclusivamente en el espectro visible (>500 nm), por lo que todas las proteínas en solución tienen color."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 3.1 (Fig. 3-6), o Lehninger demonstra que <strong>tirosina</strong> (-OH fenólico) e <strong>triptofano</strong> (N do anel indólico) são bem mais polares que a <strong>fenilalanina</strong> (anel benzênico puramente hidrocarbônico). A 280 nm, o <strong>triptofano</strong> absorve mais de 4 vezes mais que a tirosina em concentração equimolar, sendo a base da quantificação espectrofotométrica de proteínas.",
+        "en-US": "In Section 3.1 (Fig. 3-6), Lehninger shows that <strong>tyrosine</strong> (phenolic -OH) and <strong>tryptophan</strong> (indole N) are significantly more polar than <strong>phenylalanine</strong>. At 280 nm, <strong>tryptophan</strong> absorbs over four times as strongly as equimolar tyrosine, underpinning protein spectrophotometric quantification.",
+        "es-ES": "En la Sección 3.1 (Fig. 3-6), Lehninger muestra que <strong>tirosina</strong> (-OH fenólico) y <strong>triptófano</strong> (N indólico) son más polares que <strong>fenilalanina</strong>. A 280 nm, el <strong>triptófano</strong> absorbe más de 4× que la tirosina equimolar."
+      }
+    },
+    {
+      "id": "Q11",
+      "number": 11,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Identifique os aminoácidos polares não carregados hidroxilados (serina e treonina) e sulfurado (cisteína), explicando como seus grupos funcionais estabelecem ligações de hidrogênio com a água e participam de modificações pós-traducionais (como fosforilação) e catálise enzimática.",
+        "en-US": "Identify the polar uncharged hydroxylated (serine and threonine) and sulfur-containing (cysteine) amino acids, explaining how their functional groups hydrogen-bond with water and participate in post-translational modifications (such as phosphorylation) and enzyme catalysis.",
+        "es-ES": "Identifica los aminoácidos polares no cargados hidroxilados (serina y treonina) y azufrado (cisteína), explicando cómo forman puentes de hidrógeno con el agua y participan en modificaciones postraduccionales (como fosforilación) y catálisis enzimática."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa descreve corretamente o papel químico e funcional de serina, treonina e cisteína entre os aminoácidos polares não carregados?",
+        "en-US": "Which option correctly describes the chemical and functional roles of serine, threonine, and cysteine among polar uncharged amino acids?",
+        "es-ES": "¿Qué opción describe correctamente el papel químico y funcional de serina, treonina y cisteína entre los polares no cargados?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Serina e treonina possuem hidroxilas (-OH) que formam ligações de H com a água e sofrem fosforilação regulatória (com Ser atuando como nucleófilo em serina-proteases como a quimotripsina), enquanto a cisteína tem grupo -SH fracamente ácido com papel redox e em pontes dissulfeto.",
+            "en-US": "Serine and threonine have hydroxyls (-OH) that H-bond with water and undergo regulatory phosphorylation (with Ser acting as a nucleophile in serine proteases like chymotrypsin), while cysteine has a weakly acidic -SH with redox and disulfide roles.",
+            "es-ES": "Serina y treonina poseen hidroxilos (-OH) que forman puentes de H y sufren fosforilación reguladora (con Ser como nucleófilo en la quimotripsina), mientras la cisteína posee un -SH débilmente ácido con función redox y en puentes disulfuro."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Serina e treonina são apolares porque seus grupos -OH estão sempre ionizados em carga negativa em pH 7,0, impedindo a fosforilação.",
+            "en-US": "Serine and threonine are nonpolar because their -OH groups are always negatively ionized at pH 7.0, preventing phosphorylation.",
+            "es-ES": "Serina y treonina son apolares porque sus grupos -OH están siempre ionizados negativamente a pH 7,0, impidiendo la fosforilación."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Apenas a cisteína sofre fosforilação por quinases em eucariotos, enquanto serina e treonina atuam exclusivamente formando pontes dissulfeto.",
+            "en-US": "Only cysteine is phosphorylated by eukaryotic kinases, whereas serine and threonine act exclusively by forming disulfide bonds.",
+            "es-ES": "Solo la cisteína se fosforila por quinasas en eucariotas, mientras serina y treonina actúan solo formando puentes disulfuro."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A treonina e a serina não formam ligações de hidrogênio com a água e são menos solúveis do que leucina e valina.",
+            "en-US": "Threonine and serine cannot form hydrogen bonds with water and are less soluble than leucine and valine.",
+            "es-ES": "Treonina y serina no forman puentes de hidrógeno con el agua y son menos solubles que leucina y valina."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "<strong>Serina</strong> e <strong>treonina</strong> devem sua polaridade aos grupos hidroxila (-OH), que estabelecem pontes de H com a água, sofrem <strong>fosforilação reversível</strong> (principal modificação regulatória em proteínas, Fig. 3-8b) e O-glicosilação; a serina também atua na acilação/desacilação da quimotripsina. Já a <strong>cisteína</strong> (-SH) apresenta polaridade modesta, acidez fraca e atividade redox/dissulfeto.",
+        "en-US": "<strong>Serine</strong> and <strong>threonine</strong> owe their polarity to hydroxyl (-OH) groups that H-bond with water, undergo <strong>reversible phosphorylation</strong> (Fig. 3-8b) and O-glycosylation, and drive catalysis (Ser in chymotrypsin). <strong>Cysteine</strong> (-SH) exhibits modest polarity, weak acidity, and redox/disulfide reactivity.",
+        "es-ES": "<strong>Serina</strong> y <strong>treonina</strong> deben su polaridad a los grupos hidroxilo (-OH), que forman puentes de H, sufren <strong>fosforilación reversible</strong> y participan en catálisis (Ser en quimotripsina); la <strong>cisteína</strong> (-SH) aporta acidez débil y reactividad redox/disulfuro."
+      }
+    },
+    {
+      "id": "Q12",
+      "number": 12,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Identifique os dois aminoácidos com grupos amida na cadeia lateral (asparagina e glutamina), relacione-os aos ácidos dicarboxílicos dos quais derivam e explique por que são polares, porém eletricamente neutros (não ionizáveis) em pH fisiológico, destacando o papel da asparagina na N-glicosilação.",
+        "en-US": "Identify the two amino acids with amide side chains (asparagine and glutamine), relate them to the dicarboxylic acids from which they derive, and explain why they are polar yet electrically neutral (non-ionizable) at physiological pH, highlighting asparagine's role in N-glycosylation.",
+        "es-ES": "Identifica los dos aminoácidos con grupos amida en la cadena lateral (asparagina y glutamina), relaciónalos con los ácidos dicarboxílicos de los que derivan y explica por qué son polares pero neutros (no ionizables) a pH fisiológico, destacando la N-glicosilación de la asparagina."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre os aminoácidos amídicos asparagina (Asn) e glutamina (Gln), assinale a afirmação correta:",
+        "en-US": "Regarding the amide amino acids asparagine (Asn) and glutamine (Gln), select the correct statement:",
+        "es-ES": "Sobre los aminoácidos amídicos asparagina (Asn) y glutamina (Gln), selecciona la afirmación correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "São as amidas do aspartato e do glutamato, respectivamente; seus grupos -CONH₂ formam ligações de hidrogênio sem se ionizar em pH 7,0, e a asparagina é o sítio clássico de N-glicosilação em glicoproteínas.",
+            "en-US": "They are the amides of aspartate and glutamate, respectively; their -CONH₂ groups form hydrogen bonds without ionizing at pH 7.0, and asparagine is the classic site of N-linked glycosylation in glycoproteins.",
+            "es-ES": "Son las amidas del aspartato y del glutamato, respectivamente; sus grupos -CONH₂ forman puentes de hidrógeno sin ionizarse a pH 7,0, y la asparagina es el sitio clásico de N-glicosilación."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "São derivados amídicos de lisina e arginina, mantendo carga elétrica +1 permanente em pH fisiológico.",
+            "en-US": "They are amide derivatives of lysine and arginine, maintaining a permanent +1 electric charge at physiological pH.",
+            "es-ES": "Son derivados amídicos de lisina y arginina, manteniendo carga eléctrica +1 permanente a pH fisiológico."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Possuem grupos carboxila livres em suas cadeias laterais, razão pela qual apresentam carga -1 em pH 7,0.",
+            "en-US": "They have free carboxyl groups on their side chains, which is why they carry a -1 charge at pH 7.0.",
+            "es-ES": "Poseen grupos carboxilo libres en sus cadenas laterales, por lo que presentan carga -1 a pH 7,0."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "São aminoácidos apolares insolúveis em água e incapazes de sofrer hidrólise por ácidos ou bases.",
+            "en-US": "They are water-insoluble nonpolar amino acids that cannot be hydrolyzed by acids or bases.",
+            "es-ES": "Son aminoácidos apolares insolubles en agua e incapaces de hidrolizarse por ácidos o bases."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "<strong>Asparagina</strong> (amida do aspartato) e <strong>glutamina</strong> (amida do glutamato) são altamente hidrofílicas porque seus grupos amida (-CONH₂) doam e aceitam ligações de H sem se ionizar em pH fisiológico (sendo facilmente hidrolisáveis a Asp e Glu por ácido ou base). A asparagina é o sítio clássico de <strong>N-glicosilação</strong> no retículo endoplasmático.",
+        "en-US": "<strong>Asparagine</strong> (amide of aspartate) and <strong>glutamine</strong> (amide of glutamate) are hydrophilic because their amide groups (-CONH₂) donate and accept H bonds without ionizing at physiological pH (and hydrolyze readily to Asp and Glu in acid or base). Asparagine is the classic site of <strong>N-linked glycosylation</strong> in the ER.",
+        "es-ES": "<strong>Asparagina</strong> (amida del aspartato) y <strong>glutamina</strong> (amida del glutamato) son hidrofílicas porque sus grupos amida (-CONH₂) forman puentes de H sin ionizarse a pH fisiológico. La asparagina es el sitio clásico de <strong>N-glicosilación</strong> en el RE."
+      }
+    },
+    {
+      "id": "Q13",
+      "number": 13,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Compare os três aminoácidos com grupos R carregados positivamente em pH 7,0 — básicos (lisina, arginina e histidina) — identificando os grupos funcionais de suas cadeias laterais (ε-amino, guanidínio e imidazol) e seus respectivos valores aproximados de pKᵣ.",
+        "en-US": "Compare the three positively charged (basic) amino acids at pH 7.0 (lysine, arginine, and histidine), identifying their side-chain functional groups (ε-amino, guanidinium, and imidazole) and approximate pKᵣ values.",
+        "es-ES": "Compara los tres aminoácidos con grupos R cargados positivamente a pH 7,0 — básicos (lisina, arginina e histidina) — identificando sus grupos funcionales (ε-amino, guanidinio e imidazol) y sus valores aproximados de pKᵣ."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa associa corretamente os três aminoácidos básicos aos grupos funcionais de suas cadeias laterais e respectivos valores de pKᵣ (Tabela 3-1 do Lehninger)?",
+        "en-US": "Which option correctly pairs the three basic amino acids with their side-chain functional groups and pKᵣ values (Lehninger Table 3-1)?",
+        "es-ES": "¿Qué alternativa asocia correctamente los tres aminoácidos básicos con sus grupos funcionales laterales y valores de pKᵣ (Tabla 3-1 de Lehninger)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Lisina: grupo ε-amino (pKᵣ = 10,53); Arginina: grupo guanidínio (pKᵣ = 12,48 — o mais básico); Histidina: anel aromático imidazol (pKᵣ = 6,00).",
+            "en-US": "Lysine: ε-amino group (pKᵣ = 10.53); Arginine: guanidinium group (pKᵣ = 12.48 — most basic); Histidine: aromatic imidazole ring (pKᵣ = 6.00).",
+            "es-ES": "Lisina: grupo ε-amino (pKᵣ = 10,53); Arginina: grupo guanidinio (pKᵣ = 12,48 — el más básico); Histidina: anillo aromático imidazol (pKᵣ = 6,00)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Lisina: grupo guanidínio (pKᵣ = 12,48); Arginina: anel imidazol (pKᵣ = 6,00); Histidina: grupo ε-amino (pKᵣ = 10,53).",
+            "en-US": "Lysine: guanidinium group (pKᵣ = 12.48); Arginine: imidazole ring (pKᵣ = 6.00); Histidine: ε-amino group (pKᵣ = 10.53).",
+            "es-ES": "Lisina: grupo guanidinio (pKᵣ = 12,48); Arginina: anillo imidazol (pKᵣ = 6,00); Histidina: grupo ε-amino (pKᵣ = 10,53)."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Lisina, arginina e histidina possuem todas um segundo grupo carboxila com pKᵣ entre 3,6 e 4,3.",
+            "en-US": "Lysine, arginine, and histidine all share a second carboxyl group with pKᵣ between 3.6 and 4.3.",
+            "es-ES": "Lisina, arginina e histidina comparten un segundo grupo carboxilo con pKᵣ entre 3,6 y 4,3."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Histidina é o mais básico dos 20 aminoácidos (pKᵣ = 12,48), enquanto a arginina tem pKᵣ = 6,00 e atua como tampão fisiológico.",
+            "en-US": "Histidine is the most basic of the 20 amino acids (pKᵣ = 12.48), whereas arginine has pKᵣ = 6.00 and acts as a physiological buffer.",
+            "es-ES": "La histidina es el más básico de los 20 (pKᵣ = 12,48), mientras la arginina tiene pKᵣ = 6,00 y actúa como tampón."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Tabela 3-1 do Lehninger, os três grupos R positivamente carregados são: <strong>lisina</strong> (segundo amino primário na posição ε, pKᵣ = 10,53; pI = 9,74), <strong>arginina</strong> (grupo guanidínio estabilizado por ressonância, pKᵣ = 12,48; pI = 10,76 — o mais básico) e <strong>histidina</strong> (anel aromático imidazol, pKᵣ = 6,00; pI = 7,59).",
+        "en-US": "In Lehninger Table 3-1, the three positively charged R groups are <strong>lysine</strong> (ε-amino group, pKᵣ = 10.53; pI = 9.74), <strong>arginine</strong> (resonance-stabilized guanidinium group, pKᵣ = 12.48; pI = 10.76 — most basic), and <strong>histidine</strong> (aromatic imidazole ring, pKᵣ = 6.00; pI = 7.59).",
+        "es-ES": "En la Tabla 3-1 de Lehninger, los tres grupos R básicos son <strong>lisina</strong> (ε-amino, pKᵣ = 10,53), <strong>arginina</strong> (guanidinio, pKᵣ = 12,48 — el más básico) e <strong>histidina</strong> (anillo imidazol, pKᵣ = 6,00)."
+      }
+    },
+    {
+      "id": "Q14",
+      "number": 14,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Por que a histidina (anel imidazol, pKᵣ = 6,00) é o único aminoácido padrão capaz de atuar como tampão fisiológico eficaz próximo à neutralidade e funcionar como doador/aceptor versátil de prótons em sítios ativos enzimáticos?",
+        "en-US": "Why is histidine (imidazole ring, pKᵣ = 6.00) the only standard amino acid able to act as an effective physiological buffer near neutral pH and serve as a versatile proton donor/acceptor in enzyme active sites?",
+        "es-ES": "¿Por qué la histidina (anillo imidazol, pKᵣ = 6,00) es el único aminoácido estándar capaz de actuar como tampón fisiológico eficaz cerca de pH neutro y como donante/aceptor de protones en sitios activos enzimáticos?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que a histidina é o único entre os 20 aminoácidos padrão capaz de atuar como tampão fisiológico e doador/aceptor versátil de prótons em pH próximo a 7,0?",
+        "en-US": "Why is histidine the only one of the 20 standard amino acids able to act as a physiological buffer and versatile proton donor/acceptor near pH 7.0?",
+        "es-ES": "¿Por qué la histidina es el único de los 20 aminoácidos estándar capaz de actuar como tampón fisiológico y donante/aceptor de protones cerca de pH 7,0?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Porque o pKᵣ de seu anel imidazol (6,00) situa-se próximo ao pH neutro, permitindo que as formas protonada (+1) e neutra (0) coexistam e troquem prótons facilmente em fluidos biológicos e sítios ativos.",
+            "en-US": "Because the pKᵣ of its imidazole ring (6.00) lies close to neutral pH, allowing protonated (+1) and uncharged (0) forms to coexist and readily exchange protons in biological fluids and active sites.",
+            "es-ES": "Porque el pKᵣ de su anillo imidazol (6,00) está cerca del pH neutro, permitiendo la coexistencia de sus formas protonada (+1) y neutra (0) para intercambiar protones fácilmente."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque o pKᵣ da histidina é 12,48, garantindo que ela permaneça sempre com carga +2 independentemente de variações de pH.",
+            "en-US": "Because histidine's pKᵣ is 12.48, ensuring it always keeps a +2 charge regardless of pH changes.",
+            "es-ES": "Porque el pKᵣ de la histidina es 12,48, asegurando que mantenga carga +2 ante cualquier cambio de pH."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque sua cadeia lateral não possui átomos ionizáveis, mantendo o pH constante por interações hidrofóbicas.",
+            "en-US": "Because its side chain lacks ionizable atoms, maintaining constant pH via hydrophobic interactions.",
+            "es-ES": "Porque su cadena lateral carece de átomos ionizables y mantiene el pH mediante interacciones hidrofóbicas."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque a histidina é o único aminoácido que possui um grupo carboxila com pKᵣ = 7,0 na cadeia lateral.",
+            "en-US": "Because histidine is the only amino acid carrying a side-chain carboxyl group with pKᵣ = 7.0.",
+            "es-ES": "Porque la histidina es el único aminoácido con un carboxilo lateral de pKᵣ = 7,0."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "O poder tamponante máximo de um ácido/base fraco ocorre em torno de pH = pKₐ ± 1. Como a <strong>histidina</strong> é o único aminoácido padrão com pKᵣ próximo à neutralidade (<strong>6,00</strong>), seu anel imidazol alterna facilmente entre as formas protonada e não carregada em pH ~7,0, atuando tanto como tampão quanto na catálise ácido-base enzimática.",
+        "en-US": "Buffering capacity peaks within pKₐ ± 1. Since <strong>histidine</strong> is the only standard amino acid whose side chain has a pKᵣ near neutrality (<strong>6.00</strong>), its imidazole ring readily switches between protonated and uncharged states around pH 7.0, driving both physiological buffering and acid-base catalysis.",
+        "es-ES": "La capacidad amortiguadora es máxima cerca de pKₐ ± 1. Al ser la <strong>histidina</strong> el único aminoácido estándar con pKᵣ cercano a la neutralidad (<strong>6,00</strong>), su anillo imidazol alterna entre forma protonada y neutra cerca de pH 7,0."
+      }
+    },
+    {
+      "id": "Q15",
+      "number": 15,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Compare os dois aminoácidos com grupos R carregados negativamente em pH 7,0 — ácidos (aspartato e glutamato) — quanto à estrutura da cadeia lateral (carboxilas β e γ), valores de pKᵣ e pI, e participação em interações eletrostáticas (pontes salinas).",
+        "en-US": "Compare the two negatively charged (acidic) amino acids at pH 7.0 (aspartate and glutamate) regarding side-chain structure (β- and γ-carboxyls), pKᵣ and pI values, and participation in electrostatic interactions (salt bridges).",
+        "es-ES": "Compara los dos aminoácidos con grupos R cargados negativamente a pH 7,0 — ácidos (aspartato y glutamato) — en estructura lateral (carboxilos β y γ), valores de pKᵣ y pI, y participación en interacciones electrostáticas (puentes salinos)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre os dois aminoácidos com grupos R carregados negativamente em pH 7,0 (aspartato e glutamato), assinale a alternativa correta:",
+        "en-US": "Regarding the two amino acids with negatively charged R groups at pH 7.0 (aspartate and glutamate), choose the correct statement:",
+        "es-ES": "Sobre los dos aminoácidos con grupos R cargados negativamente a pH 7,0 (aspartato y glutamato), elige la alternativa correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Ambos possuem uma segunda carboxila desprotonada (-COO⁻) em pH 7,0 (β no aspartato, pKᵣ = 3,65 / pI = 2,77; γ no glutamato, um -CH₂- mais longo, pKᵣ = 4,25 / pI = 3,22), formando pontes salinas com resíduos básicos.",
+            "en-US": "Both carry a second deprotonated carboxyl (-COO⁻) at pH 7.0 (β in aspartate, pKᵣ = 3.65 / pI = 2.77; γ in glutamate, one -CH₂- longer, pKᵣ = 4.25 / pI = 3.22), forming salt bridges with basic residues.",
+            "es-ES": "Ambos poseen un segundo carboxilo desprotonado (-COO⁻) a pH 7,0 (β en aspartato, pKᵣ = 3,65 / pI = 2,77; γ en glutamato, un -CH₂- más largo, pKᵣ = 4,25 / pI = 3,22), formando puentes salinos con residuos básicos."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Em pH fisiológico (7,4), suas cadeias laterais carboxílicas permanecem protonadas (-COOH) com carga líquida nula.",
+            "en-US": "At physiological pH (7.4), their side-chain carboxyls remain protonated (-COOH) with zero net charge.",
+            "es-ES": "A pH fisiológico (7,4), sus carboxilos laterales permanecen protonados (-COOH) con carga neta nula."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "O aspartato possui cadeia lateral mais longa que o glutamato e ponto isoelétrico acima de 9,0.",
+            "en-US": "Aspartate has a longer side chain than glutamate and an isoelectric point above 9.0.",
+            "es-ES": "El aspartato tiene una cadena lateral más larga que el glutamato y un punto isoeléctrico superior a 9,0."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Aspartato e glutamato são altamente hidrofóbicos e concentram-se exclusivamente no interior apolar das proteínas globulares.",
+            "en-US": "Aspartate and glutamate are strongly hydrophobic and reside exclusively inside the nonpolar core of globular proteins.",
+            "es-ES": "Aspartato y glutamato son muy hidrofóbicos y se ubican exclusivamente en el núcleo apolar de proteínas globulares."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "<strong>Aspartato</strong> (-CH₂-COO⁻; pKᵣ = 3,65; pI = 2,77 — o menor pI dos 20) e <strong>glutamato</strong> (-CH₂-CH₂-COO⁻; pKᵣ = 4,25; pI = 3,22) têm uma segunda carboxila totalmente desprotonada em pH 7,0. Por serem altamente hidrofílicos e negativos, localizam-se preferencialmente na superfície proteica e formam <strong>pares iônicos (pontes salinas)</strong> com lisina e arginina.",
+        "en-US": "<strong>Aspartate</strong> (-CH₂-COO⁻; pKᵣ = 3.65; pI = 2.77 — lowest pI of all 20) and <strong>glutamate</strong> (-CH₂-CH₂-COO⁻; pKᵣ = 4.25; pI = 3.22) have a second carboxyl fully deprotonated at pH 7.0. Being highly hydrophilic and negatively charged, they reside mainly on protein surfaces and form <strong>salt bridges</strong> with lysine and arginine.",
+        "es-ES": "<strong>Aspartato</strong> (pKᵣ = 3,65; pI = 2,77 — menor pI de los 20) y <strong>glutamato</strong> (pKᵣ = 4,25; pI = 3,22) tienen un segundo carboxilo desprotonado a pH 7,0, son muy hidrofílicos y forman <strong>puentes salinos</strong> con residuos básicos."
+      }
+    },
+    {
+      "id": "Q16",
+      "number": 16,
+      "blockId": "classification",
+      "essayPrompt": {
+        "pt-BR": "Diferencie os 20 aminoácidos padrão de aminoácidos incomuns modificados pós-sinteticamente (como 4-hidroxiprolina no colágeno, γ-carboxiglutamato na protrombina e desmosina na elastina) e dos aminoácidos incorporados por expansão do código genético (selenocisteína e pirrolisina).",
+        "en-US": "Differentiate the 20 standard amino acids from uncommon postsynthetically modified amino acids (such as 4-hydroxyproline in collagen, γ-carboxyglutamate in prothrombin, and desmosine in elastin) and from amino acids incorporated via genetic code expansion (selenocysteine and pyrrolysine).",
+        "es-ES": "Diferencia los 20 aminoácidos estándar de los aminoácidos poco comunes modificados postsintéticamente (como 4-hidroxiprolina en colágeno, γ-carboxiglutamato en protrombina y desmosina en elastina) y de los incorporados por expansión del código genético (selenocisteína y pirrolisina)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre os aminoácidos incomuns encontrados em proteínas (Seção 3.1 do Lehninger), qual distinção está correta?",
+        "en-US": "Regarding uncommon amino acids found in proteins (Lehninger Section 3.1), which distinction is accurate?",
+        "es-ES": "Sobre los aminoácidos poco comunes presentes en proteínas (Sección 3.1 de Lehninger), ¿qué distinción es correcta?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "4-Hidroxiprolina (colágeno), γ-carboxiglutamato (protrombina) e desmosina (elastina) surgem por modificação pós-sintética de resíduos já incorporados, enquanto selenocisteína e pirrolisina são inseridas durante a tradução por adaptação especial do código genético.",
+            "en-US": "4-Hydroxyproline (collagen), γ-carboxyglutamate (prothrombin), and desmosine (elastin) arise from postsynthetic modification of already-incorporated residues, whereas selenocysteine and pyrrolysine are inserted during translation via special genetic code adaptations.",
+            "es-ES": "4-Hidroxiprolina (colágeno), γ-carboxiglutamato (protrombina) y desmosina (elastina) surgen por modificación postsintética de residuos ya incorporados, mientras selenocisteína y pirrolisina se insertan durante la traducción mediante adaptaciones del código genético."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "4-Hidroxiprolina e desmosina possuem códons exclusivos no código genético padrão, enquanto a selenocisteína resulta de oxidação espontânea após a síntese.",
+            "en-US": "4-Hydroxyproline and desmosine have exclusive codons in the standard genetic code, whereas selenocysteine results from spontaneous oxidation after synthesis.",
+            "es-ES": "4-Hidroxiprolina y desmosina tienen codones exclusivos en el código genético estándar, mientras la selenocisteína surge tras la síntesis."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Ornitina e citrulina são os dois aminoácidos incomuns mais abundantes na estrutura primária do colágeno e da hemoglobina.",
+            "en-US": "Ornithine and citrulline are the two most abundant uncommon amino acids in the primary structure of collagen and hemoglobin.",
+            "es-ES": "Ornitina y citrulina son los dos aminoácidos poco comunes más abundantes en la estructura primaria del colágeno y la hemoglobina."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A selenocisteína deriva da lisina e ocorre exclusivamente em arqueias metanogênicas, enquanto a pirrolisina contém selênio no lugar do enxofre.",
+            "en-US": "Selenocysteine derives from lysine and occurs only in methanogenic archaea, whereas pyrrolysine contains selenium in place of sulfur.",
+            "es-ES": "La selenocisteína deriva de la lisina y solo existe en arqueas metanogénicas, mientras la pirrolisina contiene selenio."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 3.1 (Fig. 3-8), o Lehninger distingue: (1) resíduos modificados <strong>após a síntese proteica</strong> — 4-hidroxiprolina (colágeno), γ-carboxiglutamato (ligação a Ca²⁺ na protrombina) e desmosina (4 resíduos de Lys na elastina); (2) <strong>selenocisteína</strong> (contém selênio, derivada da serina) e <strong>pirrolisina</strong>, inseridas <em>durante</em> a tradução por expansão do código genético; e (3) metabólitos livres não proteicos, como ornitina e citrulina.",
+        "en-US": "In Section 3.1 (Fig. 3-8), Lehninger distinguishes: (1) residues modified <strong>postsynthetically</strong> — 4-hydroxyproline (collagen), γ-carboxyglutamate (Ca²⁺ binding in prothrombin), and desmosine (4 Lys residues in elastin); (2) <strong>selenocysteine</strong> (contains Se, derived from serine) and <strong>pyrrolysine</strong>, inserted <em>during</em> translation via genetic code expansion; and (3) non-protein metabolites like ornithine and citrulline.",
+        "es-ES": "En la Sección 3.1 (Fig. 3-8), Lehninger distingue: (1) modificaciones <strong>postsintéticas</strong> (4-hidroxiprolina, γ-carboxiglutamato, desmosina); (2) <strong>selenocisteína</strong> y <strong>pirrolisina</strong>, incorporadas <em>durante</em> la traducción por expansión del código genético; y (3) metabolitos no proteicos como ornitina y citrulina."
+      }
+    },
+    {
+      "id": "Q17",
+      "number": 17,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Explique a diferença entre a forma não iônica (representação didática) e a estrutura zwitteriônica predominante de um aminoácido em solução aquosa neutra, justificando por que os aminoácidos são substâncias anfóteras (anfólitos).",
+        "en-US": "Explain the difference between the nonionic form (textbook shorthand) and the predominant zwitterionic structure of an amino acid in neutral aqueous solution, justifying why amino acids are amphoteric substances (ampholytes).",
+        "es-ES": "Explica la diferencia entre la forma no iónica (representación didáctica) y la estructura zwitteriónica predominante de un aminoácido en solución acuosa neutra, justificando por qué son sustancias anfóteras (anfolitos)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre a forma zwitteriônica e o caráter anfótero dos aminoácidos em solução aquosa neutra, assinale a alternativa correta:",
+        "en-US": "Regarding the zwitterionic form and amphoteric nature of amino acids in neutral aqueous solution, choose the correct option:",
+        "es-ES": "Sobre la forma zwitteriónica y el carácter anfótero de los aminoácidos en solución acuosa neutra, elige la opción correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A forma não iônica praticamente não ocorre em água; em pH neutro predomina o zwitterion (+H₃N–CH(R)–COO⁻), um íon dipolar capaz de atuar tanto como ácido (doando H⁺ de -NH₃⁺) quanto como base (aceitando H⁺ em -COO⁻).",
+            "en-US": "The nonionic form does not occur in significant amounts in water; at neutral pH the zwitterion (+H₃N–CH(R)–COO⁻) predominates, acting both as an acid (donating H⁺ from -NH₃⁺) and as a base (accepting H⁺ at -COO⁻).",
+            "es-ES": "La forma no iónica casi no ocurre en agua; a pH neutro predomina el zwitterión (+H₃N–CH(R)–COO⁻), capaz de actuar como ácido (donando H⁺ de -NH₃⁺) y como base (aceptando H⁺ en -COO⁻)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Em pH 7,0, os aminoácidos existem predominantemente na forma não iônica (H₂N–CH(R)–COOH), formando zwitterions apenas quando dissolvidos em solventes orgânicos apolares.",
+            "en-US": "At pH 7.0, amino acids exist predominantly in the nonionic form (H₂N–CH(R)–COOH), forming zwitterions only in nonpolar organic solvents.",
+            "es-ES": "A pH 7,0, los aminoácidos predominan en forma no iónica (H₂N–CH(R)–COOH) y solo forman zwitteriones en solventes orgánicos apolares."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Dizer que um aminoácido é anfótero significa que ele possui simultaneamente uma porção hidrofóbica e uma hidrofílica, como os fosfolipídios.",
+            "en-US": "Calling an amino acid amphoteric means it has both a hydrophobic and a hydrophilic portion, like phospholipids.",
+            "es-ES": "Decir que un aminoácido es anfótero significa que posee una parte hidrofóbica y otra hidrofílica, como los fosfolípidos."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "O zwitterion apresenta carga elétrica total +1 em pH neutro porque apenas o grupo amino está ionizado.",
+            "en-US": "The zwitterion carries a +1 net charge at neutral pH because only the amino group is ionized.",
+            "es-ES": "El zwitterión tiene carga neta +1 a pH neutro porque solo el grupo amino está ionizado."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Fig. 3-9 do Lehninger, mostra-se que a forma não iônica não ocorre em quantidades significativas em água. Em pH neutro predomina o <strong>zwitterion</strong> (íon híbrido/dipolar: +H₃N–CH(R)–COO⁻), que é <strong>anfótero (anfólito)</strong> por poder doar prótons (ácido) ou aceitar prótons (base). (Não confundir <em>anfótero</em> com <em>anfipático</em>.)",
+        "en-US": "Lehninger Fig. 3-9 shows that the nonionic form does not occur significantly in water. At neutral pH, the <strong>zwitterion</strong> (dipolar ion: +H₃N–CH(R)–COO⁻) predominates and is <strong>amphoteric (ampholyte)</strong> because it can act as either a proton donor (acid) or proton acceptor (base).",
+        "es-ES": "La Fig. 3-9 de Lehninger muestra que la forma no iónica no existe en cantidades significativas en agua. A pH neutro predomina el <strong>zwitterión</strong> (+H₃N–CH(R)–COO⁻), que es <strong>anfótero (anfolito)</strong> al poder actuar como ácido o como base."
+      }
+    },
+    {
+      "id": "Q18",
+      "number": 18,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Por que os valores de pK₁ (grupo α-carboxila, ~1,8–2,4) e pK₂ (grupo α-amino, ~8,8–11,0) dos aminoácidos são significativamente mais baixos do que os de ácidos carboxílicos e aminas alifáticas simples (como ácido acético e metilamina)?",
+        "en-US": "Why are the pK₁ (α-carboxyl, ~1.8–2.4) and pK₂ (α-amino, ~8.8–11.0) values of amino acids significantly lower than those of simple carboxylic acids and aliphatic amines (such as acetic acid and methylamine)?",
+        "es-ES": "¿Por qué los valores de pK₁ (α-carboxilo, ~1,8–2,4) y pK₂ (α-amino, ~8,8–11,0) de los aminoácidos son más bajos que los de ácidos carboxílicos y aminas alifáticas simples (como ácido acético y metilamina)?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que o grupo α-carboxila da glicina (pK₁ = 2,34) é mais de 100 vezes mais ácido do que o do ácido acético (pKₐ = 4,76), e seu grupo α-amino (pK₂ = 9,60) tem pKₐ menor que o da metilamina (~10,6)?",
+        "en-US": "Why is glycine's α-carboxyl group (pK₁ = 2.34) over 100 times more acidic than acetic acid (pKₐ = 4.76), and its α-amino group (pK₂ = 9.60) lower in pKₐ than methylamine (~10.6)?",
+        "es-ES": "¿Por qué el α-carboxilo de la glicina (pK₁ = 2,34) es más de 100 veces más ácido que el ácido acético (pKₐ = 4,76) y su α-amino (pK₂ = 9,60) tiene menor pKₐ que la metilamina (~10,6)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Por causa do efeito indutivo de retirada de elétrons exercido pelo grupo vizinho no carbono α (o -NH₃⁺ positivo puxa elétrons facilitando a perda de H⁺ do -COOH, e os oxigênios eletronegativos do -COO⁻ reduzem o pKₐ do -NH₃⁺).",
+            "en-US": "Due to the electron-withdrawing inductive effect of the neighboring group on the α-carbon (the positively charged -NH₃⁺ pulls electrons facilitating H⁺ loss from -COOH, and the electronegative oxygens of -COO⁻ lower the pKₐ of -NH₃⁺).",
+            "es-ES": "Por el efecto inductivo de retirada de electrones del grupo vecino en el carbono α (el -NH₃⁺ positivo atrae electrones facilitando la pérdida de H⁺ del -COOH, y los oxígenos electronegativos del -COO⁻ reducen el pKₐ del -NH₃⁺)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque os aminoácidos não se dissolvem em água, alterando artificialmente a leitura do pHmetro.",
+            "en-US": "Because amino acids do not dissolve in water, artificially distorting pH meter readings.",
+            "es-ES": "Porque los aminoácidos no se disuelven en agua, alterando artificialmente la lectura del pH."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque o carbono α doa elétrons fortemente para ambos os grupos, tornando muito mais difícil a liberação de prótons.",
+            "en-US": "Because the α-carbon strongly donates electrons to both groups, making proton release much harder.",
+            "es-ES": "Porque el carbono α dona electrones a ambos grupos, dificultando la liberación de protones."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque o ácido acético e a metilamina são ácidos fortes totalmente dissociados, enquanto aminoácidos não ionizam.",
+            "en-US": "Because acetic acid and methylamine are completely dissociated strong acids, whereas amino acids do not ionize.",
+            "es-ES": "Porque el ácido acético y la metilamina son ácidos fuertes totalmente disociados, mientras los aminoácidos no se ionizan."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Fig. 3-11 do Lehninger, essa perturbação descendente do pKₐ explica-se por <strong>interações intramoleculares (retirada de elétrons)</strong>: o grupo -NH₃⁺ vizinho no carbono α atrai elétrons e estabiliza a carga oposta do zwitterion, tornando o -COOH >100× mais ácido que o ácido acético; analogamente, os oxigênios eletronegativos da carboxila reduzem o pKₐ do grupo α-amino.",
+        "en-US": "Lehninger Fig. 3-11 explains this downward pKₐ perturbation by <strong>intramolecular electron withdrawal</strong>: the nearby positively charged -NH₃⁺ withdraws electrons and stabilizes the resulting zwitterion, making -COOH >100× more acidic than acetic acid; similarly, the electronegative carboxyl oxygens lower the α-amino pKₐ.",
+        "es-ES": "La Fig. 3-11 de Lehninger explica esta reducción del pKₐ por <strong>retirada intramolecular de electrones</strong>: el -NH₃⁺ vecino atrae electrones haciendo al -COOH >100× más ácido que el ácido acético, y los oxígenos del carboxilo reducen el pKₐ del α-amino."
+      }
+    },
+    {
+      "id": "Q19",
+      "number": 19,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Descreva o que ocorre com o estado de protonação e a carga elétrica líquida de um aminoácido monoamino monocarboxílico (como a alanina ou a glicina) quando o pH do meio passa de 1,0 para 7,0 e depois para 12,0.",
+        "en-US": "Describe what happens to the protonation state and net electric charge of a monoamino monocarboxylic amino acid (such as alanine or glycine) as the pH rises from 1.0 to 7.0 and then to 12.0.",
+        "es-ES": "Describe qué ocurre con el estado de protonación y la carga eléctrica neta de un aminoácido monoamino monocarboxílico (como alanina o glicina) cuando el pH pasa de 1,0 a 7,0 y luego a 12,0."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual é a sequência correta da carga elétrica líquida predominante da glicina (pK₁ = 2,34; pK₂ = 9,60) nos valores de pH 1,0, pH 7,0 e pH 12,0, respectivamente?",
+        "en-US": "What is the correct sequence of predominant net electric charges for glycine (pK₁ = 2.34; pK₂ = 9.60) at pH 1.0, pH 7.0, and pH 12.0, respectively?",
+        "es-ES": "¿Cuál es la secuencia correcta de carga eléctrica neta predominante de la glicina (pK₁ = 2,34; pK₂ = 9,60) a pH 1,0, pH 7,0 y pH 12,0, respectivamente?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "+1 em pH 1,0 (+H₃N–CH₂–COOH) → 0 em pH 7,0 (+H₃N–CH₂–COO⁻) → −1 em pH 12,0 (H₂N–CH₂–COO⁻).",
+            "en-US": "+1 at pH 1.0 (+H₃N–CH₂–COOH) → 0 at pH 7.0 (+H₃N–CH₂–COO⁻) → −1 at pH 12.0 (H₂N–CH₂–COO⁻).",
+            "es-ES": "+1 a pH 1,0 (+H₃N–CH₂–COOH) → 0 a pH 7,0 (+H₃N–CH₂–COO⁻) → −1 a pH 12,0 (H₂N–CH₂–COO⁻)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "−1 em pH 1,0 → 0 em pH 7,0 → +1 em pH 12,0.",
+            "en-US": "−1 at pH 1.0 → 0 at pH 7.0 → +1 at pH 12.0.",
+            "es-ES": "−1 a pH 1,0 → 0 a pH 7,0 → +1 a pH 12,0."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "0 em pH 1,0 → +1 em pH 7,0 → −1 em pH 12,0.",
+            "en-US": "0 at pH 1.0 → +1 at pH 7.0 → −1 at pH 12.0.",
+            "es-ES": "0 a pH 1,0 → +1 a pH 7,0 → −1 a pH 12,0."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "+2 em pH 1,0 → +1 em pH 7,0 → 0 em pH 12,0.",
+            "en-US": "+2 at pH 1.0 → +1 at pH 7.0 → 0 at pH 12.0.",
+            "es-ES": "+2 a pH 1,0 → +1 a pH 7,0 → 0 a pH 12,0."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na curva de titulação da glicina (Fig. 3-10), em pH muito ácido (1,0 < pK₁) ambos os grupos estão protonados (+H₃N–CH₂–COOH, carga <strong>+1</strong>); em pH 7,0 (entre pK₁ e pK₂) a carboxila já perdeu H⁺ formando o zwitterion (+H₃N–CH₂–COO⁻, carga <strong>0</strong>); em pH 12,0 (> pK₂) o grupo amino também se desprotona (H₂N–CH₂–COO⁻, carga <strong>−1</strong>).",
+        "en-US": "In glycine's titration curve (Fig. 3-10), at pH 1.0 (< pK₁) both groups are protonated (+H₃N–CH₂–COOH, net <strong>+1</strong>); at pH 7.0 (between pK₁ and pK₂) the carboxyl is deprotonated yielding the zwitterion (+H₃N–CH₂–COO⁻, net <strong>0</strong>); at pH 12.0 (> pK₂) the amino group also deprotonates (H₂N–CH₂–COO⁻, net <strong>−1</strong>).",
+        "es-ES": "En la curva de titulación de la glicina (Fig. 3-10), a pH 1,0 ambos grupos están protonados (carga <strong>+1</strong>); a pH 7,0 predomina el zwitterión (carga <strong>0</strong>); y a pH 12,0 el grupo amino también se desprotona (carga <strong>−1</strong>)."
+      }
+    },
+    {
+      "id": "Q20",
+      "number": 20,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Defina ponto isoelétrico (pI) e explique por que um aminoácido em seu pI apresenta mobilidade nula em campo elétrico (eletroforese) e geralmente menor solubilidade em água.",
+        "en-US": "Define isoelectric point (pI) and explain why an amino acid at its pI exhibits zero mobility in an electric field (electrophoresis) and generally lower solubility in water.",
+        "es-ES": "Define punto isoeléctrico (pI) y explica por qué un aminoácido en su pI presenta movilidad nula en un campo eléctrico (electroforesis) y generalmente menor solubilidad en agua."
+      },
+      "mcPrompt": {
+        "pt-BR": "O que caracteriza o comportamento físico-químico de um aminoácido ou proteína quando o pH da solução é exatamente igual ao seu ponto isoelétrico (pI)?",
+        "en-US": "What characterizes the physicochemical behavior of an amino acid or protein when solution pH equals its isoelectric point (pI)?",
+        "es-ES": "¿Qué caracteriza el comportamiento fisicoquímico de un aminoácido o proteína cuando el pH de la solución coincide con su punto isoeléctrico (pI)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Sua carga elétrica líquida é zero; ele não migra em um campo elétrico (nem para o ânodo nem para o cátodo) e tende a apresentar menor repulsão eletrostática intermolecular, reduzindo sua solubilidade.",
+            "en-US": "Its net electric charge is zero; it does not migrate in an electric field (toward neither anode nor cathode) and experiences minimal intermolecular electrostatic repulsion, lowering its solubility.",
+            "es-ES": "Su carga eléctrica neta es cero; no migra en un campo eléctrico (ni al ánodo ni al cátodo) y disminuye la repulsión electrostática intermolecular, reduciendo su solubilidad."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Todas as ligações covalentes da molécula se rompem e o aminoácido migra rapidamente para o polo positivo (ânodo).",
+            "en-US": "All covalent bonds break and the amino acid migrates rapidly toward the positive electrode (anode).",
+            "es-ES": "Todos los enlaces covalentes se rompen y el aminoácido migra rápidamente hacia el ánodo."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Ele atinge sua carga máxima positiva (+2) e sua solubilidade máxima absoluta em água.",
+            "en-US": "It reaches its maximum positive charge (+2) and absolute maximum solubility in water.",
+            "es-ES": "Alcanza su carga máxima positiva (+2) y su máxima solubilidad absoluta en agua."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "O pI representa sempre o pH de maior poder tamponante da molécula, sendo igual a 7,0 para todos os 20 aminoácidos.",
+            "en-US": "The pI always represents the pH of maximum buffering power and equals 7.0 for all 20 amino acids.",
+            "es-ES": "El pI representa siempre el pH de máximo poder tampón y equivale a 7,0 para los 20 aminoácidos."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "O <strong>ponto isoelétrico (pI)</strong> é o pH característico no qual a carga elétrica líquida é zero. Sem carga líquida, a molécula não migra em eletroforese (acima do pI fica negativa e vai ao ânodo; abaixo do pI fica positiva e vai ao cátodo) e a ausência de repulsão líquida entre moléculas favorece agregação/menor solubilidade.",
+        "en-US": "The <strong>isoelectric point (pI)</strong> is the characteristic pH at which net electric charge is zero. With zero net charge, the molecule does not move in an electric field (above pI it is negative and moves to the anode; below pI it is positive and moves to the cathode) and reduced electrostatic repulsion lowers solubility.",
+        "es-ES": "El <strong>punto isoeléctrico (pI)</strong> es el pH en que la carga eléctrica neta es cero. Sin carga neta no migra en electroforesis y la falta de repulsión electrostática intermolecular tiende a reducir la solubilidad."
+      }
+    },
+    {
+      "id": "Q21",
+      "number": 21,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Um aminoácido sem cadeia lateral ionizável apresenta pK₁ = 2,2 e pK₂ = 9,7. Calcule seu ponto isoelétrico (pI) e indique qual será o sinal de sua carga líquida em pH 1,5, em pH 5,95 e em pH 10,5.",
+        "en-US": "An amino acid without an ionizable side chain has pK₁ = 2.2 and pK₂ = 9.7. Calculate its isoelectric point (pI) and indicate the sign of its net charge at pH 1.5, pH 5.95, and pH 10.5.",
+        "es-ES": "Un aminoácido sin cadena lateral ionizable tiene pK₁ = 2,2 y pK₂ = 9,7. Calcula su punto isoeléctrico (pI) e indica el signo de su carga neta a pH 1,5, pH 5,95 y pH 10,5."
+      },
+      "mcPrompt": {
+        "pt-BR": "Um aminoácido sem grupo R ionizável apresenta pK₁ = 2,2 e pK₂ = 9,7. Qual é o seu pI e qual o sinal de sua carga líquida em pH 1,5, em pH 5,95 e em pH 10,5?",
+        "en-US": "An amino acid without an ionizable R group has pK₁ = 2.2 and pK₂ = 9.7. What is its pI and the sign of its net charge at pH 1.5, pH 5.95, and pH 10.5?",
+        "es-ES": "Un aminoácido sin grupo R ionizable tiene pK₁ = 2,2 y pK₂ = 9,7. ¿Cuál es su pI y el signo de su carga neta a pH 1,5, pH 5,95 y pH 10,5?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "pI = 5,95; carga positiva (+) em pH 1,5, nula (0) em pH 5,95 e negativa (−) em pH 10,5.",
+            "en-US": "pI = 5.95; positive (+) at pH 1.5, zero (0) at pH 5.95, and negative (−) at pH 10.5.",
+            "es-ES": "pI = 5,95; carga positiva (+) a pH 1,5, nula (0) a pH 5,95 y negativa (−) a pH 10,5."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "pI = 7,50; carga negativa (−) em pH 1,5, nula (0) em pH 5,95 e positiva (+) em pH 10,5.",
+            "en-US": "pI = 7.50; negative (−) at pH 1.5, zero (0) at pH 5.95, and positive (+) at pH 10.5.",
+            "es-ES": "pI = 7,50; carga negativa (−) a pH 1,5, nula (0) a pH 5,95 y positiva (+) a pH 10,5."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "pI = 5,95; carga negativa (−) em pH 1,5, positiva (+) em pH 5,95 e nula (0) em pH 10,5.",
+            "en-US": "pI = 5.95; negative (−) at pH 1.5, positive (+) at pH 5.95, and zero (0) at pH 10.5.",
+            "es-ES": "pI = 5,95; carga negativa (−) a pH 1,5, positiva (+) a pH 5,95 y nula (0) a pH 10,5."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "pI = 11,90; carga positiva (+) em todos os três valores de pH.",
+            "en-US": "pI = 11.90; positive (+) at all three pH values.",
+            "es-ES": "pI = 11,90; carga positiva (+) en los tres valores de pH."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Para aminoácidos sem grupo R ionizável, o pI é a média aritmética de pK₁ e pK₂: <strong>pI = (2,2 + 9,7) / 2 = 5,95</strong>. Em qualquer pH abaixo do pI (pH 1,5), a carga líquida é <strong>positiva (+)</strong>; exatamente no pI (5,95) é <strong>nula (0)</strong>; acima do pI (pH 10,5), é <strong>negativa (−)</strong>.",
+        "en-US": "For amino acids without an ionizable R group, pI is the arithmetic mean of pK₁ and pK₂: <strong>pI = (2.2 + 9.7) / 2 = 5.95</strong>. Below the pI (pH 1.5), net charge is <strong>positive (+)</strong>; at the pI (5.95) it is <strong>zero (0)</strong>; above the pI (pH 10.5), it is <strong>negative (−)</strong>.",
+        "es-ES": "Para aminoácidos sin grupo R ionizable, el pI es el promedio de pK₁ y pK₂: <strong>pI = (2,2 + 9,7) / 2 = 5,95</strong>. Por debajo del pI (1,5) la carga es <strong>positiva (+)</strong>; en el pI (5,95) es <strong>cero (0)</strong>; por encima (10,5) es <strong>negativa (−)</strong>."
+      }
+    },
+    {
+      "id": "Q22",
+      "number": 22,
+      "blockId": "acid_base",
+      "essayPrompt": {
+        "pt-BR": "Por que aminoácidos com cadeias laterais ionizáveis (como glutamato, histidina, cisteína, tirosina, lisina, arginina e aspartato) apresentam três etapas na curva de titulação e como se calcula o pI para um aminoácido ácido (ex.: glutamato, pK₁ = 2,19; pKᵣ = 4,25; pK₂ = 9,67) e para um básico (ex.: lisina, pK₁ = 2,18; pK₂ = 8,95; pKᵣ = 10,53)?",
+        "en-US": "Why do amino acids with ionizable side chains (glutamate, histidine, cysteine, tyrosine, lysine, arginine, and aspartate) show three titration stages, and how is pI calculated for an acidic amino acid (e.g., glutamate: pK₁ = 2.19, pKᵣ = 4.25, pK₂ = 9.67) and a basic one (e.g., lysine: pK₁ = 2.18, pK₂ = 8.95, pKᵣ = 10.53)?",
+        "es-ES": "¿Por qué los aminoácidos con cadenas laterales ionizables (glutamato, histidina, cisteína, tirosina, lisina, arginina y aspartato) presentan tres etapas de titulación y cómo se calcula el pI de un ácido (glutamato: pK₁ = 2,19; pKᵣ = 4,25; pK₂ = 9,67) y de un básico (lisina: pK₁ = 2,18; pK₂ = 8,95; pKᵣ = 10,53)?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Considerando os três valores de pKₐ do glutamato (2,19; 4,25; 9,67) e da lisina (2,18; 8,95; 10,53), como se calcula corretamente o pI de cada um?",
+        "en-US": "Given the three pKₐ values of glutamate (2.19, 4.25, 9.67) and lysine (2.18, 8.95, 10.53), how is the pI of each correctly calculated?",
+        "es-ES": "Dados los tres valores de pKₐ del glutamato (2,19; 4,25; 9,67) y de la lisina (2,18; 8,95; 10,53), ¿cómo se calcula correctamente el pI de cada uno?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Faz-se a média dos dois pKₐ que flanqueiam a espécie neutra: no glutamato, média dos dois ácidos (2,19 + 4,25)/2 = 3,22; na lisina, média dos dois básicos (8,95 + 10,53)/2 = 9,74.",
+            "en-US": "Average the two pKₐ values flanking the neutral species: for glutamate, the two acidic pKₐ values (2.19 + 4.25)/2 = 3.22; for lysine, the two basic pKₐ values (8.95 + 10.53)/2 = 9.74.",
+            "es-ES": "Se promedian los dos pKₐ que flanquean la especie neutra: en glutamato, los dos ácidos (2,19 + 4,25)/2 = 3,22; en lisina, los dos básicos (8,95 + 10,53)/2 = 9,74."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Faz-se sempre a média aritmética simples dos três valores de pKₐ somados e divididos por 3.",
+            "en-US": "Always take the simple arithmetic average of all three pKₐ values divided by 3.",
+            "es-ES": "Siempre se promedian los tres valores de pKₐ sumándolos y dividiéndolos por 3."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Usa-se sempre apenas (pK₁ + pK₂)/2, ignorando completamente o valor de pKᵣ da cadeia lateral.",
+            "en-US": "Always use only (pK₁ + pK₂)/2, completely ignoring the side-chain pKᵣ value.",
+            "es-ES": "Siempre se usa únicamente (pK₁ + pK₂)/2, ignorando el pKᵣ de la cadena lateral."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "No glutamato usa-se a média dos dois maiores pKₐ (6,96) e na lisina a média dos dois menores (5,57).",
+            "en-US": "For glutamate average the two highest pKₐ values (6.96), and for lysine average the two lowest (5.57).",
+            "es-ES": "En el glutamato se promedian los dos pKₐ mayores (6,96) y en la lisina los dos menores (5,57)."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Fig. 3-12 do Lehninger, aminoácidos com grupo R ionizável têm 3 equilíbrios de dissociação. O pI é a média dos dois pKₐ que delimitam a forma de carga líquida 0: no <strong>glutamato</strong>, os dois grupos ácidos [(2,19 + 4,25)/2 = <strong>3,22</strong>]; na <strong>lisina</strong>, os dois grupos básicos [(8,95 + 10,53)/2 = <strong>9,74</strong>].",
+        "en-US": "In Lehninger Fig. 3-12, amino acids with ionizable R groups have 3 dissociation steps. The pI is the mean of the two pKₐ values bracketing the net-zero species: for <strong>glutamate</strong>, the two acidic groups [(2.19 + 4.25)/2 = <strong>3.22</strong>]; for <strong>lysine</strong>, the two basic groups [(8.95 + 10.53)/2 = <strong>9.74</strong>].",
+        "es-ES": "En la Fig. 3-12 de Lehninger, el pI es la media de los dos pKₐ que rodean la especie neutra: en el <strong>glutamato</strong>, los dos ácidos [(2,19 + 4,25)/2 = <strong>3,22</strong>]; en la <strong>lisina</strong>, los dos básicos [(8,95 + 10,53)/2 = <strong>9,74</strong>]."
+      }
+    },
+    {
+      "id": "Q23",
+      "number": 23,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Descreva a reação de formação da ligação peptídica entre dois aminoácidos (condensação vs. hidrólise) e compare sua estabilidade termodinâmica e cinética em solução aquosa neutra.",
+        "en-US": "Describe peptide bond formation between two amino acids (condensation vs. hydrolysis) and compare its thermodynamic and kinetic stability in neutral aqueous solution.",
+        "es-ES": "Describe la reacción de formación del enlace peptídico entre dos aminoácidos (condensación vs. hidrólisis) y compara su estabilidad termodinámica y cinética en solución acuosa neutra."
+      },
+      "mcPrompt": {
+        "pt-BR": "Quanto à formação (condensação) e à quebra (hidrólise) da ligação peptídica em solução aquosa neutra, qual afirmação está de acordo com o Lehninger?",
+        "en-US": "Regarding formation (condensation) and cleavage (hydrolysis) of a peptide bond in neutral aqueous solution, which statement aligns with Lehninger?",
+        "es-ES": "Respecto a la formación (condensación) y ruptura (hidrólisis) del enlace peptídico en solución acuosa neutra, ¿qué afirmación coincide con Lehninger?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A formação libera H₂O (condensação); termodinamicamente o equilíbrio favorece a hidrólise, mas cineticamente a ligação peptídica é muito estável (alta barreira de ativação), exigindo enzimas/ativação química para quebrar ou formar rapidamente.",
+            "en-US": "Formation releases H₂O (condensation); thermodynamically equilibrium favors hydrolysis, yet kinetically the peptide bond is highly stable (high activation barrier), requiring enzymes or chemical activation to form or cleave rapidly.",
+            "es-ES": "La formación libera H₂O (condensación); termodinámicamente el equilibrio favorece la hidrólisis, pero cinéticamente el enlace peptídico es muy estable (alta energía de activación) y requiere enzimas o activación química."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A condensação de dois aminoácidos livres ocorre espontaneamente e de forma irreversível em água pura, sem gasto de energia.",
+            "en-US": "Condensation of two free amino acids occurs spontaneously and irreversibly in pure water without energy input.",
+            "es-ES": "La condensación de dos aminoácidos libres ocurre de forma espontánea e irreversible en agua pura sin gasto energético."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A ligação peptídica é formada por hidrólise (consumindo H₂O) e rompida por desidratação em meio ácido.",
+            "en-US": "A peptide bond is formed by hydrolysis (consuming H₂O) and broken by dehydration in acid.",
+            "es-ES": "El enlace peptídico se forma por hidrólisis (consumiendo H₂O) y se rompe por deshidratación."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Tanto termodinâmica quanto cineticamente, a ligação peptídica se rompe em milissegundos na água neutra sem catalisadores.",
+            "en-US": "Both thermodynamically and kinetically, a peptide bond breaks within milliseconds in neutral water without catalysts.",
+            "es-ES": "Tanto termodinámica como cinéticamente, el enlace peptídico se rompe en milisegundos en agua neutra sin catalizadores."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 3.2 (Fig. 3-13), a ligação peptídica é uma <strong>condensação (desidratação)</strong> entre o grupo α-amino nucleofílico de um aminoácido e a α-carboxila de outro, liberando H₂O. Em água neutra, o equilíbrio <strong>termodinâmico</strong> favorece a hidrólise, mas a ligação é <strong>cineticamente muito estável</strong> (alta barreira de ativação), exigindo ativação química (aminoacil-tRNA) para síntese e proteases para clivagem rápida.",
+        "en-US": "In Section 3.2 (Fig. 3-13), peptide bond formation is a <strong>condensation (dehydration)</strong> releasing H₂O. In neutral water, <strong>thermodynamics</strong> favors hydrolysis, yet the bond is <strong>kinetically very stable</strong> (high activation barrier), requiring chemical activation (aminoacyl-tRNA) for synthesis and proteases for rapid cleavage.",
+        "es-ES": "En la Sección 3.2 (Fig. 3-13), el enlace peptídico se forma por <strong>condensación</strong> liberando H₂O. En agua neutra el equilibrio <strong>termodinámico</strong> favorece la hidrólisis, pero el enlace es <strong>cinéticamente muy estable</strong>."
+      }
+    },
+    {
+      "id": "Q24",
+      "number": 24,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Explique o que são o resíduo N-terminal e o resíduo C-terminal de um peptídeo e identifique-os no tetrapeptídeo Ser-Gly-Tyr-Ala, indicando em qual sentido a sequência é convencionalmente lida e sintetizada.",
+        "en-US": "Explain what the N-terminal and C-terminal residues of a peptide are and identify them in the tetrapeptide Ser-Gly-Tyr-Ala, indicating the conventional reading and synthesis direction.",
+        "es-ES": "Explica qué son el residuo N-terminal y el residuo C-terminal de un péptido e identifícalos en el tetrapéptido Ser-Gly-Tyr-Ala, indicando el sentido convencional de lectura y síntesis."
+      },
+      "mcPrompt": {
+        "pt-BR": "No tetrapeptídeo Ser-Gly-Tyr-Ala, quais são respectivamente os resíduos N-terminal e C-terminal, e em qual sentido a sequência é lida e sintetizada?",
+        "en-US": "In the tetrapeptide Ser-Gly-Tyr-Ala, which are the N-terminal and C-terminal residues respectively, and in what direction is the sequence read and synthesized?",
+        "es-ES": "En el tetrapéptido Ser-Gly-Tyr-Ala, ¿cuáles son los residuos N-terminal y C-terminal respectivamente, y en qué sentido se lee y sintetiza?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "N-terminal: Serina (grupo α-amino livre à esquerda); C-terminal: Alanina (grupo α-carboxila livre à direita); leitura e síntese no sentido N-terminal → C-terminal.",
+            "en-US": "N-terminal: Serine (free α-amino group on the left); C-terminal: Alanine (free α-carboxyl group on the right); read and synthesized N-terminal → C-terminal.",
+            "es-ES": "N-terminal: Serina (α-amino libre a la izquierda); C-terminal: Alanina (α-carboxilo libre a la derecha); lectura y síntesis N-terminal → C-terminal."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "N-terminal: Alanina; C-terminal: Serina; leitura e síntese no sentido C-terminal → N-terminal.",
+            "en-US": "N-terminal: Alanine; C-terminal: Serine; read and synthesized C-terminal → N-terminal.",
+            "es-ES": "N-terminal: Alanina; C-terminal: Serina; lectura y síntesis C-terminal → N-terminal."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "N-terminal: Glicina; C-terminal: Tirosina; as pontas não influenciam a polaridade da cadeia.",
+            "en-US": "N-terminal: Glycine; C-terminal: Tyrosine; the ends do not define chain directionality.",
+            "es-ES": "N-terminal: Glicina; C-terminal: Tirosina; los extremos no definen direccionalidad."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Todos os quatro resíduos mantêm simultaneamente seus grupos α-amino e α-carboxila livres em pH 7,0.",
+            "en-US": "All four residues keep both their α-amino and α-carboxyl groups free at pH 7.0.",
+            "es-ES": "Los cuatro residuos mantienen libres simultáneamente sus grupos α-amino y α-carboxilo a pH 7,0."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Por convenção bioquímica (Seção 3.2), toda sequência peptídica é escrita, lida e sintetizada no ribossomo da extremidade <strong>amino-terminal (N-terminal)</strong> — à esquerda, com o grupo α-amino livre (<strong>Ser</strong>) — até a extremidade <strong>carboxila-terminal (C-terminal)</strong> — à direita, com o grupo α-carboxila livre (<strong>Ala</strong>).",
+        "en-US": "By biochemical convention (Section 3.2), peptide sequences are written, read, and ribosomally synthesized from the <strong>amino-terminal (N-terminal)</strong> residue on the left (free α-amino group: <strong>Ser</strong>) to the <strong>carboxyl-terminal (C-terminal)</strong> residue on the right (free α-carboxyl group: <strong>Ala</strong>).",
+        "es-ES": "Por convención (Sección 3.2), las secuencias peptídicas se leen y sintetizan desde el extremo <strong>N-terminal</strong> a la izquierda (<strong>Ser</strong>, α-amino libre) hacia el <strong>C-terminal</strong> a la derecha (<strong>Ala</strong>, α-carboxilo libre)."
+      }
+    },
+    {
+      "id": "Q25",
+      "number": 25,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Por que a ligação peptídica apresenta caráter parcial de dupla ligação (~40%) devido à ressonância e qual é a consequência direta dessa rigidez planar (ângulos φ e ψ) para o dobramento das proteínas?",
+        "en-US": "Why does the peptide bond exhibit partial double-bond character (~40%) due to resonance, and what is the direct consequence of this planar rigidity (φ and ψ angles) for protein folding?",
+        "es-ES": "¿Por qué el enlace peptídico presenta carácter parcial de doble enlace (~40%) por resonancia y cuál es la consecuencia directa de esa rigidez planar (ángulos φ y ψ) para el plegamiento proteico?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual é a origem química e a principal consequência estrutural da planaridade da ligação peptídica (C–N) nas proteínas?",
+        "en-US": "What is the chemical origin and main structural consequence of peptide bond (C–N) planarity in proteins?",
+        "es-ES": "¿Cuál es el origen químico y la principal consecuencia estructural de la planaridad del enlace peptídico (C–N) en proteínas?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A ressonância (compartilhamento de elétrons entre O=C e C–N) dá à ligação C–N caráter parcial de dupla ligação, impedindo rotação em torno dela e restringindo a conformação da cadeia aos ângulos φ (N–Cα) e ψ (Cα–C).",
+            "en-US": "Resonance (electron sharing between O=C and C–N) gives the C–N bond partial double-bond character, preventing rotation around it and restricting backbone conformation to the φ (N–Cα) and ψ (Cα–C) angles.",
+            "es-ES": "La resonancia entre O=C y C–N otorga carácter parcial de doble enlace a C–N, impidiendo su rotación y restringiendo el plegamiento a los ángulos φ (N–Cα) y ψ (Cα–C)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A ligação C–N gira livremente em 360°, enquanto as ligações N–Cα e Cα–C são completamente rígidas.",
+            "en-US": "The C–N bond rotates freely through 360°, whereas the N–Cα and Cα–C bonds are completely rigid.",
+            "es-ES": "El enlace C–N gira libremente 360°, mientras los enlaces N–Cα y Cα–C son completamente rígidos."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A rigidez ocorre por pontes dissulfeto entre os oxigênios da carbonila, obrigando >99% das ligações peptídicas a ficarem em configuração cis.",
+            "en-US": "Rigidity comes from disulfide bonds between carbonyl oxygens, forcing >99% of peptide bonds into the cis configuration.",
+            "es-ES": "La rigidez surge de puentes disulfuro entre oxígenos carbonílicos, forzando >99% de los enlaces a configuración cis."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "O caráter parcial de dupla ligação elimina o dipolo elétrico da ligação peptídica e impede a formação de ligações de hidrogênio.",
+            "en-US": "Partial double-bond character eliminates the peptide bond dipole and prevents hydrogen bonding.",
+            "es-ES": "El carácter parcial de doble enlace elimina el dipolo peptídico e impide puentes de hidrógeno."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 4.1 do Lehninger, Pauling e Corey mostraram que a <strong>ressonância</strong> entre o oxigênio carbonílico e o nitrogênio amídico encurta a ligação C–N e impede sua rotação, mantendo os 6 átomos do grupo peptídico em um <strong>plano rígido</strong> (predominantemente <em>trans</em>) e limitando drasticamente o número de conformações possíveis aos ângulos diedros <strong>φ</strong> e <strong>ψ</strong>.",
+        "en-US": "In Lehninger Section 4.1, Pauling and Corey showed that <strong>resonance</strong> between the carbonyl oxygen and amide nitrogen shortens the C–N bond and prevents rotation, locking the 6 peptide-group atoms in a <strong>rigid plane</strong> (predominantly <em>trans</em>) and restricting backbone folding to the dihedral angles <strong>φ</strong> and <strong>ψ</strong>.",
+        "es-ES": "En la Sección 4.1 de Lehninger, la <strong>resonancia</strong> entre el oxígeno carbonílico y el nitrógeno amídico impide la rotación del enlace C–N, manteniendo el grupo peptídico en un <strong>plano rígido</strong> (mayormente <em>trans</em>) y limitando el plegamiento a los ángulos <strong>φ</strong> y <strong>ψ</strong>."
+      }
+    },
+    {
+      "id": "Q26",
+      "number": 26,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Diferencie os quatro níveis estruturais das proteínas (primário, secundário, terciário e quaternário) e explique como a sequência linear de aminoácidos (estrutura primária) determina o enovelamento tridimensional nativo.",
+        "en-US": "Differentiate the four levels of protein structure (primary, secondary, tertiary, and quaternary) and explain how the linear amino acid sequence (primary structure) determines native three-dimensional folding.",
+        "es-ES": "Diferencia los cuatro niveles estructurales de las proteínas (primario, secundario, terciario y cuaternario) y explica cómo la secuencia lineal de aminoácidos (estructura primaria) determina el plegamiento tridimensional nativo."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa define corretamente os quatro níveis de organização estrutural das proteínas?",
+        "en-US": "Which option accurately defines the four levels of protein structural organization?",
+        "es-ES": "¿Qué alternativa define correctamente los cuatro niveles de organización estructural de las proteínas?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Primária: sequência covalente de aminoácidos (inclui dissulfetos); Secundária: arranjos locais regulares do esqueleto (α-hélice, folha β); Terciária: dobramento 3D global de uma cadeia; Quaternária: associação de duas ou mais subunidades polipeptídicas.",
+            "en-US": "Primary: covalent amino acid sequence (including disulfides); Secondary: local regular backbone arrangements (α-helix, β-sheet); Tertiary: overall 3D fold of one chain; Quaternary: assembly of two or more polypeptide subunits.",
+            "es-ES": "Primaria: secuencia covalente de aminoácidos (incluye disulfuros); Secundaria: arreglos locales regulares (hélice α, lámina β); Terciaria: plegamiento 3D global de una cadena; Cuaternaria: asociación de dos o más subunidades."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Primária: α-hélices e folhas β; Secundária: pontes dissulfeto; Terciária: união de várias cadeias; Quaternária: sequência de nucleotídeos no DNA.",
+            "en-US": "Primary: α-helices and β-sheets; Secondary: disulfide bonds; Tertiary: assembly of multiple chains; Quaternary: DNA nucleotide sequence.",
+            "es-ES": "Primaria: hélices α y láminas β; Secundaria: puentes disulfuro; Terciaria: unión de varias cadenas; Cuaternaria: secuencia de ADN."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Todas as proteínas funcionais precisam obrigatoriamente possuir estrutura quaternária para exercer atividade enzimática.",
+            "en-US": "Every functional protein must possess quaternary structure to exhibit enzymatic activity.",
+            "es-ES": "Todas las proteínas funcionales requieren obligatoriamente estructura cuaternaria para ser activas."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A estrutura terciária independe da estrutura primária, sendo determinada apenas pelo tipo de ligação peptídica.",
+            "en-US": "Tertiary structure is independent of primary structure and is determined solely by peptide bond type.",
+            "es-ES": "La estructura terciaria es independiente de la primaria y depende solo del enlace peptídico."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Conforme o Lehninger (Caps. 3 e 4), a <strong>estrutura primária</strong> (sequência linear de aminoácidos) contém a informação que direciona o dobramento (experimento de Anfinsen com a ribonuclease A), originando arranjos locais regulares (<strong>secundária</strong>), a conformação 3D completa de um polipeptídeo (<strong>terciária</strong>) e, em proteínas multiméricas como a hemoglobina, o arranjo espacial de múltiplas subunidades (<strong>quaternária</strong>).",
+        "en-US": "Per Lehninger (Chs. 3 & 4), <strong>primary structure</strong> (amino acid sequence) encodes the information directing folding (Anfinsen's RNase A experiment), producing local regular motifs (<strong>secondary</strong>), the full 3D fold of a single polypeptide (<strong>tertiary</strong>), and the spatial arrangement of multiple subunits in multimeric proteins like hemoglobin (<strong>quaternary</strong>).",
+        "es-ES": "Según Lehninger (Caps. 3 y 4), la <strong>estructura primaria</strong> dirige el plegamiento nativo formando motivos locales (<strong>secundaria</strong>), la conformación 3D de una cadena (<strong>terciaria</strong>) y, en proteínas multiméricas, el ensamblaje de subunidades (<strong>cuaternaria</strong>)."
+      }
+    },
+    {
+      "id": "Q27",
+      "number": 27,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Compare as duas principais estruturas secundárias regulares — α-hélice e conformação β (folhas β paralelas e antiparalelas) — quanto ao padrão de ligações de hidrogênio e à influência da sequência de aminoácidos (como blocos de glutamato carregado, alanina, prolina e glicina).",
+        "en-US": "Compare the two main regular secondary structures — α-helix and β-conformation (parallel and antiparallel β-sheets) — regarding hydrogen-bonding patterns and sequence effects (such as contiguous charged glutamate blocks, alanine, proline, and glycine).",
+        "es-ES": "Compara las dos principales estructuras secundarias regulares — hélice α y conformación β (láminas β paralelas y antiparalelas) — en patrón de puentes de hidrógeno e influencia de la secuencia (bloques de glutamato cargado, alanina, prolina y glicina)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre a estabilização de α-hélices e folhas β (Seção 4.2 do Lehninger), assinale a afirmação correta:",
+        "en-US": "Regarding stabilization of α-helices and β-sheets (Lehninger Section 4.2), choose the correct statement:",
+        "es-ES": "Sobre la estabilización de hélices α y láminas β (Sección 4.2 de Lehninger), selecciona la afirmación correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A α-hélice é estabilizada por pontes de H intracadeia (entre o N–H e o C=O do 4º resíduo anterior) e desestabilizada por blocos de Glu negativo em pH 7,0, Pro ou Gly; folhas β formam pontes de H entre fitas (mais lineares nas antiparalelas).",
+            "en-US": "The α-helix is stabilized by intrachain H bonds (N–H to C=O four residues earlier) and destabilized by contiguous negative Glu at pH 7.0, Pro, or Gly; β-sheets form interstrand H bonds (more linear in antiparallel sheets).",
+            "es-ES": "La hélice α se estabiliza por puentes de H intracadena (entre N–H y C=O cuatro residuos antes) y se desestabiliza por bloques de Glu negativo a pH 7,0, Pro o Gly; las láminas β forman puentes entre hebras (más lineales en antiparalelas)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "As α-hélices naturais em proteínas são predominantemente levogiras e estabilizadas por ligações de H entre as cadeias laterais apolares.",
+            "en-US": "Natural α-helices in proteins are predominantly left-handed and stabilized by H bonds between nonpolar side chains.",
+            "es-ES": "Las hélices α naturales son mayormente levógiras y se estabilizan por puentes de H entre cadenas laterales apolares."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Blocos contínuos de resíduos de glutamato em pH 7,0 formam as α-hélices mais estáveis conhecidas devido à atração entre cargas iguais.",
+            "en-US": "Contiguous blocks of glutamate residues at pH 7.0 form the most stable α-helices known due to attraction between like charges.",
+            "es-ES": "Los bloques continuos de glutamato a pH 7,0 forman las hélices α más estables por atracción entre cargas iguales."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Nas folhas β paralelas as pontes de hidrogênio são perfeitamente lineares e ocorrem com o dobro da frequência das antiparalelas.",
+            "en-US": "In parallel β-sheets hydrogen bonds are perfectly in-line and occur twice as frequently as in antiparallel sheets.",
+            "es-ES": "En las láminas β paralelas los puentes de hidrógeno son perfectamente lineales y dos veces más frecuentes que en las antiparalelas."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na <strong>α-hélice</strong> (dextrogira, 3,6 resíduos/volta), pontes de H intracadeia ligam o H amídico ao O carbonílico 4 resíduos antes; blocos de Glu negativos em pH 7,0 se repelem e impedem a hélice, assim como Pro e Gly. Na <strong>folha β</strong>, as pontes de H conectam fitas adjacentes, sendo essencialmente lineares nas folhas <strong>antiparalelas</strong> (encontradas duas vezes mais que as paralelas).",
+        "en-US": "In the right-handed <strong>α-helix</strong> (3.6 residues/turn), intrachain H bonds link each amide H to the carbonyl O four residues earlier; contiguous negative Glu residues repel at pH 7.0 and prevent helix formation, as do Pro and Gly. In <strong>β-sheets</strong>, interstrand H bonds are in-line in <strong>antiparallel</strong> sheets (twice as common as parallel sheets).",
+        "es-ES": "En la <strong>hélice α</strong> (dextrógira, 3,6 residuos/vuelta), los puentes de H intracadena unen el H amídico al O cuatro residuos antes; bloques de Glu negativo, Pro y Gly la desestabilizan. En <strong>láminas β</strong>, los puentes entre hebras son más lineales en las <strong>antiparalelas</strong> (el doble de frecuentes)."
+      }
+    },
+    {
+      "id": "Q28",
+      "number": 28,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Explique o papel do efeito hidrofóbico, das ligações de hidrogênio, das interações iônicas (pontes salinas), das forças de van der Waals e das pontes dissulfeto na estabilização da estrutura terciária de proteínas globulares solúveis em água.",
+        "en-US": "Explain the role of the hydrophobic effect, hydrogen bonds, ionic interactions (salt bridges), van der Waals forces, and disulfide bonds in stabilizing the tertiary structure of water-soluble globular proteins.",
+        "es-ES": "Explica el papel del efecto hidrofóbico, puentes de hidrógeno, interacciones iónicas (puentes salinos), fuerzas de van der Waals y puentes disulfuro en la estabilización de la estructura terciaria de proteínas globulares solubles."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual é a principal força motriz termodinâmica que impulsiona o dobramento de proteínas globulares solúveis em água (Seção 4.1 do Lehninger)?",
+        "en-US": "What is the primary thermodynamic driving force behind the folding of water-soluble globular proteins (Lehninger Section 4.1)?",
+        "es-ES": "¿Cuál es la principal fuerza termodinámica que impulsa el plegamiento de proteínas globulares solubles en agua (Sección 4.1 de Lehninger)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "O efeito hidrofóbico: o agrupamento das cadeias laterais apolares no interior proteico libera moléculas de água antes ordenadas (aumento da entropia do solvente), complementado por pontes de H, pares iônicos, van der Waals e pontes dissulfeto.",
+            "en-US": "The hydrophobic effect: burying nonpolar side chains in the protein core releases previously ordered water molecules (increasing solvent entropy), reinforced by H bonds, ion pairs, van der Waals interactions, and disulfide bonds.",
+            "es-ES": "El efecto hidrofóbico: agrupar cadenas apolares en el núcleo proteico libera moléculas de agua ordenadas (aumentando la entropía del solvente), reforzado por puentes de H, puentes salinos, van der Waals y puentes disulfuro."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Exclusivamente a formação de ligações peptídicas entre as cadeias laterais hidrofóbicas no centro da proteína.",
+            "en-US": "Exclusively the formation of peptide bonds between hydrophobic side chains in the protein core.",
+            "es-ES": "Exclusivamente la formación de enlaces peptídicos entre cadenas laterales hidrofóbicas en el centro."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A exposição máxima de resíduos apolares (Leu, Ile, Val, Phe) à água da superfície e o aprisionamento de resíduos carregados (Asp, Lys, Arg) no interior.",
+            "en-US": "Maximal exposure of nonpolar residues (Leu, Ile, Val, Phe) to surface water and burial of charged residues (Asp, Lys, Arg) inside.",
+            "es-ES": "La exposición máxima de residuos apolares (Leu, Ile, Val, Phe) al agua y el entierro de residuos cargados en el interior."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Apenas ligações covalentes dissulfeto, sem qualquer contribuição de interações não covalentes fracas.",
+            "en-US": "Only covalent disulfide bonds, with no contribution from weak noncovalent interactions.",
+            "es-ES": "Solo enlaces covalentes disulfuro, sin contribución de interacciones no covalentes débiles."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 4.1 do Lehninger, a conformação nativa é estabilizada sobretudo por numerosas <strong>interações fracas</strong>: o <strong>efeito hidrofóbico</strong> (aumento de entropia da água ao esconder grupos R apolares no núcleo, deixando grupos polares/carregados na superfície), somado a pontes de H, pares iônicos, forças de van der Waals no núcleo densamente empacotado e, em proteínas extracelulares, pontes dissulfeto covalentes.",
+        "en-US": "In Lehninger Section 4.1, native folds are stabilized largely by numerous <strong>weak interactions</strong>: the <strong>hydrophobic effect</strong> (water entropy gain from burying nonpolar R groups while keeping polar/charged groups on the surface), reinforced by H bonds, salt bridges, dense-core van der Waals forces, and extracellular disulfide bonds.",
+        "es-ES": "En la Sección 4.1 de Lehninger, el plegamiento nativo se estabiliza principalmente por <strong>interacciones débiles</strong>: el <strong>efecto hidrofóbico</strong> (ganancia entrópica del agua al ocultar grupos apolares en el núcleo), junto con puentes de H, puentes salinos, van der Waals y puentes disulfuro."
+      }
+    },
+    {
+      "id": "Q29",
+      "number": 29,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Relacione a composição incomum de aminoácidos do colágeno (repetição Gly–X–Y rica em glicina, prolina e 4-hidroxiprolina) com a estabilidade de sua tripla hélice e explique a base bioquímica do escorbuto e da osteogênese imperfeita.",
+        "en-US": "Relate the unusual amino acid composition of collagen (Gly–X–Y repeat rich in glycine, proline, and 4-hydroxyproline) to the stability of its triple helix and explain the biochemical basis of scurvy and osteogenesis imperfecta.",
+        "es-ES": "Relaciona la composición inusual del colágeno (repetición Gly–X–Y rica en glicina, prolina y 4-hidroxiprolina) con la estabilidad de su triple hélice y explica la base bioquímica del escorbuto y la osteogénesis imperfecta."
+      },
+      "mcPrompt": {
+        "pt-BR": "Sobre a tripla hélice do colágeno e as doenças associadas a falhas em sua estrutura (Seção 4.3 e Box 4-2 do Lehninger), assinale a alternativa correta:",
+        "en-US": "Regarding the collagen triple helix and diseases linked to its structural defects (Lehninger Section 4.3 & Box 4-2), select the correct option:",
+        "es-ES": "Sobre la triple hélice del colágeno y las enfermedades asociadas a sus defectos (Sección 4.3 y Recuadro 4-2 de Lehninger), selecciona la opción correcta:"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Apenas a glicina cabe no eixo central estreito da repetição Gly–X–Y (substituí-la causa osteogênese imperfeita), enquanto a falta de vitamina C impede a hidroxilação da prolina a 4-hidroxiprolina, causando escorbuto.",
+            "en-US": "Only glycine fits the tight central axis of the Gly–X–Y repeat (substituting it causes osteogenesis imperfecta), while vitamin C deficiency prevents proline hydroxylation to 4-hydroxyproline, causing scurvy.",
+            "es-ES": "Solo la glicina cabe en el eje central estrecho de la repetición Gly–X–Y (sustituirla causa osteogénesis imperfecta), mientras el déficit de vitamina C impide hidroxilar prolina a 4-hidroxiprolina, causando escorbuto."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "O colágeno é formado por folhas β ricas em triptofano e fenilalanina, e o escorbuto ocorre por excesso de vitamina C.",
+            "en-US": "Collagen consists of β-sheets rich in tryptophan and phenylalanine, and scurvy results from excess vitamin C.",
+            "es-ES": "El colágeno consiste en láminas β ricas en triptófano y fenilalanina, y el escorbuto se debe a exceso de vitamina C."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A glicina pode ser facilmente substituída por qualquer aminoácido volumoso no colágeno sem afetar a tripla hélice.",
+            "en-US": "Glycine can easily be replaced by any bulky amino acid in collagen without disrupting the triple helix.",
+            "es-ES": "La glicina puede sustituirse por cualquier aminoácido voluminoso en el colágeno sin afectar la triple hélice."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "A vitamina C é necessária para converter glicina em cisteína, formando pontes dissulfeto no eixo do colágeno.",
+            "en-US": "Vitamin C is required to convert glycine into cysteine to form disulfide bonds along collagen's axis.",
+            "es-ES": "La vitamina C se requiere para convertir glicina en cisteína y formar puentes disulfuro en el colágeno."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "O colágeno contém ~35% de <strong>Gly</strong> e ~21% de <strong>Pro/4-Hyp</strong> na repetição <strong>Gly–X–Y</strong> (Seção 4.3). Somente a glicina cabe no contato central das três cadeias — mutações que trocam uma única Gly causam <strong>osteogênese imperfeita</strong>. Já a prolil 4-hidroxilase depende de <strong>ascorbato (vitamina C)</strong> para manter seu Fe²⁺ reduzido; sua deficiência impede a formação de 4-Hyp, gerando colágeno instável no <strong>escorbuto</strong>.",
+        "en-US": "Collagen contains ~35% <strong>Gly</strong> and ~21% <strong>Pro/4-Hyp</strong> in its <strong>Gly–X–Y</strong> repeat (Section 4.3). Only glycine fits the tight core where the three chains meet — single-Gly substitutions cause <strong>osteogenesis imperfecta</strong>. Prolyl 4-hydroxylase requires <strong>ascorbate (vitamin C)</strong> to keep its Fe²⁺ reduced; deficiency blocks 4-Hyp formation, causing fragile collagen in <strong>scurvy</strong>.",
+        "es-ES": "El colágeno contiene ~35% <strong>Gly</strong> y ~21% <strong>Pro/4-Hyp</strong> en la repetición <strong>Gly–X–Y</strong>. Solo la glicina cabe en el eje central (su sustitución causa <strong>osteogénesis imperfecta</strong>), y la prolil 4-hidroxilasa requiere <strong>vitamina C</strong> para mantener reducido el Fe²⁺ (su déficit causa <strong>escorbuto</strong>)."
+      }
+    },
+    {
+      "id": "Q30",
+      "number": 30,
+      "blockId": "peptide_protein",
+      "essayPrompt": {
+        "pt-BR": "Avalie o impacto estrutural e funcional de mutações pontuais de aminoácidos: por que uma substituição conservativa tende a preservar a função proteica, enquanto a troca Glu6→Val na cadeia β da hemoglobina desencadeia a anemia falciforme?",
+        "en-US": "Evaluate the structural and functional impact of point amino acid mutations: why does a conservative substitution tend to preserve protein function, whereas the Glu6→Val substitution in hemoglobin's β-chain triggers sickle cell anemia?",
+        "es-ES": "Evalúa el impacto estructural y funcional de mutaciones puntuales de aminoácidos: ¿por qué una sustitución conservadora suele preservar la función proteica, mientras el cambio Glu6→Val en la cadena β de la hemoglobina desencadena anemia falciforme?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que a mutação pontual Glu6→Val na superfície da cadeia β da hemoglobina (HbS) provoca a anemia falciforme?",
+        "en-US": "Why does the single Glu6→Val point mutation on the surface of hemoglobin's β-chain (HbS) cause sickle cell anemia?",
+        "es-ES": "¿Por qué la mutación puntual Glu6→Val en la superficie de la cadena β de la hemoglobina (HbS) causa la anemia falciforme?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Porque substitui um resíduo hidrofílico carregado negativamente (Glu) por um resíduo hidrofóbico (Val), criando um ponto adesivo apolar na superfície que induz a polimerização da desoxi-hemoglobina em fibras rígidas.",
+            "en-US": "Because it replaces a negatively charged hydrophilic residue (Glu) with a hydrophobic one (Val), creating a sticky nonpolar surface patch that causes deoxyhemoglobin to polymerize into rigid fibers.",
+            "es-ES": "Porque reemplaza un residuo hidrofílico negativo (Glu) por uno hidrofóbico (Val), creando un parche apolar superficial que induce la polimerización de la desoxihemoglobina en fibras rígidas."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque substitui um aminoácido ácido por outro aminoácido ácido muito semelhante (substituição conservativa), aumentando a solubilidade da hemoglobina.",
+            "en-US": "Because it replaces an acidic amino acid with another very similar acidic amino acid (conservative substitution), increasing solubility.",
+            "es-ES": "Porque sustituye un aminoácido ácido por otro muy similar (sustitución conservadora), aumentando la solubilidad."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque a valina forma pontes dissulfeto covalentes com o ferro do grupo heme, impedindo qualquer transporte de O₂.",
+            "en-US": "Because valine forms covalent disulfide bonds with heme iron, completely blocking O₂ binding.",
+            "es-ES": "Porque la valina forma puentes disulfuro covalentes con el hierro del hemo, bloqueando la unión de O₂."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque a troca de apenas um aminoácido em uma proteína de quase 600 resíduos é sempre neutra e não altera a estrutura.",
+            "en-US": "Because changing a single amino acid in a ~600-residue protein is always neutral and cannot alter structure.",
+            "es-ES": "Porque cambiar un solo aminoácido en una proteína de ~600 residuos es siempre neutro."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Substituições <strong>conservativas</strong> (mesma classe química/tamanho) costumam causar pouco impacto. Já na <strong>anemia falciforme</strong> (Seção 5.1), a troca <strong>Glu6→Val</strong> na cadeia β substitui um resíduo polar negativo por um apolar hidrofóbico na superfície externa, criando um 'ponto pegajoso' que se encaixa em uma bolsa hidrofóbica de outra molécula de desoxi-HbS, formando longas fibras que deformam as hemácias.",
+        "en-US": "<strong>Conservative</strong> substitutions (similar polarity/size) typically have minor effects. In <strong>sickle cell anemia</strong> (Section 5.1), <strong>Glu6→Val</strong> replaces a negatively charged surface residue with a hydrophobic one, creating a sticky patch that docks into a hydrophobic pocket on another deoxy-HbS molecule, polymerizing into fibers that deform erythrocytes.",
+        "es-ES": "Las sustituciones <strong>conservadoras</strong> suelen tener bajo impacto. En la <strong>anemia falciforme</strong> (Sección 5.1), el cambio <strong>Glu6→Val</strong> sustituye un residuo superficial polar negativo por uno hidrofóbico, generando un punto adhesivo que polimeriza la desoxi-HbS en fibras que deforman los eritrocitos."
+      }
+    },
+    {
+      "id": "Q31",
+      "number": 31,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Diferencie aminoácidos essenciais, não essenciais e condicionalmente essenciais em humanos (Tabela 18-1 do Lehninger), citando cinco exemplos de essenciais e explicando por que a deficiência de apenas um aminoácido essencial compromete toda a síntese proteica.",
+        "en-US": "Differentiate essential, nonessential, and conditionally essential amino acids in humans (Lehninger Table 18-1), naming five essential examples and explaining why deficiency of even a single essential amino acid impairs all protein synthesis.",
+        "es-ES": "Diferencia aminoácidos esenciales, no esenciales y condicionalmente esenciales en humanos (Tabla 18-1 de Lehninger), citando cinco ejemplos esenciales y explicando por qué el déficit de uno solo compromete toda la síntesis proteica."
+      },
+      "mcPrompt": {
+        "pt-BR": "De acordo com a Tabela 18-1 do Lehninger (8ª ed.), qual alternativa lista exclusivamente aminoácidos ESSENCIAIS para humanos e explica o impacto de sua deficiência?",
+        "en-US": "According to Lehninger Table 18-1 (8th ed.), which option lists ONLY ESSENTIAL amino acids for humans and explains the impact of deficiency?",
+        "es-ES": "Según la Tabla 18-1 de Lehninger (8.ª ed.), ¿qué opción enumera exclusivamente aminoácidos ESENCIALES para humanos y explica el efecto de su déficit?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Histidina, Isoleucina, Leucina, Lisina, Metionina, Fenilalanina, Treonina, Triptofano e Valina — são os 9 essenciais; a falta de um único deles bloqueia a elongação ribossomal de qualquer proteína que exija aquele resíduo.",
+            "en-US": "Histidine, Isoleucine, Leucine, Lysine, Methionine, Phenylalanine, Threonine, Tryptophan, and Valine — these 9 are essential; lacking even one stalls ribosomal synthesis of any protein requiring that residue.",
+            "es-ES": "Histidina, Isoleucina, Leucina, Lisina, Metionina, Fenilalanina, Treonina, Triptófano y Valina — son los 9 esenciales; la falta de uno solo detiene la síntesis de cualquier proteína que lo requiera."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Alanina, Aspartato, Glutamato, Serina e Asparagina — que não podem ser produzidos pelo organismo humano em nenhuma circunstância.",
+            "en-US": "Alanine, Aspartate, Glutamate, Serine, and Asparagine — which cannot be synthesized by humans under any circumstances.",
+            "es-ES": "Alanina, Aspartato, Glutamato, Serina y Asparagina — que no pueden ser producidos por humanos en ninguna circunstancia."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Glicina, Prolina, Tirosina, Cisteína e Arginina — que podem ser livremente substituídos uns pelos outros durante a tradução no ribossomo.",
+            "en-US": "Glycine, Proline, Tyrosine, Cysteine, and Arginine — which can freely substitute for one another during ribosomal translation.",
+            "es-ES": "Glicina, Prolina, Tirosina, Cisteína y Arginina — que pueden sustituirse libremente durante la traducción."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Apenas Leucina e Lisina são essenciais em humanos; todos os outros 18 são facilmente sintetizados a partir de glicose.",
+            "en-US": "Only Leucine and Lysine are essential in humans; all other 18 are easily synthesized from glucose.",
+            "es-ES": "Solo Leucina y Lisina son esenciales en humanos; los otros 18 se sintetizan fácilmente desde glucosa."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na <strong>Tabela 18-1</strong> do Lehninger (8ª ed.), são 9 os aminoácidos <strong>essenciais</strong> (His, Ile, Leu, Lys, Met, Phe, Thr, Trp, Val), 6 <strong>condicionalmente essenciais</strong> (Arg, Cys, Gln, Gly, Pro, Tyr) e 5 <strong>não essenciais</strong> (Ala, Asn, Asp, Glu, Ser). Como a tradução no ribossomo exige o aminoacil-tRNA exato para cada códon, a carência de um único essencial interrompe a síntese proteica.",
+        "en-US": "In Lehninger <strong>Table 18-1</strong> (8th ed.), 9 amino acids are <strong>essential</strong> (His, Ile, Leu, Lys, Met, Phe, Thr, Trp, Val), 6 are <strong>conditionally essential</strong> (Arg, Cys, Gln, Gly, Pro, Tyr), and 5 are <strong>nonessential</strong> (Ala, Asn, Asp, Glu, Ser). Because ribosomal translation requires the exact aminoacyl-tRNA for every codon, lacking even one essential amino acid limits overall protein synthesis.",
+        "es-ES": "En la <strong>Tabla 18-1</strong> de Lehninger, 9 son <strong>esenciales</strong> (His, Ile, Leu, Lys, Met, Phe, Thr, Trp, Val), 6 <strong>condicionalmente esenciales</strong> (Arg, Cys, Gln, Gly, Pro, Tyr) y 5 <strong>no esenciales</strong> (Ala, Asn, Asp, Glu, Ser). La falta de uno solo frena la traducción proteica."
+      }
+    },
+    {
+      "id": "Q32",
+      "number": 32,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Explique a relação metabólica entre fenilalanina e tirosina (reação catalisada pela fenilalanina hidroxilase) e justifique por que a tirosina se torna condicionalmente essencial em pacientes com fenilcetonúria (PKU).",
+        "en-US": "Explain the metabolic relationship between phenylalanine and tyrosine (catalyzed by phenylalanine hydroxylase) and justify why tyrosine becomes conditionally essential in patients with phenylketonuria (PKU).",
+        "es-ES": "Explica la relación metabólica entre fenilalanina y tirosina (reacción de la fenilalanina hidroxilasa) y justifica por qué la tirosina se vuelve condicionalmente esencial en la fenilcetonuria (PKU)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Por que pacientes com fenilcetonúria (PKU) precisam controlar rigorosamente a ingestão de fenilalanina e garantir o aporte de tirosina na dieta?",
+        "en-US": "Why must patients with phenylketonuria (PKU) strictly restrict dietary phenylalanine while ensuring adequate tyrosine intake?",
+        "es-ES": "¿Por qué los pacientes con fenilcetonuria (PKU) deben restringir la fenilalanina dietética y asegurar el aporte de tirosina?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Porque a deficiência da fenilalanina hidroxilase impede a conversão de fenilalanina em tirosina, acumulando fenilalanina/fenilpiruvato (tóxicos ao cérebro) e tornando a tirosina dependente da dieta.",
+            "en-US": "Because deficiency of phenylalanine hydroxylase blocks conversion of phenylalanine to tyrosine, accumulating neurotoxic phenylalanine/phenylpyruvate and making tyrosine dietarily essential.",
+            "es-ES": "Porque el déficit de fenilalanina hidroxilasa bloquea la conversión de fenilalanina en tirosina, acumulando fenilalanina/fenilpiruvato neurotóxicos y volviendo esencial a la tirosina."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Porque na PKU a tirosina é convertida em excesso em fenilalanina, esgotando os estoques de proteínas hepáticas.",
+            "en-US": "Because in PKU excess tyrosine is converted into phenylalanine, depleting liver protein stores.",
+            "es-ES": "Porque en la PKU la tirosina se convierte en exceso en fenilalanina, agotando proteínas hepáticas."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Porque a fenilalanina e a tirosina competem pelo mesmo códon AUG no ribossomo.",
+            "en-US": "Because phenylalanine and tyrosine compete for the same AUG codon on the ribosome.",
+            "es-ES": "Porque fenilalanina y tirosina compiten por el mismo codón AUG en el ribosoma."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Porque a tirosina é um aminoácido não essencial sintetizado diretamente a partir do piruvato sem envolvimento da fenilalanina.",
+            "en-US": "Because tyrosine is a nonessential amino acid synthesized directly from pyruvate without phenylalanine.",
+            "es-ES": "Porque la tirosina es no esencial y se sintetiza directamente desde piruvato sin fenilalanina."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Em mamíferos, a tirosina é sintetizada exclusivamente pela hidroxilação da fenilalanina via <strong>fenilalanina hidroxilase</strong> (dependente de tetraidrobiopterina, Seção 18.3). Na <strong>PKU</strong>, o defeito nessa enzima desvia a fenilalanina para fenilpiruvato/fenilacetato (prejudicando o desenvolvimento cerebral) e bloqueia a síntese endógena de tirosina, tornando-a essencial na dieta.",
+        "en-US": "In mammals, tyrosine is synthesized solely by hydroxylation of phenylalanine via <strong>phenylalanine hydroxylase</strong> (requiring tetrahydrobiopterin, Section 18.3). In <strong>PKU</strong>, enzyme deficiency diverts phenylalanine to neurotoxic phenylpyruvate/phenylacetate and blocks endogenous tyrosine synthesis, making tyrosine dietarily essential.",
+        "es-ES": "En mamíferos, la tirosina se sintetiza únicamente mediante la <strong>fenilalanina hidroxilasa</strong> (Sección 18.3). En la <strong>PKU</strong>, su defecto acumula fenilpiruvato neurotóxico y bloquea la síntesis de tirosina, volviéndola esencial en la dieta."
+      }
+    },
+    {
+      "id": "Q33",
+      "number": 33,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Explique por que arginina e glutamina são classificadas como condicionalmente essenciais em humanos e em quais condições fisiológicas ou clínicas (crescimento rápido, trauma, estresse catabólico) a demanda supera a síntese endógena.",
+        "en-US": "Explain why arginine and glutamine are classified as conditionally essential in humans and under what physiological or clinical conditions (rapid growth, trauma, catabolic stress) demand exceeds endogenous synthesis.",
+        "es-ES": "Explica por qué arginina y glutamina se clasifican como condicionalmente esenciales en humanos y en qué condiciones fisiológicas o clínicas (crecimiento rápido, trauma, estrés catabólico) la demanda supera la síntesis endógena."
+      },
+      "mcPrompt": {
+        "pt-BR": "O que define os aminoácidos condicionalmente essenciais (como arginina e glutamina) na Tabela 18-1 do Lehninger?",
+        "en-US": "What defines conditionally essential amino acids (such as arginine and glutamine) in Lehninger Table 18-1?",
+        "es-ES": "¿Qué define a los aminoácidos condicionalmente esenciales (como arginina y glutamina) en la Tabla 18-1 de Lehninger?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "O organismo possui vias biossintéticas para produzi-los (ex.: arginina no ciclo da ureia e glutamina pela glutamina sintetase), mas em fases de crescimento rápido ou doença/estresse intenso a síntese endógena não supre toda a demanda.",
+            "en-US": "The body possesses biosynthetic pathways to make them (e.g., arginine in the urea cycle, glutamine via glutamine synthetase), yet during rapid growth or illness/severe stress endogenous synthesis cannot meet full demand.",
+            "es-ES": "El organismo posee vías para sintetizarlos (arginina en el ciclo de la urea, glutamina por glutamina sintetasa), pero durante crecimiento rápido o enfermedad la síntesis endógena resulta insuficiente."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Eles não possuem vias de síntese em nenhum ser vivo, nem mesmo em bactérias ou plantas.",
+            "en-US": "They lack biosynthetic pathways in all living organisms, even bacteria and plants.",
+            "es-ES": "Carecen de vías biosintéticas en todos los seres vivos, incluso bacterias y plantas."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Eles são necessários apenas para animais adultos sedentários e dispensáveis em crianças em crescimento.",
+            "en-US": "They are required only by sedentary adults and are completely dispensable in growing children.",
+            "es-ES": "Solo son necesarios en adultos sedentarios y prescindibles en niños en crecimiento."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Eles são usados exclusivamente como reserva energética muscular e nunca entram em proteínas.",
+            "en-US": "They are used exclusively as muscle energy reserves and never enter proteins.",
+            "es-ES": "Se usan solo como reserva energética muscular y nunca forman proteínas."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na <strong>Tabela 18-1</strong> e Seção 22.2 do Lehninger, aminoácidos <strong>condicionalmente essenciais</strong> (Arg, Cys, Gln, Gly, Pro, Tyr) podem ser sintetizados pelo organismo, mas em determinados estágios de desenvolvimento (crescimento rápido em jovens) ou estados de doença/estresse metabólico, as vias endógenas não produzem quantidade suficiente para suportar crescimento e saúde ideais.",
+        "en-US": "In Lehninger <strong>Table 18-1</strong> and Section 22.2, <strong>conditionally essential</strong> amino acids (Arg, Cys, Gln, Gly, Pro, Tyr) can be synthesized endogenously, but during growth or illness/metabolic stress innate pathways do not supply enough to support optimal growth and health.",
+        "es-ES": "En la <strong>Tabla 18-1</strong> y Sección 22.2 de Lehninger, los aminoácidos <strong>condicionalmente esenciales</strong> (Arg, Cys, Gln, Gly, Pro, Tyr) se sintetizan en el cuerpo, pero en crecimiento o enfermedad la producción endógena no cubre toda la demanda."
+      }
+    },
+    {
+      "id": "Q34",
+      "number": 34,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Explique o mecanismo e a importância das reações de transaminação dependentes de piridoxal-fosfato (PLP), destacando o papel central do par α-cetoglutarato / glutamato como coletor universal de grupos amino.",
+        "en-US": "Explain the mechanism and importance of pyridoxal phosphate (PLP)-dependent transamination reactions, highlighting the central role of the α-ketoglutarate / glutamate pair as the universal collector of amino groups.",
+        "es-ES": "Explica el mecanismo e importancia de las reacciones de transaminación dependientes de piridoxal-fosfato (PLP), destacando el papel central del par α-cetoglutarato / glutamato como colector universal de grupos amino."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual é a função central das reações de transaminação (aminotransferases) na primeira etapa do catabolismo da maioria dos aminoácidos?",
+        "en-US": "What is the central role of transamination reactions (aminotransferases) in the first step of most amino acid catabolism?",
+        "es-ES": "¿Cuál es la función central de las reacciones de transaminación (aminotransferasas) en la primera etapa del catabolismo de la mayoría de los aminoácidos?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Com auxílio da coenzima piridoxal-fosfato (PLP), transferem o grupo α-amino de diferentes aminoácidos para o α-cetoglutarato, coletando-o em um reservatório comum — o glutamato — sem liberar amônia livre no citosol.",
+            "en-US": "Assisted by pyridoxal phosphate (PLP), they transfer α-amino groups from diverse amino acids to α-ketoglutarate, funneling them into a common collector — glutamate — without releasing free ammonia in the cytosol.",
+            "es-ES": "Mediante la coenzima piridoxal-fosfato (PLP), transfieren grupos α-amino de diversos aminoácidos al α-cetoglutarato, concentrándolos en el glutamato sin liberar amoníaco libre en el citosol."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Convertem diretamente qualquer aminoácido em ureia no citosol muscular, dispensando o fígado.",
+            "en-US": "They convert any amino acid directly into urea in muscle cytosol, bypassing the liver.",
+            "es-ES": "Convierten directamente cualquier aminoácido en urea en el citosol muscular, sin pasar por el hígado."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Clivam ligações peptídicas no estômago utilizando vitamina C como cofator.",
+            "en-US": "They cleave peptide bonds in the stomach using vitamin C as a cofactor.",
+            "es-ES": "Escinden enlaces peptídicos en el estómago usando vitamina C como cofactor."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Oxidadam a amônia livre a gás nitrogênio (N₂) para excreção pulmonar.",
+            "en-US": "They oxidize free ammonia into nitrogen gas (N₂) for pulmonary excretion.",
+            "es-ES": "Oxidan el amoníaco libre a gas nitrógeno (N₂) para su excreción pulmonar."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 18.1 do Lehninger, a transaminação catalisada por <strong>aminotransferases</strong> (com o cofator <strong>PLP</strong>, derivado da vitamina B₆) transfere o grupo α-amino de múltiplos aminoácidos para o <strong>α-cetoglutarato</strong>, produzindo <strong>glutamato</strong> (e o respectivo α-cetoácido). Isso concentra os grupos amino em um único intermediário seguro antes da liberação de NH₄⁺ nas mitocôndrias hepáticas.",
+        "en-US": "In Lehninger Section 18.1, <strong>aminotransferases</strong> using <strong>PLP</strong> (from vitamin B₆) transfer α-amino groups from many amino acids to <strong>α-ketoglutarate</strong>, forming <strong>glutamate</strong> (and the corresponding α-keto acid), safely funneling nitrogen to one central carrier before NH₄⁺ release in liver mitochondria.",
+        "es-ES": "En la Sección 18.1 de Lehninger, las <strong>aminotransferasas</strong> dependientes de <strong>PLP</strong> transfieren grupos α-amino al <strong>α-cetoglutarato</strong> formando <strong>glutamato</strong>, concentrando el nitrógeno en un reservorio común seguro."
+      }
+    },
+    {
+      "id": "Q35",
+      "number": 35,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Descreva como o nitrogênio dos aminoácidos é transportado de forma atóxica dos tecidos periféricos (glutamina) e do músculo esquelético em contração (ciclo glicose-alanina) até as mitocôndrias dos hepatócitos para desaminação oxidativa e entrada no ciclo da ureia.",
+        "en-US": "Describe how amino acid nitrogen is safely transported from peripheral tissues (glutamine) and contracting skeletal muscle (glucose-alanine cycle) to hepatocyte mitochondria for oxidative deamination and entry into the urea cycle.",
+        "es-ES": "Describe cómo se transporta de forma atóxica el nitrógeno de los aminoácidos desde tejidos periféricos (glutamina) y músculo esquelético en contracción (ciclo glucosa-alanina) hasta las mitocondrias hepáticas para la desaminación oxidativa y el ciclo de la urea."
+      },
+      "mcPrompt": {
+        "pt-BR": "Como o organismo transporta grupos amino/amônia de forma atóxica dos tecidos periféricos e do músculo esquelético até o fígado?",
+        "en-US": "How does the body safely transport amino groups/ammonia from peripheral tissues and contracting skeletal muscle to the liver?",
+        "es-ES": "¿Cómo transporta el organismo grupos amino/amoníaco sin toxicidad desde tejidos periféricos y músculo esquelético hasta el hígado?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A maioria dos tecidos (incluindo o cérebro) converte amônia + glutamato em glutamina (via glutamina sintetase), enquanto o músculo esquelético envia grupos amino e esqueletos de piruvato como alanina (ciclo glicose-alanina).",
+            "en-US": "Most tissues (including brain) combine ammonia + glutamate into glutamine (via glutamine synthetase), while skeletal muscle exports amino groups and pyruvate skeletons as alanine (glucose-alanine cycle).",
+            "es-ES": "La mayoría de tejidos (incluido el cerebro) convierten amoníaco + glutamato en glutamina (glutamina sintetasa), mientras el músculo esquelético exporta nitrógeno y piruvato como alanina (ciclo glucosa-alanina)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "A amônia livre (NH₃) viaja dissolvida em altas concentrações no plasma sem precisar de nenhum aminoácido transportador.",
+            "en-US": "Free ammonia (NH₃) travels dissolved at high concentrations in blood plasma without any amino acid carrier.",
+            "es-ES": "El amoníaco libre (NH₃) circula en altas concentraciones en plasma sin necesidad de aminoácidos transportadores."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "O músculo esquelético converte todo o nitrogênio diretamente em tirosina e triptofano para excreção renal imediata.",
+            "en-US": "Skeletal muscle converts all nitrogen directly into tyrosine and tryptophan for immediate renal excretion.",
+            "es-ES": "El músculo esquelético convierte todo el nitrógeno en tirosina y triptófano para excreción renal."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Apenas a prolina transporta amônia do cérebro ao fígado, enquanto a glicina realiza o ciclo glicose-glicina no músculo.",
+            "en-US": "Only proline transports ammonia from brain to liver, while glycine drives a glucose-glycine cycle in muscle.",
+            "es-ES": "Solo la prolina transporta amoníaco del cerebro al hígado, mientras la glicina impulsa el ciclo en el músculo."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 18.1 (Figs. 18-2, 18-8 e 18-9), tecidos extra-hepáticos fixam amônia tóxica ao glutamato formando <strong>glutamina</strong> neutra e atóxica; no músculo em exercício, o piruvato da glicólise recebe grupos amino formando <strong>alanina</strong> (<strong>ciclo glicose-alanina</strong>), transferindo ao fígado o custo energético da gliconeogênese e liberando NH₄⁺ nas mitocôndrias hepáticas para o <strong>ciclo da ureia</strong>.",
+        "en-US": "In Section 18.1 (Figs. 18-2, 18-8, 18-9), extrahepatic tissues convert toxic ammonia plus glutamate into neutral, nontoxic <strong>glutamine</strong>; in contracting skeletal muscle, glycolytic pyruvate accepts amino groups to form <strong>alanine</strong> (<strong>glucose-alanine cycle</strong>), shifting gluconeogenesis to the liver and delivering NH₄⁺ to hepatocyte mitochondria for the <strong>urea cycle</strong>.",
+        "es-ES": "En la Sección 18.1 (Figs. 18-2, 18-8 y 18-9), los tejidos periféricos forman <strong>glutamina</strong> atóxica y el músculo en ejercicio exporta <strong>alanina</strong> (<strong>ciclo glucosa-alanina</strong>) hacia el hígado, donde se libera NH₄⁺ para el <strong>ciclo de la urea</strong>."
+      }
+    },
+    {
+      "id": "Q36",
+      "number": 36,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Por que a amônia livre (NH₃ / NH₄⁺) é extremamente tóxica para o sistema nervoso central e como o fígado evita seu acúmulo no organismo?",
+        "en-US": "Why is free ammonia (NH₃ / NH₄⁺) extremely toxic to the central nervous system, and how does the liver prevent its accumulation in the body?",
+        "es-ES": "¿Por qué el amoníaco libre (NH₃ / NH₄⁺) es extremadamente tóxico para el sistema nervioso central y cómo evita el hígado su acumulación en el organismo?"
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa explica corretamente a toxicidade da amônia e o papel central do fígado em sua eliminação (Seções 18.1 e 18.2 do Lehninger)?",
+        "en-US": "Which option accurately explains ammonia toxicity and the liver's central role in its elimination (Lehninger Sections 18.1 & 18.2)?",
+        "es-ES": "¿Qué alternativa explica correctamente la toxicidad del amoníaco y el papel central del hígado en su eliminación (Secciones 18.1 y 18.2 de Lehninger)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "A fração de NH₃ não protonada atravessa facilmente membranas e a barreira hematoencefálica, causando edema cerebral, ataxia e convulsões; o fígado converte NH₄⁺ (e o nitrogênio do aspartato) em ureia atóxica e solúvel pelo ciclo da ureia, excretada pelos rins.",
+            "en-US": "Unprotonated NH₃ readily crosses membranes and the blood-brain barrier, causing cerebral edema, ataxia, and seizures; the liver converts NH₄⁺ (plus aspartate nitrogen) into nontoxic, water-soluble urea via the urea cycle for renal excretion.",
+            "es-ES": "El NH₃ no protonado cruza membranas y la barrera hematoencefálica causando edema cerebral, ataxia y convulsiones; el hígado convierte NH₄⁺ (y nitrógeno del aspartato) en urea atóxica soluble mediante el ciclo de la urea."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "O íon NH₄⁺ cruza livremente a barreira hematoencefálica em 100% dos casos e é eliminado diretamente pelos pulmões como gás.",
+            "en-US": "NH₄⁺ freely crosses the blood-brain barrier in 100% of cases and is exhaled directly by the lungs as a gas.",
+            "es-ES": "El ion NH₄⁺ cruza libremente la barrera hematoencefálica en el 100% de los casos y se elimina por los pulmones."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "A amônia só é tóxica para o tecido adiposo; no cérebro ela atua como principal combustível energético no lugar da glicose.",
+            "en-US": "Ammonia is toxic only to adipose tissue; in the brain it serves as the primary energy fuel instead of glucose.",
+            "es-ES": "El amoníaco solo es tóxico para el tejido adiposo; en el cerebro actúa como combustible principal en lugar de glucosa."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "O ciclo da ureia ocorre exclusivamente no cérebro para transformar ureia em amônia livre.",
+            "en-US": "The urea cycle operates exclusively in the brain to convert urea back into free ammonia.",
+            "es-ES": "El ciclo de la urea ocurre exclusivamente en el cerebro para transformar urea en amoníaco libre."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Embora ~98% da amônia no sangue esteja como NH₄⁺, a pequena fração de <strong>NH₃</strong> cruza membranas e a barreira hematoencefálica, gerando hiperamonemia (edema cerebral, letargia, convulsões e risco de morte). O <strong>fígado</strong> (ciclo da ureia, que abrange mitocôndrias e citosol dos hepatócitos) combina amônia, bicarbonato e o grupo amino do <strong>aspartato</strong> formando <strong>ureia</strong> atóxica para excreção urinária.",
+        "en-US": "Although ~98% of blood ammonia is NH₄⁺, the small unprotonated <strong>NH₃</strong> fraction readily crosses membranes including the blood-brain barrier, causing hyperammonemia (cerebral edema, ataxia, seizures). The <strong>liver</strong> converts NH₄⁺ and <strong>aspartate</strong> nitrogen into nontoxic <strong>urea</strong> via the 5-step urea cycle for urinary excretion.",
+        "es-ES": "Aunque ~98% está como NH₄⁺, la fracción de <strong>NH₃</strong> cruza la barrera hematoencefálica causando edema cerebral y convulsiones. El <strong>hígado</strong> convierte el amoníaco y el nitrógeno del <strong>aspartato</strong> en <strong>urea</strong> atóxica soluble para excreción renal."
+      }
+    },
+    {
+      "id": "Q37",
+      "number": 37,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Diferencie aminoácidos glicogênicos, cetogênicos e mistos (glicogênicos e cetogênicos) segundo o destino metabólico de seus esqueletos de carbono (Seção 18.3), identificando os únicos dois aminoácidos exclusivamente cetogênicos e os cinco que contribuem para ambas as vias.",
+        "en-US": "Differentiate glucogenic, ketogenic, and mixed (both glucogenic and ketogenic) amino acids by the metabolic fate of their carbon skeletons (Section 18.3), identifying the only two exclusively ketogenic amino acids and the five contributing to both pathways.",
+        "es-ES": "Diferencia aminoácidos glucogénicos, cetogénicos y mixtos según el destino metabólico de sus esqueletos de carbono (Sección 18.3), identificando los únicos dos exclusivamente cetogénicos y los cinco que contribuyen a ambas vías."
+      },
+      "mcPrompt": {
+        "pt-BR": "Segundo a Seção 18.3 do Lehninger, quais são os únicos dois aminoácidos EXCLUSIVAMENTE cetogênicos e os cinco que são ao mesmo tempo glicogênicos e cetogênicos?",
+        "en-US": "According to Lehninger Section 18.3, which are the only two EXCLUSIVELY ketogenic amino acids and the five that are both glucogenic and ketogenic?",
+        "es-ES": "Según la Sección 18.3 de Lehninger, ¿cuáles son los únicos dos aminoácidos EXCLUSIVAMENTE cetogénicos y los cinco que son glucogénicos y cetogénicos?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Exclusivamente cetogênicos: Leucina e Lisina; Glicogênicos e cetogênicos: Isoleucina, Fenilalanina, Tirosina, Triptofano e Treonina (todos os demais 13 são exclusivamente glicogênicos).",
+            "en-US": "Exclusively ketogenic: Leucine and Lysine; Both glucogenic and ketogenic: Isoleucine, Phenylalanine, Tyrosine, Tryptophan, and Threonine (the other 13 are exclusively glucogenic).",
+            "es-ES": "Exclusivamente cetogénicos: Leucina y Lisina; Glucogénicos y cetogénicos: Isoleucina, Fenilalanina, Tirosina, Triptófano y Treonina (los otros 13 son exclusivamente glucogénicos)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Exclusivamente cetogênicos: Alanina e Glutamato; Glicogênicos e cetogênicos: Glicina, Serina, Prolina, Arginina e Histidina.",
+            "en-US": "Exclusively ketogenic: Alanine and Glutamate; Both glucogenic and ketogenic: Glycine, Serine, Proline, Arginine, and Histidine.",
+            "es-ES": "Exclusivamente cetogénicos: Alanina y Glutamato; Mixtos: Glicina, Serina, Prolina, Arginina e Histidina."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Todos os 20 aminoácidos podem ser convertidos integralmente em glicose via gliconeogênese no fígado.",
+            "en-US": "All 20 amino acids can contribute to net glucose production via hepatic gluconeogenesis.",
+            "es-ES": "Los 20 aminoácidos pueden contribuir a la gluconeogénesis hepática sin excepción."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Apenas aminoácidos aromáticos (Phe, Tyr, Trp) são cetogênicos, enquanto todos os alifáticos (incluindo Leucina) são estritamente glicogênicos.",
+            "en-US": "Only aromatic amino acids (Phe, Tyr, Trp) are ketogenic, while all aliphatics (including Leucine) are strictly glucogenic.",
+            "es-ES": "Solo los aromáticos (Phe, Tyr, Trp) son cetogénicos, mientras todos los alifáticos (incluida Leucina) son estrictamente glucogénicos."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 18.3 do Lehninger, esqueletos degradados a acetil-CoA/acetoacetil-CoA originam corpos cetônicos, enquanto os degradados a piruvato ou intermediários do ciclo de Krebs (α-cetoglutarato, succinil-CoA, fumarato, oxaloacetato) alimentam a gliconeogênese. Apenas <strong>Leucina e Lisina</strong> são <em>exclusivamente cetogênicos</em>; <strong>Ile, Phe, Tyr, Trp e Thr</strong> são <em>ambos</em>; os demais 13 são <em>exclusivamente glicogênicos</em>.",
+        "en-US": "In Lehninger Section 18.3, skeletons degraded to acetyl-CoA/acetoacetyl-CoA yield ketone bodies, while those yielding pyruvate or citric acid cycle intermediates fuel gluconeogenesis. Only <strong>Leucine and Lysine</strong> are <em>exclusively ketogenic</em>; <strong>Ile, Phe, Tyr, Trp, and Thr</strong> are <em>both</em>; the other 13 are <em>glucogenic</em>.",
+        "es-ES": "En la Sección 18.3 de Lehninger, solo <strong>Leucina y Lisina</strong> son <em>exclusivamente cetogénicos</em>; <strong>Ile, Phe, Tyr, Trp y Thr</strong> son <em>glucogénicos y cetogénicos</em>; y los otros 13 son <em>exclusivamente glucogénicos</em>."
+      }
+    },
+    {
+      "id": "Q38",
+      "number": 38,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Por que o organismo humano não armazena aminoácidos livres em grandes reservas (como faz com glicogênio e triacilgliceróis) e qual é o destino metabólico dos aminoácidos ingeridos em excesso na dieta?",
+        "en-US": "Why does the human body not store free amino acids in large reserves (unlike glycogen and triacylglycerols), and what is the metabolic fate of amino acids ingested in excess of dietary requirements?",
+        "es-ES": "¿Por qué el organismo humano no almacena aminoácidos libres en grandes reservas (como glucógeno y triacilgliceroles) y cuál es el destino metabólico de los aminoácidos ingeridos en exceso?"
+      },
+      "mcPrompt": {
+        "pt-BR": "O que acontece com os aminoácidos ingeridos em excesso na alimentação, acima da demanda para síntese de proteínas e biomoléculas nitrogenadas?",
+        "en-US": "What happens to dietary amino acids ingested in excess of the body's needs for protein and nitrogenous biomolecule synthesis?",
+        "es-ES": "¿Qué ocurre con los aminoácidos ingeridos en exceso respecto a la demanda de síntesis proteica y biomoléculas nitrogenadas?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Não existe um polímero de reserva proteica inerte; o excesso tem seu grupo amino removido no fígado (excretado como ureia) e os esqueletos de carbono são oxidados para energia ou convertidos em glicose/glicogênio, corpos cetônicos ou gordura.",
+            "en-US": "No inert protein storage polymer exists; excess amino acids are deaminated in the liver (nitrogen excreted as urea) and their carbon skeletons are oxidized for energy or converted into glucose/glycogen, ketone bodies, or fat.",
+            "es-ES": "No existe un polímero inerte de reserva proteica; el exceso se desamina en el hígado (nitrógeno excretado como urea) y los esqueletos de carbono se oxidan o se convierten en glucosa/glucógeno, cuerpos cetónicos o grasa."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Todo aminoácido excedente é convertido automaticamente em novas fibras musculares independentemente de estímulo ou necessidade celular.",
+            "en-US": "All excess amino acids are automatically converted into new muscle fibers regardless of physiological stimulus.",
+            "es-ES": "Todo aminoácido excedente se convierte automáticamente en nuevas fibras musculares sin necesidad de estímulo."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "O excesso é estocado integralmente em grânulos inertes de poliaminoácidos no tecido adiposo subcutâneo.",
+            "en-US": "Excess amino acids are stored intact as inert poly-amino-acid granules inside subcutaneous adipose tissue.",
+            "es-ES": "El exceso se almacena intacto en gránulos inertes de poliaminoácidos en el tejido adiposo."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "O organismo excreta os aminoácidos intactos diretamente nas fezes sem realizar desaminação hepática.",
+            "en-US": "The body excretes intact amino acids directly in feces without hepatic deamination.",
+            "es-ES": "El organismo excreta los aminoácidos intactos directamente en las heces sin desaminación hepática."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Diferente da glicose (glicogênio) e dos ácidos graxos (triacilgliceróis), <strong>aminoácidos não possuem forma de armazenamento inerte</strong> (Seções 18.1 e 18.2). Excedentes dietéticos sofrem remoção do nitrogênio no fígado (excretado como <strong>ureia</strong>), enquanto os esqueletos carbonados entram no metabolismo energético (ciclo de Krebs, gliconeogênese, cetogênese ou lipogênese).",
+        "en-US": "Unlike glucose (glycogen) and fatty acids (triacylglycerols), <strong>amino acids have no inert storage polymer</strong> (Sections 18.1 & 18.2). Dietary excess undergoes hepatic nitrogen removal (excreted as <strong>urea</strong>), while carbon skeletons enter energy metabolism (citric acid cycle, gluconeogenesis, ketogenesis, or lipogenesis).",
+        "es-ES": "A diferencia de la glucosa (glucógeno) y lípidos (triacilgliceroles), <strong>los aminoácidos no tienen reserva inerte</strong> (Secciones 18.1 y 18.2). El exceso pierde su nitrógeno en el hígado (excretado como <strong>urea</strong>) y sus esqueletos de carbono pasan al metabolismo energético o lipogénesis."
+      }
+    },
+    {
+      "id": "Q39",
+      "number": 39,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Explique a importância de aminoácidos específicos como precursores de moléculas sinalizadoras e neurotransmissores por descarboxilação dependente de PLP (Seção 22.3): cite as vias que partem de tirosina (catecolaminas), glutamato (GABA), triptofano (serotonina/melatonina), histidina (histamina) e arginina (óxido nítrico — NO).",
+        "en-US": "Explain the importance of specific amino acids as precursors of signaling molecules and neurotransmitters via PLP-dependent decarboxylation (Section 22.3): cite the pathways from tyrosine (catecholamines), glutamate (GABA), tryptophan (serotonin/melatonin), histidine (histamine), and arginine (nitric oxide — NO).",
+        "es-ES": "Explica la importancia de aminoácidos específicos como precursores de moléculas señalizadoras y neurotransmisores por descarboxilación dependiente de PLP (Sección 22.3): cita las vías desde tirosina (catecolaminas), glutamato (GABA), triptófano (serotonina/melatonina), histidina (histamina) y arginina (óxido nítrico — NO)."
+      },
+      "mcPrompt": {
+        "pt-BR": "Qual alternativa associa CORRETAMENTE todos os cinco aminoácidos precursores às moléculas sinalizadoras/neurotransmissores derivados (Seção 22.3 do Lehninger)?",
+        "en-US": "Which option CORRECTLY matches all five precursor amino acids to their derived signaling molecules/neurotransmitters (Lehninger Section 22.3)?",
+        "es-ES": "¿Qué alternativa asocia CORRECTAMENTE los cinco aminoácidos precursores con sus moléculas señalizadoras/neurotransmisores derivados (Sección 22.3 de Lehninger)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Tirosina → dopamina/noradrenalina/adrenalina; Glutamato → GABA; Triptofano → serotonina (e melatonina); Histidina → histamina; Arginina → óxido nítrico (NO).",
+            "en-US": "Tyrosine → dopamine/norepinephrine/epinephrine; Glutamate → GABA; Tryptophan → serotonin (and melatonin); Histidine → histamine; Arginine → nitric oxide (NO).",
+            "es-ES": "Tirosina → dopamina/noradrenalina/adrenalina; Glutamato → GABA; Triptófano → serotonina (y melatonina); Histidina → histamina; Arginina → óxido nítrico (NO)."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Tirosina → GABA; Glutamato → histamina; Triptofano → óxido nítrico (NO); Histidina → adrenalina; Arginina → serotonina.",
+            "en-US": "Tyrosine → GABA; Glutamate → histamine; Tryptophan → nitric oxide (NO); Histidine → epinephrine; Arginine → serotonin.",
+            "es-ES": "Tirosina → GABA; Glutamato → histamina; Triptófano → óxido nítrico (NO); Histidina → adrenalina; Arginina → serotonina."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Glicina → catecolaminas; Leucina → serotonina; Prolina → histamina; Valina → óxido nítrico; Lisina → GABA.",
+            "en-US": "Glycine → catecholamines; Leucine → serotonin; Proline → histamine; Valine → nitric oxide; Lysine → GABA.",
+            "es-ES": "Glicina → catecolaminas; Leucina → serotonina; Prolina → histamina; Valina → óxido nítrico; Lisina → GABA."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Triptofano → dopamina; Aspartato → melatonina; Metionina → histamina; Alanina → óxido nítrico; Fenilalanina → GABA.",
+            "en-US": "Tryptophan → dopamine; Aspartate → melatonin; Methionine → histamine; Alanine → nitric oxide; Phenylalanine → GABA.",
+            "es-ES": "Triptófano → dopamina; Aspartato → melatonina; Metionina → histamina; Alanina → óxido nítrico; Fenilalanina → GABA."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 22.3 (Figs. 22-31 e 22-33), o Lehninger mostra que descarboxilações dependentes de <strong>PLP</strong> convertem <strong>tirosina</strong> em catecolaminas (via L-dopa), <strong>glutamato</strong> no inibitório <strong>GABA</strong>, <strong>triptofano</strong> em <strong>serotonina</strong> (precursora da melatonina) e <strong>histidina</strong> em <strong>histamina</strong>; já a <strong>arginina</strong> gera o mensageiro gasoso <strong>óxido nítrico (NO)</strong> via óxido nítrico sintase.",
+        "en-US": "In Section 22.3 (Figs. 22-31 & 22-33), Lehninger shows that <strong>PLP-dependent</strong> decarboxylations convert <strong>tyrosine</strong> to catecholamines (via L-dopa), <strong>glutamate</strong> to inhibitory <strong>GABA</strong>, <strong>tryptophan</strong> to <strong>serotonin</strong> (precursor to melatonin), and <strong>histidine</strong> to <strong>histamine</strong>; <strong>arginine</strong> yields the signaling gas <strong>nitric oxide (NO)</strong> via nitric oxide synthase.",
+        "es-ES": "En la Sección 22.3 (Figs. 22-31 y 22-33), descarboxilaciones dependientes de <strong>PLP</strong> originan catecolaminas desde <strong>tirosina</strong>, <strong>GABA</strong> desde <strong>glutamato</strong>, <strong>serotonina</strong> desde <strong>triptófano</strong> e <strong>histamina</strong> desde <strong>histidina</strong>; la <strong>arginina</strong> origina <strong>óxido nítrico (NO)</strong>."
+      }
+    },
+    {
+      "id": "Q40",
+      "number": 40,
+      "blockId": "metabolism",
+      "essayPrompt": {
+        "pt-BR": "Explique o papel de glicina, glutamato e cisteína na biossíntese da glutationa (GSH) e descreva como esse tripeptídeo protege as células contra danos oxidativos e mantém grupos sulfidrila proteicos no estado reduzido.",
+        "en-US": "Explain the role of glycine, glutamate, and cysteine in glutathione (GSH) biosynthesis and describe how this tripeptide protects cells against oxidative damage and keeps protein sulfhydryl groups reduced.",
+        "es-ES": "Explica el papel de glicina, glutamato y cisteína en la biosíntesis del glutatión (GSH) y describe cómo este tripéptido protege las células del daño oxidativo y mantiene reducidos los grupos sulfhidrilo proteicos."
+      },
+      "mcPrompt": {
+        "pt-BR": "Quais três aminoácidos compõem a glutationa (GSH) e qual é o seu mecanismo de proteção antioxidante celular (Seção 22.3 do Lehninger)?",
+        "en-US": "Which three amino acids form glutathione (GSH), and what is its cellular antioxidant protection mechanism (Lehninger Section 22.3)?",
+        "es-ES": "¿Qué tres aminoácidos forman el glutatión (GSH) y cuál es su mecanismo de protección antioxidante celular (Sección 22.3 de Lehninger)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "text": {
+            "pt-BR": "Glutamato, cisteína e glicina; atua como tampão redox reduzindo peróxidos tóxicos (via glutationa peroxidase, que contém selenocisteína) enquanto duas moléculas de GSH se oxidam formando GSSG (ligadas por ponte dissulfeto).",
+            "en-US": "Glutamate, cysteine, and glycine; acts as a redox buffer reducing toxic peroxides (via selenocysteine-containing glutathione peroxidase) as two GSH molecules oxidize into disulfide-linked GSSG.",
+            "es-ES": "Glutamato, cisteína y glicina; actúa como tampón redox reduciendo peróxidos tóxicos (vía glutatión peroxidasa con selenocisteína) mientras dos moléculas de GSH se oxidan formando GSSG unido por puente disulfuro."
+          }
+        },
+        {
+          "id": "b",
+          "text": {
+            "pt-BR": "Glicina, arginina e metionina; atua exclusivamente como reserva rápida de ATP (fosfocreatina) no músculo esquelético.",
+            "en-US": "Glycine, arginine, and methionine; acts exclusively as a rapid ATP energy buffer (phosphocreatine) in skeletal muscle.",
+            "es-ES": "Glicina, arginina y metionina; actúa exclusivamente como reserva rápida de energía (fosfocreatina) en el músculo."
+          }
+        },
+        {
+          "id": "c",
+          "text": {
+            "pt-BR": "Valina, leucina e isoleucina; atua formando a tripla hélice extracelular do colágeno nos tendões.",
+            "en-US": "Valine, leucine, and isoleucine; acts by forming the extracellular collagen triple helix in tendons.",
+            "es-ES": "Valina, leucina e isoleucina; actúa formando la triple hélice extracelular del colágeno."
+          }
+        },
+        {
+          "id": "d",
+          "text": {
+            "pt-BR": "Fenilalanina, tirosina e triptofano; protege as células apenas absorvendo luz ultravioleta em 280 nm.",
+            "en-US": "Phenylalanine, tyrosine, and tryptophan; protects cells solely by absorbing UV light at 280 nm.",
+            "es-ES": "Fenilalanina, tirosina y triptófano; protege las células solo absorbiendo luz UV a 280 nm."
+          }
+        }
+      ],
+      "correctOptionId": "a",
+      "justification": {
+        "pt-BR": "Na Seção 22.3 (Fig. 22-29), a <strong>glutationa (GSH)</strong> é sintetizada a partir de <strong>glutamato, cisteína e glicina</strong> (enquanto creatina vem de Gly, Arg e Met/SAM). Ela funciona como <strong>tampão redox celular</strong>, mantendo grupos -SH de proteínas e o ferro do heme (Fe²⁺) reduzidos e removendo peróxidos (2 GSH + R–O–O–H → GSSG + H₂O + R–OH) pela enzima <strong>glutationa peroxidase</strong> (que contém selenocisteína).",
+        "en-US": "In Section 22.3 (Fig. 22-29), <strong>glutathione (GSH)</strong> is synthesized from <strong>glutamate, cysteine, and glycine</strong> (whereas creatine comes from Gly, Arg, and Met/SAM). Acting as a <strong>cellular redox buffer</strong>, it keeps protein -SH groups and heme Fe²⁺ reduced and eliminates toxic peroxides (2 GSH + ROOH → GSSG + H₂O + ROH) via selenocysteine-containing <strong>glutathione peroxidase</strong>.",
+        "es-ES": "En la Sección 22.3 (Fig. 22-29), el <strong>glutatión (GSH)</strong> se sintetiza desde <strong>glutamato, cisteína y glicina</strong> y actúa como <strong>tampón redox celular</strong>, manteniendo reducidos los tioles proteicos y eliminando peróxidos (2 GSH + ROOH → GSSG + H₂O + ROH) mediante <strong>glutatión peroxidasa</strong>."
+      }
+    }
+  ]
+}
