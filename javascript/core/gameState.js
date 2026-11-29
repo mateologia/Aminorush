@@ -12,6 +12,7 @@ export const state = {
     aminoAcids: [],
     achievementsMeta: {},
     references: { scientific: [], media: [] },
+    questionBank: { blocks: [], questions: [] },
 
     // Sessão do modo Quiz
     gameMode: 'nom',
