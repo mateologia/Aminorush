@@ -7,6 +7,7 @@ import { achievementSystem } from './core/achievementSystem.js';
 import { quizGameEngine } from './core/gameEngine.js';
 import { state } from './core/gameState.js';
 import { databaseController } from './database/databaseController.js';
+import { questionBankController } from './database/questionBankController.js';
 import { codonBlitzMode, getQuizMode } from './modes/index.js';
 import { loadAllGameData } from './services/dataLoader.js';
 import { localizationService } from './services/localizationService.js';
@@ -209,6 +210,33 @@ function bindGlobalEvents() {
             case 'db-close-zoom':
                 databaseController.closeZoom();
                 break;
+            case 'db-switch-tab':
+                databaseController.switchTab(actionEl.dataset.tab);
+                break;
+            case 'qb-switch-subtab':
+                questionBankController.switchSubtab(actionEl.dataset.subtab);
+                break;
+            case 'qb-filter-block':
+                questionBankController.setBlockFilter(actionEl.dataset.block);
+                break;
+            case 'qb-export-pdf':
+                questionBankController.exportEssayPDF();
+                break;
+            case 'qb-prev':
+                questionBankController.prevQuestion();
+                break;
+            case 'qb-next':
+                questionBankController.nextQuestion();
+                break;
+            case 'qb-toggle-shuffle':
+                questionBankController.toggleShuffleOrder();
+                break;
+            case 'qb-restart':
+                questionBankController.restartPractice();
+                break;
+            case 'qb-review-wrong':
+                questionBankController.reviewWrongQuestions();
+                break;
             case 'use-5050':
                 quizGameEngine.useFiftyFifty();
                 break;
@@ -262,9 +290,12 @@ function bindGlobalEvents() {
             document.activeElement?.tagName === 'TEXTAREA';
         if (isTyping) return;
 
-        if (event.key === 'ArrowRight' && databaseController.getSelectedAminoAcid()) {
+        const canNavigate =
+            databaseController.getActiveTab() === 'questions' ||
+            Boolean(databaseController.getSelectedAminoAcid());
+        if (event.key === 'ArrowRight' && canNavigate) {
             databaseController.next();
-        } else if (event.key === 'ArrowLeft' && databaseController.getSelectedAminoAcid()) {
+        } else if (event.key === 'ArrowLeft' && canNavigate) {
             databaseController.prev();
         }
     });
@@ -272,7 +303,7 @@ function bindGlobalEvents() {
 
 async function bootstrap() {
     try {
-        const [{ aminoAcids, achievements, references, locales }, savedPrefs] = await Promise.all([
+        const [{ aminoAcids, achievements, references, questionBank, locales }, savedPrefs] = await Promise.all([
             loadAllGameData(),
             Promise.resolve(loadPreferences()),
         ]);
@@ -280,6 +311,7 @@ async function bootstrap() {
         state.aminoAcids = aminoAcids;
         state.achievementsMeta = achievements;
         state.references = references;
+        state.questionBank = questionBank;
 
         const initialLang = savedPrefs.lang || 'pt-BR';
         state.lang = initialLang;
